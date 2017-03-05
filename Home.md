@@ -35,7 +35,8 @@ broken scripts
 ## HDR
                                  | LOAD | HDR | CRIT | SCORE | PASS | | issue
 ----: | :--: | :-: | :--: | ----: | :---: | --- | ---
-[               dccself ](Test/dccself/)|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c)
+[               dccself ](Test/dccself/)|  ✔   |  ✘   |  ✔   |  8   |  ☡   |
+	(c) | [#359](https://github.com/irssi/scripts.irssi.org/pull/359)
 [              topicsed ](Test/topicsed/)|  ✔   |  ✘   |  ✘   | 18   |  ☡   | (c)
 [              translit ](Test/translit/)|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c)
 [               tvmusor ](Test/tvmusor/)|  ✔   |  ✘   |  ✔   | 17   |  ☡   | (c)
