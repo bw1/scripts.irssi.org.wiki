@@ -1,5 +1,7 @@
 broken scripts
 
+[ci README.markdown](https://github.com/irssi/scripts.irssi.org/blob/ci-artefacts/README.markdown)
+
                                  | LOAD | HDR | CRIT | SCORE | PASS | | issue
 ----: | :--: | :-: | :--: | ----: | :---: | --- | ---
 [              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | [#358](https://github.com/irssi/scripts.irssi.org/issues/358)
