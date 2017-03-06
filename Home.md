@@ -2,7 +2,7 @@ broken scripts
 
 [ci README.markdown](https://github.com/irssi/scripts.irssi.org/blob/ci-artefacts/README.markdown)
 
-## LOAD
+### LOAD
                                  | LOAD | HDR | CRIT | SCORE | PASS | | issue
 ----: | :--: | :-: | :--: | ----: | :---: | --- | ---
 [              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | [#358](https://github.com/irssi/scripts.irssi.org/issues/358)
@@ -32,7 +32,7 @@ broken scripts
 [                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)
 
-## HDR
+### HDR
                                  | LOAD | HDR | CRIT | SCORE | PASS | | issue/pull | notice
 ----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 [               dccself ](Test/dccself/)|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) | [#359](https://github.com/irssi/scripts.irssi.org/pull/359)
@@ -41,7 +41,7 @@ broken scripts
 [               tvmusor ](Test/tvmusor/)|  ✔   |  ✘   |  ✔   | 17   |  ☡   | (c) | | connection to the webpage broken 
 [         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| | connection to the webpage broken 
 
-## CRIT
+### CRIT
                                  | LOAD | HDR | CRIT | SCORE | PASS | | issue
 ----: | :--: | :-: | :--: | ----: | :---: | --- | ---
 [              babelirc ](Test/babelirc/)|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c)
