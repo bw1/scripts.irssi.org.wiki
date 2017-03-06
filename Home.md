@@ -3,7 +3,7 @@ broken scripts
 [ci README.markdown](https://github.com/irssi/scripts.irssi.org/blob/ci-artefacts/README.markdown)
 
 ### LOAD
-                                 | LOAD | HDR | CRIT | SCORE | PASS | | issue | notice
+                                 | L | H | C | S | P | | issue | notice
 ----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 [              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | [#358](https://github.com/irssi/scripts.irssi.org/issues/358) |dcop
 [         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) ||please use .. instead of this script
