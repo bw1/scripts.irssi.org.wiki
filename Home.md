@@ -1,5 +1,7 @@
 broken scripts
 
+sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
+
 [ci README.markdown](https://github.com/irssi/scripts.irssi.org/blob/ci-artefacts/README.markdown)
 
 ### LOAD
