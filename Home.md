@@ -33,7 +33,7 @@ broken scripts
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)
 
 ### HDR
-                                 | LOAD | HDR | CRIT | SCORE | PASS | | issue/pull | notice
+                                 | L | H | C | S | P | | i/p | notice
 ----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 [               dccself ](Test/dccself/)|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) | [#359](https://github.com/irssi/scripts.irssi.org/pull/359)
 [              topicsed ](Test/topicsed/)|  ✔   |  ✘   |  ✘   | 18   |  ☡   | (c)
