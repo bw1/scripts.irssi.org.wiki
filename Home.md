@@ -8,31 +8,31 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 |                                 | L | H | C | S | P | | issue | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 [              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | [#358](https://github.com/irssi/scripts.irssi.org/issues/358) |dcop
-[         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) ||please use .. instead of this script
-[              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) || bulit-in SASL
+[         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
+[              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) | | bulit-in SASL
 ~~[             colorkick ](Test/colorkick/)~~|  ✘   |  ✘   |  ✔   | 14   |  ☡   | (c)|~~[#362](https://github.com/irssi/scripts.irssi.org/pull/362)~~| compile error
-[            connectcmd ](Test/connectcmd/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)|| irssi::OPEN
-[               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)|| spamcalc::SpamCalc <- no cpan
-[               hddtemp ](Test/hddtemp/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) ||&Irssi::statusbar_item_register
+[            connectcmd ](Test/connectcmd/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| | irssi::OPEN
+[               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan
+[               hddtemp ](Test/hddtemp/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) | |&Irssi::statusbar_item_register
 [              hitcount ](Test/hitcount/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)|[#363](https://github.com/irssi/scripts.irssi.org/pull/363)| compile error
-[             irc_chess ](Test/irc_chess/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)|| connection error
-[            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)|| can't create cache
-[                irssiq ](Test/irssiq/)|  ✘   |  ✔   |  ✘   | 50   |  ☡   | (c)|| Net::vICQ.pm
-[                  isdn ](Test/isdn/)|  ✘   |  ✔   |  ✘   | 10   |  ☡   | (c)||  Can't open isdnlog
-[                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|| Can't locate Xmms.pm
-[             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)|| Can't locate Xmms.pm
-[              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) || Warning: log2ansi is should not run from within irssi
-[                mangle ](Test/mangle/)|  ✘   |  ✔   |  ✘   | 23   |  ☡   | (c)||&Irssi::statusbar_item_register
-[                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)|| osd_cat
+[             irc_chess ](Test/irc_chess/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | connection error
+[            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache
+[                irssiq ](Test/irssiq/)|  ✘   |  ✔   |  ✘   | 50   |  ☡   | (c)| | Net::vICQ.pm
+[                  isdn ](Test/isdn/)|  ✘   |  ✔   |  ✘   | 10   |  ☡   | (c)| |  Can't open isdnlog
+[                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm
+[             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm
+[              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) | | Warning: log2ansi is should not run from within irssi
+[                mangle ](Test/mangle/)|  ✘   |  ✔   |  ✘   | 23   |  ☡   | (c)| |&Irssi::statusbar_item_register
+[                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | osd_cat
 [           page-c0ffee ](Test/page-c0ffee/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c)|[#365](https://github.com/irssi/scripts.irssi.org/pull/365)| compile error
 ~~[                 pager ](Test/pager/)~~|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|~~[#361](https://github.com/irssi/scripts.irssi.org/pull/361)~~| compile error
-[                quizgr ](Test/quizgr/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)|| compile error
-[              randaway ](Test/randaway/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c)|| compile error
-[              scroller ](Test/scroller/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)||&Irssi::statusbar_item_register
-[                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)||&Irssi::statusbar_item_register
+[                quizgr ](Test/quizgr/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | compile error
+[              randaway ](Test/randaway/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c)| | compile error
+[              scroller ](Test/scroller/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |&Irssi::statusbar_item_register
+[                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register
 [      wordcompletition ](Test/wordcompletition/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) || mysql
-[                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)||Data::Dumper
-[              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)||Irssi::XMMSInfo
+[                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| |Data::Dumper
+[              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |Irssi::XMMSInfo
 
 ### HDR
 |                                 | L | H | C | S | P | | i/p | notice
