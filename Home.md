@@ -5,8 +5,8 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [ci README.markdown](https://github.com/irssi/scripts.irssi.org/blob/ci-artefacts/README.markdown)
 
 ### LOAD
-                                 | L | H | C | S | P | | issue | notice
-----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+|                                 | L | H | C | S | P | | issue | notice
+|----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 [              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | [#358](https://github.com/irssi/scripts.irssi.org/issues/358) |dcop
 [         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) ||please use .. instead of this script
 [              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) || bulit-in SASL
@@ -35,8 +35,8 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)||Irssi::XMMSInfo
 
 ### HDR
-                                 | L | H | C | S | P | | i/p | notice
-----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+|                                 | L | H | C | S | P | | i/p | notice
+|----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 ~~[               dccself ](Test/dccself/)~~|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) | ~~[#359](https://github.com/irssi/scripts.irssi.org/pull/359)~~
 [              topicsed ](Test/topicsed/)|  ✔   |  ✘   |  ✘   | 18   |  ☡   | (c)
 ~~[              translit ](Test/translit/)~~|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) |~~[#360](https://github.com/irssi/scripts.irssi.org/pull/360)~~
@@ -44,8 +44,8 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| | connection to the webpage broken 
 
 ### CRIT
-                                 | LOAD | HDR | CRIT | SCORE | PASS | | issue
-----: | :--: | :-: | :--: | ----: | :---: | --- | ---
+|                                 | LOAD | HDR | CRIT | SCORE | PASS | | issue
+|----: | :--: | :-: | :--: | ----: | :---: | --- | ---
 [              babelirc ](Test/babelirc/)|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c)
 [                   dau ](Test/dau/)|  ✔   |  ✔   |  ✘   | 58   |  ☡   | (c)
 [                 kicks ](Test/kicks/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
