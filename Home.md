@@ -24,10 +24,10 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) | | Warning: log2ansi is should not run from within irssi
 [                mangle ](Test/mangle/)|  ✘   |  ✔   |  ✘   | 23   |  ☡   | (c)| |&Irssi::statusbar_item_register
 [                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | osd_cat
-[           page-c0ffee ](Test/page-c0ffee/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c)|[#365](https://github.com/irssi/scripts.irssi.org/pull/365)| compile error
+~~[           page-c0ffee ](Test/page-c0ffee/)~~|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c)|~~[#365](https://github.com/irssi/scripts.irssi.org/pull/365)~~| compile error
 ~~[                 pager ](Test/pager/)~~|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|~~[#361](https://github.com/irssi/scripts.irssi.org/pull/361)~~| compile error
 [                quizgr ](Test/quizgr/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | compile error
-[              randaway ](Test/randaway/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c)| | compile error
+[              randaway ](Test/randaway/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c)|[#368](https://github.com/irssi/scripts.irssi.org/pull/368) | compile error
 [              scroller ](Test/scroller/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |&Irssi::statusbar_item_register
 [                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register
 [      wordcompletition ](Test/wordcompletition/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) || mysql
