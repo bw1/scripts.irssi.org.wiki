@@ -13,7 +13,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ~~[             colorkick ](Test/colorkick/)~~|  ✘   |  ✘   |  ✔   | 14   |  ☡   | (c)|~~[#362](https://github.com/irssi/scripts.irssi.org/pull/362)~~| compile error
 [            connectcmd ](Test/connectcmd/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| | irssi::OPEN
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan
-[               hddtemp ](Test/hddtemp/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) | |&Irssi::statusbar_item_register
+[               hddtemp ](Test/hddtemp/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) |[#370](https://github.com/irssi/scripts.irssi.org/pull/370) |&Irssi::statusbar_item_register
 [              hitcount ](Test/hitcount/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)|[#363](https://github.com/irssi/scripts.irssi.org/pull/363)| compile error
 [             irc_chess ](Test/irc_chess/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | connection error
 [            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache
@@ -26,7 +26,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | osd_cat
 ~~[           page-c0ffee ](Test/page-c0ffee/)~~|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c)|~~[#365](https://github.com/irssi/scripts.irssi.org/pull/365)~~| compile error
 ~~[                 pager ](Test/pager/)~~|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|~~[#361](https://github.com/irssi/scripts.irssi.org/pull/361)~~| compile error
-[                quizgr ](Test/quizgr/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)|[#369](https://github.com/irssi/scripts.irssi.org/pull/369) | compile error
+~~[                quizgr ](Test/quizgr/)~~|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)|~~[#369](https://github.com/irssi/scripts.irssi.org/pull/369)~~ | compile error
 ~~[              randaway ](Test/randaway/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c)|~~[#368](https://github.com/irssi/scripts.irssi.org/pull/368)~~ | compile error
 [              scroller ](Test/scroller/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |&Irssi::statusbar_item_register
 [                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register
