@@ -22,7 +22,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm
 [             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm
 [              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) | | Warning: log2ansi is should not run from within irssi
-[                mangle ](Test/mangle/)|  ✘   |  ✔   |  ✘   | 23   |  ☡   | (c)| [](https://github.com/irssi/scripts.irssi.org/pull/372) |&Irssi::statusbar_item_register
+[                mangle ](Test/mangle/)|  ✘   |  ✔   |  ✘   | 23   |  ☡   | (c)| [#372](https://github.com/irssi/scripts.irssi.org/pull/372) |&Irssi::statusbar_item_register
 [                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | osd_cat
 ~~[           page-c0ffee ](Test/page-c0ffee/)~~|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c)|~~[#365](https://github.com/irssi/scripts.irssi.org/pull/365)~~| compile error
 ~~[                 pager ](Test/pager/)~~|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|~~[#361](https://github.com/irssi/scripts.irssi.org/pull/361)~~| compile error
