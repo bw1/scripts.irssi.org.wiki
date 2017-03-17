@@ -13,8 +13,8 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ~~[             colorkick ](Test/colorkick/)~~|  ✘   |  ✘   |  ✔   | 14   |  ☡   | (c)|~~[#362](https://github.com/irssi/scripts.irssi.org/pull/362)~~| compile error
 [            connectcmd ](Test/connectcmd/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| | irssi::OPEN
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan
-[               hddtemp ](Test/hddtemp/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) |[#370](https://github.com/irssi/scripts.irssi.org/pull/370) |&Irssi::statusbar_item_register
-[              hitcount ](Test/hitcount/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)|[#363](https://github.com/irssi/scripts.irssi.org/pull/363)| compile error
+~~[               hddtemp ](Test/hddtemp/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) |~~[#370](https://github.com/irssi/scripts.irssi.org/pull/370)~~ |&Irssi::statusbar_item_register
+~~[              hitcount ](Test/hitcount/)~~|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)|~~[#363](https://github.com/irssi/scripts.irssi.org/pull/363)~~| compile error
 [             irc_chess ](Test/irc_chess/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | connection error
 [            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache
 [                irssiq ](Test/irssiq/)|  ✘   |  ✔   |  ✘   | 50   |  ☡   | (c)| | Net::vICQ.pm
