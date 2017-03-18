@@ -11,7 +11,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
 [              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) | | bulit-in SASL
 ~~[             colorkick ](Test/colorkick/)~~|  ✘   |  ✘   |  ✔   | 14   |  ☡   | (c)|~~[#362](https://github.com/irssi/scripts.irssi.org/pull/362)~~| compile error
-[            connectcmd ](Test/connectcmd/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| | irssi::OPEN
+[            connectcmd ](Test/connectcmd/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)|[#373](https://github.com/irssi/scripts.irssi.org/pull/373) | irssi::OPEN
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan
 ~~[               hddtemp ](Test/hddtemp/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) |~~[#370](https://github.com/irssi/scripts.irssi.org/pull/370)~~ |&Irssi::statusbar_item_register
 ~~[              hitcount ](Test/hitcount/)~~|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)|~~[#363](https://github.com/irssi/scripts.irssi.org/pull/363)~~| compile error
