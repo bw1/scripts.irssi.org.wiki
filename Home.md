@@ -29,9 +29,9 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ~~[                quizgr ](Test/quizgr/)~~|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)|~~[#369](https://github.com/irssi/scripts.irssi.org/pull/369)~~ | compile error
 ~~[              randaway ](Test/randaway/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c)|~~[#368](https://github.com/irssi/scripts.irssi.org/pull/368)~~ | compile error
 [              scroller ](Test/scroller/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|[#371](https://github.com/irssi/scripts.irssi.org/pull/371) |&Irssi::statusbar_item_register
-[                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register
+[                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register, http://informer2.comdirect.de
 [      wordcompletition ](Test/wordcompletition/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) | | mysql
-[                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| |Data::Dumper
+[                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| |Data::Dumper, http://informer2.comdirect.de
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |Irssi::XMMSInfo
 
 ### HDR
