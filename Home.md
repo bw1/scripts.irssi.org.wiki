@@ -47,7 +47,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 |                                 | LOAD | HDR | CRIT | SCORE | PASS | | issue
 |----: | :--: | :-: | :--: | ----: | :---: | --- | ---
 [              babelirc ](Test/babelirc/)|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c)
-[                   dau ](Test/dau/)|  ✔   |  ✔   |  ✘   | 58   |  ☡   | (c)
+[                   dau ](Test/dau/)|  ✔   |  ✔   |  ✘   | 58   |  ☡   | (c) [#377](https://github.com/irssi/scripts.irssi.org/pull/377)
 [                 kicks ](Test/kicks/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
 [              localize ](Test/localize/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
 [              newsline ](Test/newsline/)|  ✔   |  ✔   |  ✘   | 34   |  ☡   | (c)
