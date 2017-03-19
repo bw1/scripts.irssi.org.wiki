@@ -38,7 +38,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 ~~[               dccself ](Test/dccself/)~~|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) | ~~[#359](https://github.com/irssi/scripts.irssi.org/pull/359)~~
-[              topicsed ](Test/topicsed/)|  ✔   |  ✘   |  ✘   | 18   |  ☡   | (c) | [#375](https://github.com/irssi/scripts.irssi.org/pull/375)
+~~[              topicsed ](Test/topicsed/)~~|  ✔   |  ✘   |  ✘   | 18   |  ☡   | (c) | ~~[#375](https://github.com/irssi/scripts.irssi.org/pull/375)~~
 ~~[              translit ](Test/translit/)~~|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) |~~[#360](https://github.com/irssi/scripts.irssi.org/pull/360)~~
 [               tvmusor ](Test/tvmusor/)|  ✔   |  ✘   |  ✔   | 17   |  ☡   | (c) | | connection to the webpage broken 
 [         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| | connection to the webpage broken 
