@@ -16,7 +16,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ~~[               hddtemp ](Test/hddtemp/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) |~~[#370](https://github.com/irssi/scripts.irssi.org/pull/370)~~ |&Irssi::statusbar_item_register
 ~~[              hitcount ](Test/hitcount/)~~|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)|~~[#363](https://github.com/irssi/scripts.irssi.org/pull/363)~~| compile error
 [             irc_chess ](Test/irc_chess/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | connection error
-[            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cachehttp://irc-galleria.net/list.php
+[            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache http://irc-galleria.net/list.php
 [                irssiq ](Test/irssiq/)|  ✘   |  ✔   |  ✘   | 50   |  ☡   | (c)| | Net::vICQ.pm
 [                  isdn ](Test/isdn/)|  ✘   |  ✔   |  ✘   | 10   |  ☡   | (c)| |  Can't open isdnlog
 [                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm
