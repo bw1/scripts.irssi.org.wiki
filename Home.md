@@ -52,7 +52,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [              localize ](Test/localize/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
 [              newsline ](Test/newsline/)|  ✔   |  ✔   |  ✘   | 34   |  ☡   | (c)
 [              nicklist ](Test/nicklist/)|  ✔   |  ✔   |  ✘   | 17   |  ☡   | (c)
-[                ogg123 ](Test/ogg123/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c)
+[                ogg123 ](Test/ogg123/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c) | [#378](https://github.com/irssi/scripts.irssi.org/pull/378)
 [               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
 [                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
 [                 query ](Test/query/)|  ✔   |  ✔   |  ✘   | 30   |  ☡   | (c)
