@@ -51,11 +51,11 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [                 kicks ](Test/kicks/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
 [              localize ](Test/localize/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
 [              newsline ](Test/newsline/)|  ✔   |  ✔   |  ✘   | 34   |  ☡   | (c)
-[              nicklist ](Test/nicklist/)|  ✔   |  ✔   |  ✘   | 17   |  ☡   | (c) | [#379](https://github.com/irssi/scripts.irssi.org/pull/379)
+~~[              nicklist ](Test/nicklist/)~~|  ✔   |  ✔   |  ✘   | 17   |  ☡   | (c) | ~~[#379](https://github.com/irssi/scripts.irssi.org/pull/379)~~
 ~~[                ogg123 ](Test/ogg123/)~~|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c) | ~~[#378](https://github.com/irssi/scripts.irssi.org/pull/378)~~
 [               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
 [                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
-[                 query ](Test/query/)|  ✔   |  ✔   |  ✘   | 30   |  ☡   | (c)| [#380](https://github.com/irssi/scripts.irssi.org/pull/380)
+~~[                 query ](Test/query/)~~|  ✔   |  ✔   |  ✘   | 30   |  ☡   | (c)| ~~[#380](https://github.com/irssi/scripts.irssi.org/pull/380)~~
 [                  quiz ](Test/quiz/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c)
 [            quizmaster ](Test/quizmaster/)|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c)
 [         quizmaster-fr ](Test/quizmaster-fr/)|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c)
