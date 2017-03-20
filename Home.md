@@ -11,7 +11,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
 [              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) | | bulit-in SASL
 ~~[             colorkick ](Test/colorkick/)~~|  ✘   |  ✘   |  ✔   | 14   |  ☡   | (c)|~~[#362](https://github.com/irssi/scripts.irssi.org/pull/362)~~| compile error
-[            connectcmd ](Test/connectcmd/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)|[#373](https://github.com/irssi/scripts.irssi.org/pull/373) | irssi::OPEN
+~~[            connectcmd ](Test/connectcmd/)~~|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)|~~[#373](https://github.com/irssi/scripts.irssi.org/pull/373)~~ | irssi::OPEN
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan
 ~~[               hddtemp ](Test/hddtemp/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) |~~[#370](https://github.com/irssi/scripts.irssi.org/pull/370)~~ |&Irssi::statusbar_item_register
 ~~[              hitcount ](Test/hitcount/)~~|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)|~~[#363](https://github.com/irssi/scripts.irssi.org/pull/363)~~| compile error
@@ -28,7 +28,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ~~[                 pager ](Test/pager/)~~|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|~~[#361](https://github.com/irssi/scripts.irssi.org/pull/361)~~| compile error
 ~~[                quizgr ](Test/quizgr/)~~|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)|~~[#369](https://github.com/irssi/scripts.irssi.org/pull/369)~~ | compile error
 ~~[              randaway ](Test/randaway/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c)|~~[#368](https://github.com/irssi/scripts.irssi.org/pull/368)~~ | compile error
-[              scroller ](Test/scroller/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|[#371](https://github.com/irssi/scripts.irssi.org/pull/371) |&Irssi::statusbar_item_register
+~~[              scroller ](Test/scroller/)~~|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|~~[#371](https://github.com/irssi/scripts.irssi.org/pull/371)~~ |&Irssi::statusbar_item_register
 [                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register, http://informer2.comdirect.de
 [      wordcompletition ](Test/wordcompletition/)|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) | [#376](https://github.com/irssi/scripts.irssi.org/pull/376) | mysql
 [                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| |Data::Dumper, http://informer2.comdirect.de
@@ -52,7 +52,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [              localize ](Test/localize/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
 [              newsline ](Test/newsline/)|  ✔   |  ✔   |  ✘   | 34   |  ☡   | (c)
 [              nicklist ](Test/nicklist/)|  ✔   |  ✔   |  ✘   | 17   |  ☡   | (c)
-[                ogg123 ](Test/ogg123/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c) | [#378](https://github.com/irssi/scripts.irssi.org/pull/378)
+~~[                ogg123 ](Test/ogg123/)~~|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c) | ~~[#378](https://github.com/irssi/scripts.irssi.org/pull/378)~~
 [               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
 [                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
 [                 query ](Test/query/)|  ✔   |  ✔   |  ✘   | 30   |  ☡   | (c)
