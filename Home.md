@@ -44,8 +44,8 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| | connection to the webpage broken 
 
 ### CRIT
-|                                 | LOAD | HDR | CRIT | SCORE | PASS | | issue
-|----: | :--: | :-: | :--: | ----: | :---: | --- | ---
+|                                 | L | H | C | S | P | | i/p | notice
+|----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 [              babelirc ](Test/babelirc/)|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c)
 [                   dau ](Test/dau/)|  ✔   |  ✔   |  ✘   | 58   |  ☡   | (c) | [#377](https://github.com/irssi/scripts.irssi.org/pull/377)
 [                 kicks ](Test/kicks/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
@@ -54,7 +54,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [              nicklist ](Test/nicklist/)|  ✔   |  ✔   |  ✘   | 17   |  ☡   | (c)
 [                ogg123 ](Test/ogg123/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c)
 [               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
-[                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c)
+[                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
 [                 query ](Test/query/)|  ✔   |  ✔   |  ✘   | 30   |  ☡   | (c)
 [                  quiz ](Test/quiz/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c)
 [            quizmaster ](Test/quizmaster/)|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c)
