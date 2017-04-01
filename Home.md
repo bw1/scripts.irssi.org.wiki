@@ -49,7 +49,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [              babelirc ](Test/babelirc/)|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c) | [#384](https://github.com/irssi/scripts.irssi.org/issues/384)| WWW-Babelfish
 ~~[                   dau ](Test/dau/)~~|  ✔   |  ✔   |  ✘   | 58   |  ☡   | (c) | ~~[#377](https://github.com/irssi/scripts.irssi.org/pull/377)~~
 [                 kicks ](Test/kicks/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c) | [#386](https://github.com/irssi/scripts.irssi.org/pull/386)
-[              localize ](Test/localize/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c)
+[              localize ](Test/localize/)|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c) | [#387](https://github.com/irssi/scripts.irssi.org/pull/387)
 [              newsline ](Test/newsline/)|  ✔   |  ✔   |  ✘   | 34   |  ☡   | (c)
 ~~[              nicklist ](Test/nicklist/)~~|  ✔   |  ✔   |  ✘   | 17   |  ☡   | (c) | ~~[#379](https://github.com/irssi/scripts.irssi.org/pull/379)~~
 ~~[                ogg123 ](Test/ogg123/)~~|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c) | ~~[#378](https://github.com/irssi/scripts.irssi.org/pull/378)~~
