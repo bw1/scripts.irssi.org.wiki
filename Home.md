@@ -59,4 +59,4 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [                  quiz ](Test/quiz/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c)
 [            quizmaster ](Test/quizmaster/)|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c)
 [         quizmaster-fr ](Test/quizmaster-fr/)|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c)
-[           sysinfoplus ](Test/sysinfoplus/)|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c) | [#389)](https://github.com/irssi/scripts.irssi.org/pull/389)
+~~[           sysinfoplus ](Test/sysinfoplus/)~~|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c) | ~~[#389](https://github.com/irssi/scripts.irssi.org/pull/389)~~
