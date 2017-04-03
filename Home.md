@@ -56,7 +56,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
 [                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
 ~~[                 query ](Test/query/)~~|  ✔   |  ✔   |  ✘   | 30   |  ☡   | (c)| ~~[#380](https://github.com/irssi/scripts.irssi.org/pull/380)~~
-[                  quiz ](Test/quiz/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c) | [](https://github.com/irssi/scripts.irssi.org/pull/390)
+[                  quiz ](Test/quiz/)|  ✔   |  ✔   |  ✘   |  8   |  ☡   | (c) | [#390](https://github.com/irssi/scripts.irssi.org/pull/390)
 [            quizmaster ](Test/quizmaster/)|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c)
 [         quizmaster-fr ](Test/quizmaster-fr/)|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c)
 ~~[           sysinfoplus ](Test/sysinfoplus/)~~|  ✔   |  ✔   |  ✘   | 27   |  ☡   | (c) | ~~[#389](https://github.com/irssi/scripts.irssi.org/pull/389)~~
