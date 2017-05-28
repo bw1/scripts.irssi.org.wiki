@@ -41,7 +41,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ~~[              topicsed ](Test/topicsed/)~~|  ✔   |  ✘   |  ✘   | 18   |  ☡   | (c) | ~~[#375](https://github.com/irssi/scripts.irssi.org/pull/375)~~
 ~~[              translit ](Test/translit/)~~|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) |~~[#360](https://github.com/irssi/scripts.irssi.org/pull/360)~~
 [               tvmusor ](Test/tvmusor/)|  ✔   |  ✘   |  ✔   | 17   |  ☡   | (c) | | connection to the webpage broken 
-[         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| | connection to the webpage broken 
+[         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| [#411](https://github.com/irssi/scripts.irssi.org/pull/411)| connection to the webpage broken 
 
 ### CRIT
 |                                 | L | H | C | S | P | | i/p | notice
