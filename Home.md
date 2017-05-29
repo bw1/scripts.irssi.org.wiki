@@ -19,8 +19,8 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache http://irc-galleria.net/list.php
 [                irssiq ](Test/irssiq/)|  ✘   |  ✔   |  ✘   | 50   |  ☡   | (c)| | Net::vICQ.pm
 [                  isdn ](Test/isdn/)|  ✘   |  ✔   |  ✘   | 10   |  ☡   | (c)| |  Can't open isdnlog
-[                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm
-[             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm
+[                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu
+[             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu
 [              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) | | Warning: log2ansi is should not run from within irssi
 ~~[                mangle ](Test/mangle/)~~|  ✘   |  ✔   |  ✘   | 23   |  ☡   | (c)| ~~[#372](https://github.com/irssi/scripts.irssi.org/pull/372)~~ |&Irssi::statusbar_item_register
 [                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | osd_cat ✔
