@@ -7,9 +7,6 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ### LOAD
 |                                 | L | H | C | S | P | | issue | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
-[              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | ~~[#358](https://github.com/irssi/scripts.irssi.org/issues/358)~~ |dcop
-[         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
-[              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) | | bulit-in SASL
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan
 [             irc_chess ](Test/irc_chess/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | connection error
 [            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache http://irc-galleria.net/list.php
@@ -22,6 +19,26 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register, http://informer2.comdirect.de
 [                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| |Data::Dumper, http://informer2.comdirect.de
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |Irssi::XMMSInfo <- no cpan
+
+### HDR
+|                                 | L | H | C | S | P | | i/p | notice
+|----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+[               tvmusor ](Test/tvmusor/)|  ✔   |  ✘   |  ✔   | 17   |  ☡   | (c) | | connection to the webpage broken 
+[         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| [#411](https://github.com/irssi/scripts.irssi.org/pull/411)| connection to the webpage broken 
+
+### CRIT
+|                                 | L | H | C | S | P | | i/p | notice
+|----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+[              babelirc ](Test/babelirc/)|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c) | [#384](https://github.com/irssi/scripts.irssi.org/issues/384)| WWW-Babelfish
+[               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
+[                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
+
+### old
+|                                 | L | H | C | S | P | | i/p | notice
+|----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+[         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
+[              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) | | bulit-in SASL
+[              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | ~~[#358](https://github.com/irssi/scripts.irssi.org/issues/358)~~ |dcop
 ~~[             colorkick ](Test/colorkick/)~~|  ✘   |  ✘   |  ✔   | 14   |  ☡   | (c)|~~[#362](https://github.com/irssi/scripts.irssi.org/pull/362)~~| compile error
 ~~[            connectcmd ](Test/connectcmd/)~~|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)|~~[#373](https://github.com/irssi/scripts.irssi.org/pull/373)~~ | irssi::OPEN
 ~~[               hddtemp ](Test/hddtemp/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) |~~[#370](https://github.com/irssi/scripts.irssi.org/pull/370)~~ |&Irssi::statusbar_item_register
@@ -33,22 +50,9 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ~~[              randaway ](Test/randaway/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c)|~~[#368](https://github.com/irssi/scripts.irssi.org/pull/368)~~ | compile error
 ~~[              scroller ](Test/scroller/)~~|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)|~~[#371](https://github.com/irssi/scripts.irssi.org/pull/371)~~ |&Irssi::statusbar_item_register
 ~~[      wordcompletition ](Test/wordcompletition/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) | ~~[#376](https://github.com/irssi/scripts.irssi.org/pull/376)~~ | mysql
-
-### HDR
-|                                 | L | H | C | S | P | | i/p | notice
-|----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
-[               tvmusor ](Test/tvmusor/)|  ✔   |  ✘   |  ✔   | 17   |  ☡   | (c) | | connection to the webpage broken 
-[         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| [#411](https://github.com/irssi/scripts.irssi.org/pull/411)| connection to the webpage broken 
 ~~[               dccself ](Test/dccself/)~~|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) | ~~[#359](https://github.com/irssi/scripts.irssi.org/pull/359)~~
 ~~[              topicsed ](Test/topicsed/)~~|  ✔   |  ✘   |  ✘   | 18   |  ☡   | (c) | ~~[#375](https://github.com/irssi/scripts.irssi.org/pull/375)~~
 ~~[              translit ](Test/translit/)~~|  ✔   |  ✘   |  ✔   |  8   |  ☡   | (c) |~~[#360](https://github.com/irssi/scripts.irssi.org/pull/360)~~
-
-### CRIT
-|                                 | L | H | C | S | P | | i/p | notice
-|----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
-[              babelirc ](Test/babelirc/)|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c) | [#384](https://github.com/irssi/scripts.irssi.org/issues/384)| WWW-Babelfish
-[               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
-[                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
 ~~[                   dau ](Test/dau/)~~|  ✔   |  ✔   |  ✘   | 58   |  ☡   | (c) | ~~[#377](https://github.com/irssi/scripts.irssi.org/pull/377)~~
 ~~[                 kicks ](Test/kicks/)~~|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c) | ~~[#386](https://github.com/irssi/scripts.irssi.org/pull/386)~~
 ~~[              localize ](Test/localize/)~~|  ✔   |  ✔   |  ✘   | 37   |  ☡   | (c) | ~~[#387](https://github.com/irssi/scripts.irssi.org/pull/387)~~
