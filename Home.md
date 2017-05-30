@@ -29,7 +29,6 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ### CRIT
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
-[              babelirc ](Test/babelirc/)|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c) | [#384](https://github.com/irssi/scripts.irssi.org/issues/384)| WWW-Babelfish
 [               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
 [                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
 
@@ -39,6 +38,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
 [              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) | | bulit-in SASL
 [              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | ~~[#358](https://github.com/irssi/scripts.irssi.org/issues/358)~~ |dcop
+~~[              babelirc ](Test/babelirc/)~~|  ✔   |  ✔   |  ✘   | 36   |  ☡   | (c) | ~~[#384](https://github.com/irssi/scripts.irssi.org/issues/384)~~| WWW-Babelfish
 ~~[             colorkick ](Test/colorkick/)~~|  ✘   |  ✘   |  ✔   | 14   |  ☡   | (c)|~~[#362](https://github.com/irssi/scripts.irssi.org/pull/362)~~| compile error
 ~~[            connectcmd ](Test/connectcmd/)~~|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)|~~[#373](https://github.com/irssi/scripts.irssi.org/pull/373)~~ | irssi::OPEN
 ~~[               hddtemp ](Test/hddtemp/)~~|  ✘   |  ✔   |  ✔   |  9   |  ☡   | (c) |~~[#370](https://github.com/irssi/scripts.irssi.org/pull/370)~~ |&Irssi::statusbar_item_register
