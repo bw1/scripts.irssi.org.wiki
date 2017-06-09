@@ -24,7 +24,6 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 [               tvmusor ](Test/tvmusor/)|  ✔   |  ✘   |  ✔   | 17   |  ☡   | (c) | | connection to the webpage broken 
-[         mkshorterlink ](Test/mkshorterlink/)|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| [#411](https://github.com/irssi/scripts.irssi.org/pull/411)| connection to the webpage broken 
 
 ### CRIT
 |                                 | L | H | C | S | P | | i/p | notice
@@ -35,6 +34,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ### old
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+~~[         mkshorterlink ](Test/mkshorterlink/)~~|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| ~~[#411](https://github.com/irssi/scripts.irssi.org/pull/411)~~| connection to the webpage broken 
 [         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
 [              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) | | bulit-in SASL
 [              amaroknp ](Test/amaroknp/)|  ✘   |  ✔   |  ✔   |  5   |  ☡   | (c) | ~~[#358](https://github.com/irssi/scripts.irssi.org/issues/358)~~ |dcop
