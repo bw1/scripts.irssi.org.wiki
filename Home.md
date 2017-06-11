@@ -7,7 +7,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ### LOAD
 |                                 | L | H | C | S | P | | issue | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
-[               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan
+[               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan ✔ 
 [             irc_chess ](Test/irc_chess/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | connection error
 [            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache http://irc-galleria.net/list.php
 [                irssiq ](Test/irssiq/)|  ✘   |  ✔   |  ✘   | 50   |  ☡   | (c)| | Net::vICQ.pm
