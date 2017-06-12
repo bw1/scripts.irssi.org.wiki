@@ -7,18 +7,17 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ### LOAD
 |                                 | L | H | C | S | P | | issue | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
-[               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan ✔ 
 [             irc_chess ](Test/irc_chess/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | connection error
 [            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache http://irc-galleria.net/list.php
 [                irssiq ](Test/irssiq/)|  ✘   |  ✔   |  ✘   | 50   |  ☡   | (c)| | Net::vICQ.pm
 [                  isdn ](Test/isdn/)|  ✘   |  ✔   |  ✘   | 10   |  ☡   | (c)| |  Can't open isdnlog
-[                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
-[             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
-[              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) | | Warning: log2ansi is should not run from within irssi
-[                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | osd_cat ✔
 [                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register, http://informer2.comdirect.de
 [                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| |Data::Dumper, http://informer2.comdirect.de
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |Irssi::XMMSInfo <- no cpan
+[               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan ✔ 
+[                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | osd_cat ✔
+[                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
+[             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 
 ### HDR
 |                                 | L | H | C | S | P | | i/p | notice
@@ -34,6 +33,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ### old
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+[              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) | | Warning: log2ansi is should not run from within irssi
 ~~[         mkshorterlink ](Test/mkshorterlink/)~~|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| ~~[#411](https://github.com/irssi/scripts.irssi.org/pull/411)~~| connection to the webpage broken 
 [         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
 [              cap_sasl ](Test/cap_sasl/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c) | | bulit-in SASL
