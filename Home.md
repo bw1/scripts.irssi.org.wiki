@@ -15,7 +15,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| |Data::Dumper, http://informer2.comdirect.de
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |Irssi::XMMSInfo <- no cpan
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan ✔ 
-[                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| | osd_cat ✔
+[                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| [#415](https://github.com/irssi/scripts.irssi.org/pull/415)| osd_cat ✔
 [                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 [             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 
