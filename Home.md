@@ -15,7 +15,6 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [                 xetra ](Test/xetra/)|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)| |Data::Dumper, http://informer2.comdirect.de
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |Irssi::XMMSInfo <- no cpan
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan ✔ 
-[                   osd ](Test/osd/)|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| [#415](https://github.com/irssi/scripts.irssi.org/pull/415)| osd_cat ✔
 [                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 [             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 
@@ -33,6 +32,7 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 ### old
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+~~[                   osd ](Test/osd/)~~|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| ~~[#415](https://github.com/irssi/scripts.irssi.org/pull/415)~~| osd_cat ✔
 [              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) | | Warning: log2ansi is should not run from within irssi
 ~~[         mkshorterlink ](Test/mkshorterlink/)~~|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| ~~[#411](https://github.com/irssi/scripts.irssi.org/pull/411)~~| connection to the webpage broken 
 [         cap_sasl_fail ](Test/cap_sasl_fail/)|  ✘   |  ✔   |  ✔   |  2   |  ☡   | (c) | |please use .. instead of this script
