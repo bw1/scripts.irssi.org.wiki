@@ -17,6 +17,9 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan ✔ 
 [                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 [             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
+email_privmsgs |✘ 	|✔ 	|✔ 	|3 	|☡ 
+idonkey |✘ 	|✔ 	|✔ 	|13 	|☡
+vidinfo |✘ 	|✔ 	|✔ 	|4 	|☡
 
 ### HDR
 |                                 | L | H | C | S | P | | i/p | notice
