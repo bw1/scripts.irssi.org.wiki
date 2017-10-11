@@ -19,7 +19,6 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [             l33tmusic ](Test/l33tmusic/)|  ✘   |  ✔   |  ✔   |  6   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 email_privmsgs |✘ 	|✔ 	|✔ 	|3 	|☡ 
 idonkey |✘ 	|✔ 	|✔ 	|13 	|☡
-vidinfo |✘ 	|✔ 	|✔ 	|4 	|☡
 
 ### HDR
 |                                 | L | H | C | S | P | | i/p | notice
@@ -35,6 +34,7 @@ vidinfo |✘ 	|✔ 	|✔ 	|4 	|☡
 ### old
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+~~vidinfo~~ |✘ 	|✔ 	|✔ 	|4 	|☡ |~~[#432](https://github.com/irssi/scripts.irssi.org/pull/432)~~|
 ~~[                   osd ](Test/osd/)~~|  ✘   |  ✔   |  ✔   |  8   |  ☡   | (c)| ~~[#415](https://github.com/irssi/scripts.irssi.org/pull/415)~~| osd_cat ✔
 [              log2ansi ](Test/log2ansi/)|  ✘   |  ✘   |  ✔   | 15   |  ☡   | (c) | | Warning: log2ansi is should not run from within irssi
 ~~[         mkshorterlink ](Test/mkshorterlink/)~~|  ✔   |  ✘   |  ✔   | 14   |  ☡   | (c)| ~~[#411](https://github.com/irssi/scripts.irssi.org/pull/411)~~| connection to the webpage broken 
