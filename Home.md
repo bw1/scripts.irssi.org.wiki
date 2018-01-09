@@ -11,7 +11,6 @@ sha1-id: 2716cf49e885fe28ce74932cc0a9ae569f547e90
 [            ircgallery ](Test/ircgallery/)|  ✘   |  ✔   |  ✔   |  7   |  ☡   | (c)| | can't create cache http://irc-galleria.net/list.php
 [                irssiq ](Test/irssiq/)|  ✘   |  ✔   |  ✘   | 50   |  ☡   | (c)| | Net::vICQ.pm
 [                  isdn ](Test/isdn/)|  ✘   |  ✔   |  ✘   | 10   |  ☡   | (c)| |  Can't open isdnlog
-[                stocks ](Test/stocks/)|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)| |&Irssi::statusbar_item_register, http://informer2.comdirect.de
 [              xmmsinfo ](Test/xmmsinfo/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| |Irssi::XMMSInfo <- no cpan
 [               dnsspam ](Test/dnsspam/)|  ✘   |  ✔   |  ✔   |  4   |  ☡   | (c)| | spamcalc::SpamCalc <- no cpan ✔ 
 [                ixmmsa ](Test/ixmmsa/)|  ✘   |  ✔   |  ✔   |  3   |  ☡   | (c)| | Can't locate Xmms.pm <- xmms <- x ubuntu ✔
@@ -32,6 +31,7 @@ idonkey |✘ 	|✔ 	|✔ 	|13 	|☡
 ### old
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+~~[                stocks ](Test/stocks/)~~|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)|~~#461~~ |&Irssi::statusbar_item_register, http://informer2.comdirect.de
 ~~[                 xetra ](Test/xetra/)~~|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)|~~#458~~ |Data::Dumper, http://informer2.comdirect.de
 ~~email_privmsgs~~ |✘ 	|✔ 	|✔ 	|3 	|☡ ||~~[#443](https://github.com/irssi/scripts.irssi.org/pull/443)~~|
 ~~vidinfo~~ |✘ 	|✔ 	|✔ 	|4 	|☡ ||~~[#432](https://github.com/irssi/scripts.irssi.org/pull/432)~~|
