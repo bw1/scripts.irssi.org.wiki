@@ -1,8 +1,8 @@
-#Some scripts/updates I'd like to see [#7](https://github.com/irssi/scripts.irssi.org/issues/7)
+# Some scripts/updates I'd like to see [#7](https://github.com/irssi/scripts.irssi.org/issues/7)
 
-[ack.pl](https://raw.githubusercontent.com/rcaputo/irssi-ack/master/ack.pl)
-  * last commit 2012-04-07
-  * main branch yitz
+~~[ack.pl](https://raw.githubusercontent.com/rcaputo/irssi-ack/master/ack.pl)~~
+~~  * last commit 2012-04-07~~
+~~  * main branch yitz~~
 
 [cap-extjoin.pl](https://raw.githubusercontent.com/mquin/irssi-scripts/master/cap-extjoin.pl)
   * last commit 2017-12-12
