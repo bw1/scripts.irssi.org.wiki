@@ -1,5 +1,5 @@
 ## sontiges
-  * [issue_7](issue_7.md)
+  * [issue_7](issue_7)
 
 ## broken scripts
 
