@@ -22,9 +22,14 @@
     * last commit 2015-01-15
     * version 1.2
 
-  * [query_whois.pl](http://explodingferret.com/linux/irssi/query_whois.pl)
-    * 2008-02-18
-	* version 0.02
-	* sehr klein
+[query_whois.pl](http://explodingferret.com/linux/irssi/query_whois.pl)
+  * lt ftp 2008-02-18
+  * lt file 2008-09-22
+  * version 0.02
+  * sehr klein
+  * [github](https://github.com/ferret)
+  * [query_whois.pl](https://github.com/incognico/irssi-stuff/blob/master/scripts/query_whois.pl)
+    * version 0.01-r1
+	* 2008-09-22
 
 [title.pl](https://dgl.cx/irssi/title.pl)
