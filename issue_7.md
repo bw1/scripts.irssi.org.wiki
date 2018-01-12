@@ -16,6 +16,13 @@
     * version 0.01-r1
 	* 2008-09-22
 
+~~[title.pl](https://dgl.cx/irssi/title.pl)~~
+
+  * version 3.2b
+  * 2003-01-22
+  * [3.2](https://github.com/rookah/dotfiles/commit/416265b9f5c310333bbf47dd08b83bc4f249d684)
+  * [3.2b](https://github.com/rookah/dotfiles/commit/416265b9f5c310333bbf47dd08b83bc4f249d684)
+  
 * * *
 
 [cap-extjoin.pl](https://raw.githubusercontent.com/mquin/irssi-scripts/master/cap-extjoin.pl)
@@ -39,10 +46,3 @@
     * last commit 2015-01-15
     * version 1.2
 
-[title.pl](https://dgl.cx/irssi/title.pl)
-
-
-	print "hallo";
-	while (adf) {
-		print "hallo";
-	}
