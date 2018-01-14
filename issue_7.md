@@ -23,6 +23,16 @@
   * [3.2](https://github.com/rookah/dotfiles/commit/416265b9f5c310333bbf47dd08b83bc4f249d684)
   * [3.2b](https://github.com/rookah/dotfiles/commit/416265b9f5c310333bbf47dd08b83bc4f249d684)
   
+[banaffects.pl](http://tomaw.net/irssi/banaffects.pl)
+
+  * version 0.2
+  * 2006-01-31
+  * [banaffects_sd.pl](https://github.com/incognico/irssi-stuff)
+    * last commit 2015-01-15
+    * version 1.2
+
+[bantime.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/bantime.pl)
+
 * * *
 
 [cap-extjoin.pl](https://raw.githubusercontent.com/mquin/irssi-scripts/master/cap-extjoin.pl)
@@ -32,17 +42,7 @@
   * +2 scripts
 
 [quakequit.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/quakequit.pl)
-[bantime.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/bantime.pl)
 
   * last commit 2015-01-09
   * :)
   * +8 scripts
-
-[banaffects.pl](http://tomaw.net/irssi/banaffects.pl)
-
-  * version 0.2
-  * 2006-01-31
-  * [banaffects_sd.pl](https://github.com/incognico/irssi-stuff)
-    * last commit 2015-01-15
-    * version 1.2
-
