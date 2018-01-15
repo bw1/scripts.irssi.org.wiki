@@ -32,6 +32,11 @@
     * version 1.2
 
 [bantime.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/bantime.pl)
+[quakequit.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/quakequit.pl)
+
+  * last commit 2015-01-09
+  * :)
+  * +8 scripts
 
 * * *
 
@@ -41,8 +46,3 @@
   * :)
   * +2 scripts
 
-[quakequit.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/quakequit.pl)
-
-  * last commit 2015-01-09
-  * :)
-  * +8 scripts
