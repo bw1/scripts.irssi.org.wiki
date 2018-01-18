@@ -38,11 +38,11 @@
   * :)
   * +8 scripts
 
-* * *
-
 [cap-extjoin.pl](https://raw.githubusercontent.com/mquin/irssi-scripts/master/cap-extjoin.pl)
 
   * last commit 2017-12-12
   * :)
   * +2 scripts
+
+* * *
 
