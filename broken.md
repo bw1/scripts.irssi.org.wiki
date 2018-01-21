@@ -26,7 +26,7 @@ idonkey |✘ 	|✔ 	|✔ 	|13 	|☡
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
 [               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
-[                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
+[                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | #470 | BUG
 
 ### old
 |                                 | L | H | C | S | P | | i/p | notice
