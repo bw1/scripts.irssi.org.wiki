@@ -25,8 +25,8 @@ idonkey |✘ 	|✔ 	|✔ 	|13 	|☡
 ### CRIT
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
-[               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c)
-[                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | #470 | BUG
+[               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c) | #470
+[                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
 
 ### old
 |                                 | L | H | C | S | P | | i/p | notice
