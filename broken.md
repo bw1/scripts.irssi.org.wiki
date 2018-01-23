@@ -25,12 +25,12 @@ idonkey |✘ 	|✔ 	|✔ 	|13 	|☡ | | | interface to mldonkey broken
 ### CRIT
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
-[               oidenty ](Test/oidenty/)|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c) | #470
 [                    on ](Test/on/)|  ✔   |  ✔   |  ✘   | 20   |  ☡   | (c) | | BUG
 
 ### old
 |                                 | L | H | C | S | P | | i/p | notice
 |----: | :--: | :-: | :--: | ----: | :---: | --- | --- | ---
+~~[               oidenty ](Test/oidenty/)~~|  ✔   |  ✔   |  ✘   | 13   |  ☡   | (c) | ~~#470~~
 ~~[                stocks ](Test/stocks/)~~|  ✘   |  ✔   |  ✔   | 12   |  ☡   | (c)|~~#461~~ |&Irssi::statusbar_item_register, http://informer2.comdirect.de
 ~~[                 xetra ](Test/xetra/)~~|  ✘   |  ✔   |  ✔   | 11   |  ☡   | (c)|~~#458~~ |Data::Dumper, http://informer2.comdirect.de
 ~~email_privmsgs~~ |✘ 	|✔ 	|✔ 	|3 	|☡ ||~~[#443](https://github.com/irssi/scripts.irssi.org/pull/443)~~|
