@@ -5,7 +5,7 @@
 * last commit 2012-04-07
 * main branch yitz
 
-[query_whois.pl](http://explodingferret.com/linux/irssi/query_whois.pl)
+~~[query_whois.pl](http://explodingferret.com/linux/irssi/query_whois.pl)~~
 
   * lt ftp 2008-02-18
   * lt file 2008-09-22
@@ -23,7 +23,7 @@
   * [3.2](https://github.com/rookah/dotfiles/commit/416265b9f5c310333bbf47dd08b83bc4f249d684)
   * [3.2b](https://github.com/rookah/dotfiles/commit/416265b9f5c310333bbf47dd08b83bc4f249d684)
   
-[banaffects.pl](http://tomaw.net/irssi/banaffects.pl)
+~~[banaffects.pl](http://tomaw.net/irssi/banaffects.pl)~~
 
   * version 0.2
   * 2006-01-31
@@ -31,18 +31,17 @@
     * last commit 2015-01-15
     * version 1.2
 
-[bantime.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/bantime.pl)
-[quakequit.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/quakequit.pl)
+~~[bantime.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/bantime.pl)~~
+~~[quakequit.pl](https://raw.githubusercontent.com/phyber/irssi-scripts/master/quakequit.pl)~~
 
   * last commit 2015-01-09
   * :)
   * +8 scripts
 
-[cap-extjoin.pl](https://raw.githubusercontent.com/mquin/irssi-scripts/master/cap-extjoin.pl)
+~~[cap-extjoin.pl](https://raw.githubusercontent.com/mquin/irssi-scripts/master/cap-extjoin.pl)~~
 
   * last commit 2017-12-12
   * :)
   * +2 scripts
 
 * * *
-
