@@ -30,13 +30,14 @@ foreach ( @{$dat} ) {
 	print fa "### $_->{filename}\n";
 	print fa "  * modified: $_->{modified}\n";
 	print fa "  * description: $_->{description}\n";
+	print fa "  * version: $_->{version}\n";
 
 	if (exists $_->{travisfail}) {
-		print fa "  * travisfail: $_->{travisfail}\n";
+		print fa "  * **travisfail: $_->{travisfail}**\n";
 	}
 
 	if (exists $_->{comments}) {
-		print fa "  * comments:\n";
+		print fa "  * **comments:**\n";
 		print fa "    * ",join("\n    * ", @{$_->{comments}});
 		print fa "\n";
 	}
