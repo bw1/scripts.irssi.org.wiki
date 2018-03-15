@@ -16,16 +16,22 @@
   * modified: 2002-03-05 14:55:29
   * description: This scripts sends unknown commands to the server
   * version: 0.0.2
+  * **comments:**
+    * check 2018-03-15
 
 ### paste_huggie.pl
   * modified: 2002-03-09 10:59:49
   * description: Paste reformats long pieces of text typically pasted into your client from webpages so that they fit nicely into your channel.  Width of client may be specified
   * version: 0.5
+  * **comments:**
+    * check 2018-03-15
 
 ### null.pl
   * modified: 2002-03-10 02:14:00
   * description: This script really does nothing. Sorry.
   * version: 1.00
+  * **comments:**
+    * check 2018-03-15
 
 ### figlet.pl
   * modified: 2002-03-10 14:46:00

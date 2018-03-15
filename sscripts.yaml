@@ -24,6 +24,8 @@
   version: 2.1.1
 - authors: Sebastian 'yath' Schmidt
   contact: yathen@web.de
+  comments:
+    - check 2018-03-15
   description: This scripts sends unknown commands to the server
   filename: dispatch.pl
   license: GNU GPLv2
@@ -32,6 +34,8 @@
   version: 0.0.2
 - authors: Simon Huggins
   commands: clear_buffer paste
+  comments:
+    - check 2018-03-15
   contact: huggie-irssi@earth.li
   description: Paste reformats long pieces of text typically pasted into your client from webpages so that they fit nicely into your channel.  Width of client may be specified
   filename: paste_huggie.pl
@@ -42,6 +46,8 @@
   version: 0.5
 - authors: Juerd
   contact: juerd@juerd.nl
+  comments:
+    - check 2018-03-15
   description: This script really does nothing. Sorry.
   filename: null.pl
   license: Public Domain
