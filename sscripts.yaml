@@ -683,6 +683,8 @@
   url: http://derwan.irssi.pl
   version: 1.0-rc5
 - authors: Pieter-Bas IJdens
+  comments:
+    - 'spamcalc::SpamCalc <- no cpan ✔'
   contact: irssi-scripts@nospam.mi4.org.uk
   description: Checks for DNS Spam on JOIN
   filename: dnsspam.pl
@@ -693,8 +695,6 @@
   travisfail: LOAD
   url: http://pieter-bas.ijdens.com/irssi/
   version: 1.0.0
-  comments:
-    - 'spamcalc::SpamCalc <- no cpan ✔'
 - authors: Pieter-Bas IJdens
   commands: joininfo
   contact: irssi-scripts@nospam.mi4.org.uk
@@ -786,6 +786,8 @@
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 0.4
 - authors: Kristof Korwisi
+  comments:
+    - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
   contact: kk@manoli.im-dachgeschoss.de
   description: '/xmms announces which _file_ is currently playing. E.g.  Currently playing: "Kieran Halpin & Band - Mirror Town.mp3"'
   filename: ixmmsa.pl
@@ -796,8 +798,6 @@
   travisfail: LOAD
   url: http://manoli.im-dachgeschoss.de/~kk/
   version: 0.2+1
-  comments:
-    - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
 - authors: Tuomas Jormola
   comments:
     - 'Irssi::XMMSInfo <- no cpan'
@@ -1072,6 +1072,8 @@
   url: ''
   version: 20030208
 - authors: Stefan 'tommie' Tomanek
+  comments:
+    - interface to mldonkey broken
   contact: stefan@pico.ruhr.de
   description: equips Irssi with an interface to mldonkey
   filename: idonkey.pl
@@ -1081,8 +1083,6 @@
   name: iDonkey
   travisfail: LOAD
   version: 2004051601
-  comments:
-    - "interface to mldonkey broken"
 - authors: Stefan 'tommie' Tomanek
   comments:
     - Net::vICQ.pm
@@ -1514,6 +1514,8 @@
   url: http://www.penguin-breeder.org/irssi/
   version: v0.1
 - authors: Mikachu
+  comments:
+    - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
   contact: Mikachu @ quakenet|freenode|arcnet|oftc
   description: 'A script to show playing xmms song in channel or in a statusbar, and also control xmms. Be sure to read through the script to see all features.'
   filename: l33tmusic.pl
@@ -1523,8 +1525,6 @@
   name: l33t xmms music showing script
   travisfail: LOAD
   version: 2.01
-  comments:
-    - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
 - authors: Daenyth
   contact: Daenyth /at/ gmail /dot/ com
   description: 'When using tab completion on an empty input buffer, complete to the nick of the person who spoke most recently.'
@@ -1700,6 +1700,8 @@
   version: 1.1
 - authors: David Leadbeater
   commands: on
+  comments:
+    - BUG
   contact: dgl@dgl.cx
   description: "/on command - this is very simple and not really designed to be the same as ircII - it tries to fit into Irssi's usage style more than emulating ircII."
   filename: on.pl
@@ -1709,8 +1711,6 @@
   travisfail: CRIT
   url: http://irssi.dgl.cx/
   version: 1.12
-  comments:
-    - "BUG"
 - authors: "Maciek 'fahren' Freudenheim, David Leadbeater"
   commands: sping
   contact: fahren@bochnia.pl
@@ -2640,6 +2640,8 @@
   version: 0.01
 - authors: Gabor Nyeki
   commands: tvmusor
+  comments:
+    - connection to the webpage broken
   contact: bigmac@home.sirklabs.hu
   description: asks for the current tv-lineup from http://www.port.hu/
   filename: tvmusor.pl
@@ -2647,8 +2649,6 @@
   modified: 2014-10-24 23:01:30
   name: tvmusor
   travisfail: HDR
-  comments:
-    - "connection to the webpage broken"
 - authors: John Engelbrecht
   contact: jengelbr@yahoo.com
   description: IRC version of Social Commands
