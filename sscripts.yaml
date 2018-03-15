@@ -65,6 +65,9 @@
   version: 1.00
 - authors: Johan "Ion" Kiviniemi
   commands: kernel_version
+  comments:
+    - fix 2018-03-15
+    - 'pull #487'
   contact: ion at hassers.org
   description: Fetches the version(s) of the latest Linux kernel(s).
   filename: kernel.pl
@@ -617,6 +620,7 @@
   license: GPL
   modified: 2004-03-30 23:20:00
   name: amaroknp
+  travisfail: LOAD
   url: http://koti.mbnet.fi/ragdim/amaroknp/
   version: 0.10
 - authors: Geert Hauwaerts
@@ -686,6 +690,7 @@
   modified: 2005-03-10 00:00:00
   modules: spamcalc::SpamCalc
   name: dnsspam
+  travisfail: LOAD
   url: http://pieter-bas.ijdens.com/irssi/
   version: 1.0.0
 - authors: Pieter-Bas IJdens
@@ -798,6 +803,8 @@
   name: XMMSInfo
   url: http://shakti.tky.hut.fi/stuff.xml#irssi
   version: 1.01
+  comments:
+    - 'Irssi::XMMSInfo <- no cpan'
 - authors: Wouter Coekaerts
   contact: wouter@coekaerts.be
   description: 'show modes in parts, quits, kicks, topic changes or actions, like show_nickmode does for public messages'
@@ -1076,6 +1083,8 @@
   modules: Net::vICQ
   name: IrssiQ
   version: 2003231101
+  comments:
+    - 'Net::vICQ.pm'
 - authors: Stefan 'tommie' Tomanek
   commands: leodict
   contact: stefan@pico.ruhr.de
@@ -1391,6 +1400,7 @@
   license: GPL
   modified: 2008-05-22 13:14:17
   name: log2ansi
+  travisfail: 'LOAD,HDR'
   url: http://ninja.no/irssi/log2ansi
   version: 1.9
 - authors: Stefan 'tommie' Tomanek
@@ -2192,6 +2202,8 @@
   name: IRC-Chess
   url: none as yet
   version: 0.1
+  comments:
+    - 'braucht -> https://sourceforge.net/projects/irc-chess/files/irc-chess/irc-chess-0.1/ ✔'
 - authors: Erkki Seppälä
   commands: irccomplete_typowords
   contact: flux@inside.org
@@ -2209,7 +2221,10 @@
   license: GPL
   modified: 2014-10-17 22:54:13
   name: isdn
+  travisfail: 'LOAD,CRIT'
   version: 0.3
+  comments:
+    - "Can't open isdnlog"
 - authors: Filippo 'godog' Giunchedi
   contact: filippo\@esaurito.net
   description: Kicks (and bans) people with >= 4 dots in theirs hostname
@@ -2614,6 +2629,7 @@
   license: BSDL
   modified: 2014-10-24 23:01:30
   name: tvmusor
+  travisfail: HDR
 - authors: John Engelbrecht
   contact: jengelbr@yahoo.com
   description: IRC version of Social Commands
@@ -2946,8 +2962,11 @@
   license: Public Domain
   modified: 2015-02-02 14:02:20
   name: ircgallery
+  travisfail: LOAD
   url: http://irssi.org/
   version: 1.13
+  comments:
+    - "can't create cache http://irc-galleria.net/list.php"
 - authors: 'Marcin Rozycki, Mathieu Doidy'
   commands: article
   contact: derwan@irssi.pl
@@ -3770,6 +3789,7 @@
   license: GNU GPLv2 or later
   modified: 2017-01-16 16:43:50
   name: cap_sasl_fail
+  travisfail: LOAD
   version: 2.1
 - authors: Geert Hauwaerts
   commands: nickserv ns
@@ -4831,6 +4851,7 @@
   filename: trackbar22.pl
   modified: 2018-02-01 16:16:29
   name: trackbar22
+  travisfail: 'LOAD,HDR'
   version: 2.5
 - authors: "Peter 'kinlo' Leurs, Uwe Dudenhoeffer, Michiel Holtkamp, Nico R. Wohlgemuth, Geert Hauwaerts"
   commands: mark trackbar
