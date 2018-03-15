@@ -2,11 +2,15 @@
   * modified: 2002-03-04 22:47:00
   * description: Swap between green and white format for public messages. I think this helps readability. Assumes you haven't changed message formats.
   * version: 0.1
+  * **comments:**
+    * check 2018-03-15
 
 ### dns.pl
   * modified: 2002-03-04 22:47:00
   * description: /DNS <nick>|<host>|<ip> ...
   * version: 2.1.1
+  * **comments:**
+    * check 2018-03-15
 
 ### dispatch.pl
   * modified: 2002-03-05 14:55:29
@@ -45,6 +49,8 @@
   * modified: 2002-03-12 22:20:00
   * description: Answers "$nick: No." if you're away and someone asks are you online on a channel
   * version: 0.9
+  * **comments:**
+    * check 2018-03-15
 
 ### cloneprot.pl
   * modified: 2002-03-13 20:26:46

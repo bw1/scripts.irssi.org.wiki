@@ -1,6 +1,8 @@
 ---
 - authors: Timo 'cras' Sirainen
   contact: tss@iki.fi
+  comments:
+    - check 2018-03-15
   description: Swap between green and white format for public messages. I think this helps readability. Assumes you haven't changed message formats.
   filename: colorswap.pl
   license: Public Domain
@@ -10,6 +12,8 @@
   version: 0.1
 - authors: Timo 'cras' Sirainen
   commands: dns
+  comments:
+    - check 2018-03-15
   contact: tss@iki.fi
   description: /DNS <nick>|<host>|<ip> ...
   filename: dns.pl
@@ -78,6 +82,8 @@
   version: 0.9
 - authors: Johan "Ion" Kiviniemi
   contact: ion at hassers.org
+  comments:
+    - check 2018-03-15
   description: "Answers \"$nick: No.\" if you're away and someone asks are you online on a channel"
   filename: notonline.pl
   license: Public Domain
