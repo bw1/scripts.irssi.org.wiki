@@ -693,6 +693,8 @@
   travisfail: LOAD
   url: http://pieter-bas.ijdens.com/irssi/
   version: 1.0.0
+  comments:
+    - 'spamcalc::SpamCalc <- no cpan ✔'
 - authors: Pieter-Bas IJdens
   commands: joininfo
   contact: irssi-scripts@nospam.mi4.org.uk
@@ -791,9 +793,14 @@
   modified: 2006-10-27 00:00:00
   modules: Xmms Xmms::Remote
   name: iXMMSa
+  travisfail: LOAD
   url: http://manoli.im-dachgeschoss.de/~kk/
   version: 0.2+1
+  comments:
+    - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
 - authors: Tuomas Jormola
+  comments:
+    - 'Irssi::XMMSInfo <- no cpan'
   contact: tjormola@cc.hut.fi
   description: /xmmsinfo to tell what you're currently playing
   filename: xmmsinfo.pl
@@ -801,10 +808,9 @@
   modified: 2006-10-27 18:00:00
   modules: Irssi::XMMSInfo
   name: XMMSInfo
+  travisfail: LOAD
   url: http://shakti.tky.hut.fi/stuff.xml#irssi
   version: 1.01
-  comments:
-    - 'Irssi::XMMSInfo <- no cpan'
 - authors: Wouter Coekaerts
   contact: wouter@coekaerts.be
   description: 'show modes in parts, quits, kicks, topic changes or actions, like show_nickmode does for public messages'
@@ -1073,8 +1079,13 @@
   modified: 2008-05-17 17:39:11
   modules: HTML::Entities LWP::UserAgent
   name: iDonkey
+  travisfail: LOAD
   version: 2004051601
+  comments:
+    - "interface to mldonkey broken"
 - authors: Stefan 'tommie' Tomanek
+  comments:
+    - Net::vICQ.pm
   contact: stefan@pico.ruhr.de
   description: integrates ICQ instant-messaging into irssi
   filename: irssiq.pl
@@ -1082,9 +1093,8 @@
   modified: 2008-05-17 17:39:11
   modules: Net::vICQ
   name: IrssiQ
+  travisfail: 'LOAD,CRIT'
   version: 2003231101
-  comments:
-    - 'Net::vICQ.pm'
 - authors: Stefan 'tommie' Tomanek
   commands: leodict
   contact: stefan@pico.ruhr.de
@@ -1511,7 +1521,10 @@
   modified: 2008-09-04 21:12:26
   modules: Xmms Xmms::Remote
   name: l33t xmms music showing script
+  travisfail: LOAD
   version: 2.01
+  comments:
+    - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
 - authors: Daenyth
   contact: Daenyth /at/ gmail /dot/ com
   description: 'When using tab completion on an empty input buffer, complete to the nick of the person who spoke most recently.'
@@ -1693,8 +1706,11 @@
   license: GNU GPLv2 or later
   modified: 2014-06-15 18:53:08
   name: on.pl
+  travisfail: CRIT
   url: http://irssi.dgl.cx/
   version: 1.12
+  comments:
+    - "BUG"
 - authors: "Maciek 'fahren' Freudenheim, David Leadbeater"
   commands: sping
   contact: fahren@bochnia.pl
@@ -2194,16 +2210,17 @@
   url: http://www.penguin-breeder.org/irssi/
   version: 0.2
 - authors: kodgehopper (kodgehopper@netscape.net)
+  comments:
+    - braucht -> https://sourceforge.net/projects/irc-chess/files/irc-chess/irc-chess-0.1/ ✔
   contact: kodgehopper@netscape.net
   description: Chess server for IRC. Allows for multiple 2-player games to be played simultaneously
   filename: irc_chess.pl
   license: GNU GPL
   modified: 2014-10-17 22:54:13
   name: IRC-Chess
+  travisfail: LOAD
   url: none as yet
   version: 0.1
-  comments:
-    - 'braucht -> https://sourceforge.net/projects/irc-chess/files/irc-chess/irc-chess-0.1/ ✔'
 - authors: Erkki Seppälä
   commands: irccomplete_typowords
   contact: flux@inside.org
@@ -2215,6 +2232,8 @@
   url: http://xulfad.inside.org/~flux/software/irssi/
   version: 0.1
 - authors: Uli Baumann
+  comments:
+    - Can't open isdnlog
   contact: f-zappa@irc-muenster.de
   description: Displays incoming ISDN calls
   filename: isdn.pl
@@ -2223,8 +2242,6 @@
   name: isdn
   travisfail: 'LOAD,CRIT'
   version: 0.3
-  comments:
-    - "Can't open isdnlog"
 - authors: Filippo 'godog' Giunchedi
   contact: filippo\@esaurito.net
   description: Kicks (and bans) people with >= 4 dots in theirs hostname
@@ -2630,6 +2647,8 @@
   modified: 2014-10-24 23:01:30
   name: tvmusor
   travisfail: HDR
+  comments:
+    - "connection to the webpage broken"
 - authors: John Engelbrecht
   contact: jengelbr@yahoo.com
   description: IRC version of Social Commands
@@ -2956,6 +2975,8 @@
   url: http://piipiip.net/
   version: 1.0
 - authors: Timo 'cras' Sirainen
+  comments:
+    - can't create cache http://irc-galleria.net/list.php
   contact: tss@iki.fi
   description: 'Show IRC gallery (http://irc-galleria.net, finnish only) information on /WHOIS or /GALLERY'
   filename: ircgallery.pl
@@ -2965,8 +2986,6 @@
   travisfail: LOAD
   url: http://irssi.org/
   version: 1.13
-  comments:
-    - "can't create cache http://irc-galleria.net/list.php"
 - authors: 'Marcin Rozycki, Mathieu Doidy'
   commands: article
   contact: derwan@irssi.pl
@@ -3334,6 +3353,7 @@
   modified: 2015-12-04 19:11:05
   modules: Crypt::PK::ECC
   name: cap_sasl.pl
+  travisfail: LOAD
   url: http://ircv3.atheme.org/extensions/sasl-3.1
   version: 1.11
 - authors: Wouter Coekaerts
