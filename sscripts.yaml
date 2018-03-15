@@ -3637,6 +3637,9 @@
   version: 1.2
 - authors: David Leadbeater
   contact: dgl@dgl.cx
+  comments:
+    - 'issue #306'
+    - 'pull #483'
   description: 'Print short summaries about URLs from known services that are mentioned on IRC. (Including YouTube, etc.)'
   filename: urlinfo.pl
   license: 'WTFPL <http://dgl.cx/licence>'

@@ -1971,6 +1971,9 @@
   * modified: 2016-05-21 20:22:57
   * description: Print short summaries about URLs from known services that are mentioned on IRC. (Including YouTube, etc.)
   * version: 1.4
+  * **comments:**
+    * issue #306
+    * pull #483
 
 ### dim_nicks.pl
   * modified: 2016-06-10 17:23:10
