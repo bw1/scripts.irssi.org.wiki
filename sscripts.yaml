@@ -1,107 +1,14 @@
 ---
-- authors: Timo 'cras' Sirainen
-  contact: tss@iki.fi
-  comments:
-    - check 2018-03-15
-  description: Swap between green and white format for public messages. I think this helps readability. Assumes you haven't changed message formats.
-  filename: colorswap.pl
-  license: Public Domain
-  modified: 2002-03-04 22:47:00
-  name: colorswap
-  url: http://irssi.org/
-  version: 0.1
-- authors: Timo 'cras' Sirainen
-  commands: dns
-  comments:
-    - check 2018-03-15
-  contact: tss@iki.fi
-  description: /DNS <nick>|<host>|<ip> ...
-  filename: dns.pl
-  license: Public Domain
-  modified: 2002-03-04 22:47:00
-  name: dns
-  url: http://irssi.org/
-  version: 2.1.1
-- authors: Sebastian 'yath' Schmidt
-  contact: yathen@web.de
-  comments:
-    - check 2018-03-15
-  description: This scripts sends unknown commands to the server
-  filename: dispatch.pl
-  license: GNU GPLv2
-  modified: 2002-03-05 14:55:29
-  name: Command dispatcher
-  version: 0.0.2
-- authors: Simon Huggins
-  commands: clear_buffer paste
-  comments:
-    - check 2018-03-15
-  contact: huggie-irssi@earth.li
-  description: Paste reformats long pieces of text typically pasted into your client from webpages so that they fit nicely into your channel.  Width of client may be specified
-  filename: paste_huggie.pl
-  license: GPLv2
-  modified: 2002-03-09 10:59:49
-  name: Paste
-  url: http://the.earth.li/~huggie/irssi/
-  version: 0.5
-- authors: Juerd
-  contact: juerd@juerd.nl
-  comments:
-    - check 2018-03-15
-  description: This script really does nothing. Sorry.
-  filename: null.pl
-  license: Public Domain
-  modified: 2002-03-10 02:14:00
-  name: Nothing at all
-  url: http://juerd.nl/irssi/
-  version: 1.00
-- authors: Juerd
-  commands: figlet
-  comments:
-    - check 2018-03-15
-  contact: juerd@juerd.nl
-  description: Safe figlet implementation (with color support!)
-  filename: figlet.pl
-  license: Public Domain
-  modified: 2002-03-10 14:46:00
-  name: Figlet
-  url: http://juerd.nl/irssi/
-  version: 1.14
 - authors: Timo Sirainen
   commands: mlock
   comments:
-    - "? 2018-03-16"
+    - '? 2018-03-16'
   description: Channel mode locking
   filename: mlock.pl
   license: Public Domain
   modified: 2002-03-10 23:18:00
   name: mlock
   version: 1.00
-- authors: Johan "Ion" Kiviniemi
-  commands: kernel_version
-  comments:
-    - fix 2018-03-15
-    - 'pull #487'
-    - check 2018-03-16
-  contact: ion at hassers.org
-  description: Fetches the version(s) of the latest Linux kernel(s).
-  filename: kernel.pl
-  license: Public Domain
-  modified: 2002-03-12 22:20:00
-  name: Kernel
-  url: http://ion.amigafin.org/irssi/
-  version: 0.9
-- authors: Johan "Ion" Kiviniemi
-  contact: ion at hassers.org
-  comments:
-    - check 2018-03-15
-  description: "Answers \"$nick: No.\" if you're away and someone asks are you online on a channel"
-  filename: notonline.pl
-  license: Public Domain
-  modified: 2002-03-12 22:20:00
-  name: NotOnline
-  url: http://ion.amigafin.org/irssi/
-  version: 0.9
 - authors: Rick (strlen) Jansen
   commands: ak cw tk tr
   contact: strlen@shellz.nl
@@ -3652,19 +3559,6 @@
   name: chansort_configurable
   url: http://scripts.irssi.org & https://github.com/avar/dotfiles/blob/master/.irssi/scripts/chansort_configurable.pl
   version: 1.2
-- authors: David Leadbeater
-  contact: dgl@dgl.cx
-  comments:
-    - 'issue #306'
-    - 'pull #483'
-  description: 'Print short summaries about URLs from known services that are mentioned on IRC. (Including YouTube, etc.)'
-  filename: urlinfo.pl
-  license: 'WTFPL <http://dgl.cx/licence>'
-  modified: 2016-05-21 20:22:57
-  modules: HTML::TreeBuilder URI
-  name: urlinfo
-  url: http://dgl.cx/irssi
-  version: 1.4
 - authors: Nei
   contact: Nei @ anti@conference.jabber.teamidiot.de
   description: Dims nicks that are not in channel anymore.
@@ -4954,3 +4848,110 @@
   name: scriptassist
   url: http://irssi.org/scripts/
   version: 2003020806
+- authors: David Leadbeater
+  comments:
+    - 'issue #306'
+    - 'pull #483'
+  contact: dgl@dgl.cx
+  description: 'Print short summaries about URLs from known services that are mentioned on IRC. (Including YouTube, etc.)'
+  filename: urlinfo.pl
+  license: 'WTFPL <http://dgl.cx/licence>'
+  modified: 2018-02-23 09:46:28
+  modules: HTML::TreeBuilder URI
+  name: urlinfo
+  url: http://dgl.cx/irssi
+  version: 1.6
+- authors: Timo 'cras' Sirainen
+  comments:
+    - check 2018-03-15
+  contact: tss@iki.fi
+  description: Swap between green and white format for public messages. I think this helps readability. Assumes you haven't changed message formats.
+  filename: colorswap.pl
+  license: Public Domain
+  modified: 2002-03-04 22:47:00
+  name: colorswap
+  url: http://irssi.org/
+  version: 0.1
+- authors: Sebastian 'yath' Schmidt
+  comments:
+    - check 2018-03-15
+  contact: yathen@web.de
+  description: This scripts sends unknown commands to the server
+  filename: dispatch.pl
+  license: GNU GPLv2
+  modified: 2002-03-05 14:55:29
+  name: Command dispatcher
+  version: 0.0.2
+- authors: Timo 'cras' Sirainen
+  commands: dns
+  comments:
+    - check 2018-03-15
+  contact: tss@iki.fi
+  description: /DNS <nick>|<host>|<ip> ...
+  filename: dns.pl
+  license: Public Domain
+  modified: 2002-03-04 22:47:00
+  name: dns
+  url: http://irssi.org/
+  version: 2.1.1
+- authors: Juerd
+  commands: figlet
+  comments:
+    - check 2018-03-15
+  contact: juerd@juerd.nl
+  description: Safe figlet implementation (with color support!)
+  filename: figlet.pl
+  license: Public Domain
+  modified: 2002-03-10 14:46:00
+  name: Figlet
+  url: http://juerd.nl/irssi/
+  version: 1.14
+- authors: Johan "Ion" Kiviniemi
+  comments:
+    - check 2018-03-15
+  contact: ion at hassers.org
+  description: "Answers \"$nick: No.\" if you're away and someone asks are you online on a channel"
+  filename: notonline.pl
+  license: Public Domain
+  modified: 2002-03-12 22:20:00
+  name: NotOnline
+  url: http://ion.amigafin.org/irssi/
+  version: 0.9
+- authors: Juerd
+  comments:
+    - check 2018-03-15
+  contact: juerd@juerd.nl
+  description: This script really does nothing. Sorry.
+  filename: null.pl
+  license: Public Domain
+  modified: 2002-03-10 02:14:00
+  name: Nothing at all
+  url: http://juerd.nl/irssi/
+  version: 1.00
+- authors: Simon Huggins
+  commands: clear_buffer paste
+  comments:
+    - check 2018-03-15
+  contact: huggie-irssi@earth.li
+  description: Paste reformats long pieces of text typically pasted into your client from webpages so that they fit nicely into your channel.  Width of client may be specified
+  filename: paste_huggie.pl
+  license: GPLv2
+  modified: 2002-03-09 10:59:49
+  name: Paste
+  url: http://the.earth.li/~huggie/irssi/
+  version: 0.5
+- authors: Johan "Ion" Kiviniemi
+  commands: kernel_version
+  comments:
+    - fix 2018-03-15
+    - 'pull #487'
+    - check 2018-03-16
+  contact: ion at hassers.org
+  description: Fetches the version(s) of the latest Linux kernel(s).
+  filename: kernel.pl
+  license: Public Domain
+  modified: 2018-03-11 20:53:39
+  modules: LWP::Simple
+  name: Kernel
+  url: http://scripts.irssi.org/
+  version: 0.10

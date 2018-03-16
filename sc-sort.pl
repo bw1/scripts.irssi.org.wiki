@@ -11,12 +11,48 @@ binmode(STDOUT, ":utf8");
 # hollt sich die script übersicht 
 my $dat=LoadFile("../script-irssi/_data/scripts.yaml");
 
+
+# holt sich den vorgänger
+my $odat=LoadFile("sscripts.yaml");
+
+my %byname;
+foreach (@$dat) {
+	$byname{$_->{filename}}=$_;
+}
+
+# fügt die alten comments hinzu
+foreach (@$odat) {
+	if (exists $_->{comments}) {
+		if (exists $byname{$_->{filename}}) {
+			$byname{$_->{filename}}->{comments}=$_->{comments};
+		} else {
+			print "Error: $_->{filename}\n";
+		}
+	}
+}
+
+# sortiert und legt es in ndat
 my %ta;
 my $c=0;
 #modified: '2015-09-15 19:05:29'
 foreach ( @{$dat} ) {
-	my $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
-	my $s = $t->epoch;
+
+	my $t;
+	my $s=0;
+	if (exists $_->{comments}) {
+		foreach my $co ( @{$_->{comments}}) {
+			if ($co =~ m/check (.*)$/) {
+				$t= Time::Piece->strptime($1,"%Y-%m-%d");
+				$s = $t->epoch;
+			}
+		}
+	}
+
+	if ($s ==0 ) {
+		$t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
+		$s = $t->epoch;
+	}
+
 	while  (exists($ta{$s})) {
 		$s++;
 	} 
@@ -72,25 +108,10 @@ while (my $r=<fi>) {
 	}
 }
 
-my %byname;
 foreach (@ndat) {
-	$byname{$_->{filename}}=$_;
 	if( exists $he{$_->{filename}} ) {
 		$_->{travisfail}=$he{$_->{filename}};
 	}
 }
-
-my $odat=LoadFile("sscripts.yaml");
-
-foreach (@$odat) {
-	if (exists $_->{comments}) {
-		if (exists $byname{$_->{filename}}) {
-			$byname{$_->{filename}}->{comments}=$_->{comments};
-		} else {
-			print "Error: $_->{filename}\n";
-		}
-	}
-}
-
 
 DumpFile("sscripts.yaml",\@ndat);
