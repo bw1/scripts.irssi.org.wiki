@@ -1,67 +1,9 @@
-### colorswap.pl
-  * modified: 2002-03-04 22:47:00
-  * description: Swap between green and white format for public messages. I think this helps readability. Assumes you haven't changed message formats.
-  * version: 0.1
-  * **comments:**
-    * check 2018-03-15
-
-### dns.pl
-  * modified: 2002-03-04 22:47:00
-  * description: /DNS <nick>|<host>|<ip> ...
-  * version: 2.1.1
-  * **comments:**
-    * check 2018-03-15
-
-### dispatch.pl
-  * modified: 2002-03-05 14:55:29
-  * description: This scripts sends unknown commands to the server
-  * version: 0.0.2
-  * **comments:**
-    * check 2018-03-15
-
-### paste_huggie.pl
-  * modified: 2002-03-09 10:59:49
-  * description: Paste reformats long pieces of text typically pasted into your client from webpages so that they fit nicely into your channel.  Width of client may be specified
-  * version: 0.5
-  * **comments:**
-    * check 2018-03-15
-
-### null.pl
-  * modified: 2002-03-10 02:14:00
-  * description: This script really does nothing. Sorry.
-  * version: 1.00
-  * **comments:**
-    * check 2018-03-15
-
-### figlet.pl
-  * modified: 2002-03-10 14:46:00
-  * description: Safe figlet implementation (with color support!)
-  * version: 1.14
-  * **comments:**
-    * check 2018-03-15
-
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
   * description: Channel mode locking
   * version: 1.00
   * **comments:**
     * ? 2018-03-16
-
-### kernel.pl
-  * modified: 2002-03-12 22:20:00
-  * description: Fetches the version(s) of the latest Linux kernel(s).
-  * version: 0.9
-  * **comments:**
-    * fix 2018-03-15
-    * pull #487
-    * check 2018-03-16
-
-### notonline.pl
-  * modified: 2002-03-12 22:20:00
-  * description: Answers "$nick: No." if you're away and someone asks are you online on a channel
-  * version: 0.9
-  * **comments:**
-    * check 2018-03-15
 
 ### cloneprot.pl
   * modified: 2002-03-13 20:26:46
@@ -1984,14 +1926,6 @@
   * description: Sort channels & query windows in a configurable way, based on Peder Stray's chansort.pl
   * version: 1.2
 
-### urlinfo.pl
-  * modified: 2016-05-21 20:22:57
-  * description: Print short summaries about URLs from known services that are mentioned on IRC. (Including YouTube, etc.)
-  * version: 1.4
-  * **comments:**
-    * issue #306
-    * pull #483
-
 ### dim_nicks.pl
   * modified: 2016-06-10 17:23:10
   * description: Dims nicks that are not in channel anymore.
@@ -2684,4 +2618,70 @@
   * modified: 2018-02-22 15:18:03
   * description: keeps your scripts on the cutting edge
   * version: 2003020806
+
+### urlinfo.pl
+  * modified: 2018-02-23 09:46:28
+  * description: Print short summaries about URLs from known services that are mentioned on IRC. (Including YouTube, etc.)
+  * version: 1.6
+  * **comments:**
+    * issue #306
+    * pull #483
+
+### colorswap.pl
+  * modified: 2002-03-04 22:47:00
+  * description: Swap between green and white format for public messages. I think this helps readability. Assumes you haven't changed message formats.
+  * version: 0.1
+  * **comments:**
+    * check 2018-03-15
+
+### dispatch.pl
+  * modified: 2002-03-05 14:55:29
+  * description: This scripts sends unknown commands to the server
+  * version: 0.0.2
+  * **comments:**
+    * check 2018-03-15
+
+### dns.pl
+  * modified: 2002-03-04 22:47:00
+  * description: /DNS <nick>|<host>|<ip> ...
+  * version: 2.1.1
+  * **comments:**
+    * check 2018-03-15
+
+### figlet.pl
+  * modified: 2002-03-10 14:46:00
+  * description: Safe figlet implementation (with color support!)
+  * version: 1.14
+  * **comments:**
+    * check 2018-03-15
+
+### notonline.pl
+  * modified: 2002-03-12 22:20:00
+  * description: Answers "$nick: No." if you're away and someone asks are you online on a channel
+  * version: 0.9
+  * **comments:**
+    * check 2018-03-15
+
+### null.pl
+  * modified: 2002-03-10 02:14:00
+  * description: This script really does nothing. Sorry.
+  * version: 1.00
+  * **comments:**
+    * check 2018-03-15
+
+### paste_huggie.pl
+  * modified: 2002-03-09 10:59:49
+  * description: Paste reformats long pieces of text typically pasted into your client from webpages so that they fit nicely into your channel.  Width of client may be specified
+  * version: 0.5
+  * **comments:**
+    * check 2018-03-15
+
+### kernel.pl
+  * modified: 2018-03-11 20:53:39
+  * description: Fetches the version(s) of the latest Linux kernel(s).
+  * version: 0.10
+  * **comments:**
+    * fix 2018-03-15
+    * pull #487
+    * check 2018-03-16
 
