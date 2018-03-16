@@ -57,6 +57,8 @@
   version: 1.00
 - authors: Juerd
   commands: figlet
+  comments:
+    - check 2018-03-15
   contact: juerd@juerd.nl
   description: Safe figlet implementation (with color support!)
   filename: figlet.pl
@@ -67,6 +69,8 @@
   version: 1.14
 - authors: Timo Sirainen
   commands: mlock
+  comments:
+    - "? 2018-03-16"
   description: Channel mode locking
   filename: mlock.pl
   license: Public Domain
@@ -78,6 +82,7 @@
   comments:
     - fix 2018-03-15
     - 'pull #487'
+    - check 2018-03-16
   contact: ion at hassers.org
   description: Fetches the version(s) of the latest Linux kernel(s).
   filename: kernel.pl

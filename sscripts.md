@@ -37,11 +37,15 @@
   * modified: 2002-03-10 14:46:00
   * description: Safe figlet implementation (with color support!)
   * version: 1.14
+  * **comments:**
+    * check 2018-03-15
 
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
   * description: Channel mode locking
   * version: 1.00
+  * **comments:**
+    * ? 2018-03-16
 
 ### kernel.pl
   * modified: 2002-03-12 22:20:00
@@ -50,6 +54,7 @@
   * **comments:**
     * fix 2018-03-15
     * pull #487
+    * check 2018-03-16
 
 ### notonline.pl
   * modified: 2002-03-12 22:20:00
