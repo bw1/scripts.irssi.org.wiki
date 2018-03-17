@@ -20,6 +20,8 @@
   url: http://www.shellz.nl/
   version: 1.11
 - authors: Johan "Ion" Kiviniemi
+  comments:
+    - check 2018-03-16 
   contact: ion at hassers.org
   description: Answers to /msg's using Chatbot::Eliza when you're away.
   filename: eliza.pl
@@ -76,6 +78,8 @@
   version: 0.1
 - authors: Juerd
   commands: calc
+  comments:
+    - check 2018-03-16
   contact: juerd@juerd.nl
   description: Simple /calc mechanism
   filename: calc.pl
@@ -94,6 +98,8 @@
   url: http://juerd.nl/irssi/
   version: 1.10
 - authors: Juerd
+  comments:
+    - check 2018-03-16
   contact: juerd@juerd.nl
   description: Access script information
   filename: scriptinfo.pl
@@ -113,6 +119,8 @@
   version: 1.01
 - authors: Rick (strlen) Jansen
   commands: snmpup
+  comments:
+    - check 2018-03-16
   contact: strlen@shellz.nl
   description: This script queries remote hosts (/snmpup <host1> <host2> <hostN>) running snmpd for it's uptime and cpu usage
   filename: snmpup.pl
@@ -224,6 +232,8 @@
   url: http://derwan.irssi.pl
   version: 0.4.9.1
 - authors: Christian 'mordeth' Weber
+  comments:
+    - check 2018-03-17
   contact: chris@mac.ruhr.de
   description: Auto-CTCP Verison on every joining nick
   filename: autoversion.pl
@@ -259,6 +269,9 @@
   version: 1.0.2
 - authors: Timo Sirainen
   commands: country
+  comments:
+    - "output zb /eval echo ${whois_country}"
+    - check 2018-03-17
   contact: tss@iki.fi
   description: Print the country name in /WHOIS replies
   filename: country.pl
@@ -538,6 +551,9 @@
   url: http://home.mysth.be/~timvw
   version: 1.01
 - authors: Tuukka Lukkala
+  comments:
+    - 'dcop -> KDE3'
+    - 'Issue #358'
   contact: ragdim at mbnet dot fi
   description: Shows the song playing in amaroK in the active window (channel or query).
   filename: amaroknp.pl
@@ -1328,6 +1344,8 @@
   url: https://bc-bd.org/svn/repos/irssi/trunk/
   version: 0.1.7
 - authors: Peder Stray
+  comments:
+    - 'run stand alone'
   contact: peder@ninja.no
   description: 'convert mirc color and irssi interal formatting to ansi colors, useful for log filtering'
   filename: log2ansi.pl
@@ -3270,6 +3288,8 @@
   url: http://anti.teamidiot.de/
   version: 0.3
 - authors: 'Michael Tharp (gxti), Jilles Tjoelker (jilles), Mantas Mikulėnas (grawity)'
+  comments:
+    - "bulit-in SASL"
   contact: grawity@gmail.com
   description: Implements SASL authentication and enables CAP "multi-prefix"
   filename: cap_sasl.pl
@@ -3718,6 +3738,8 @@
   url: http://senseless.codedump.ch
   version: 0.1
 - authors: Nei
+  comments:
+    - "please use .. instead of this script"
   description: Disconnect from server if SASL authentication fails.
   filename: cap_sasl_fail.pl
   license: GNU GPLv2 or later

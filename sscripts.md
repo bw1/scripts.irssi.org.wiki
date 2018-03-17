@@ -14,6 +14,8 @@
   * modified: 2002-03-14 05:29:00
   * description: Answers to /msg's using Chatbot::Eliza when you're away.
   * version: 1.0
+  * **comments:**
+    * check 2018-03-16
 
 ### opnotify.pl
   * modified: 2002-03-15 15:09:42
@@ -44,6 +46,8 @@
   * modified: 2002-03-19 11:00:00
   * description: Simple /calc mechanism
   * version: 1.10
+  * **comments:**
+    * check 2018-03-16
 
 ### follow.pl
   * modified: 2002-03-19 11:00:00
@@ -54,6 +58,8 @@
   * modified: 2002-03-19 11:00:00
   * description: Access script information
   * version: 1.20
+  * **comments:**
+    * check 2018-03-16
 
 ### nocaps.pl
   * modified: 2002-03-22 12:34:38
@@ -64,6 +70,8 @@
   * modified: 2002-04-06 17:57:28
   * description: This script queries remote hosts (/snmpup <host1> <host2> <hostN>) running snmpd for it's uptime and cpu usage
   * version: 2.00
+  * **comments:**
+    * check 2018-03-16
 
 ### washnicks.pl
   * modified: 2002-04-12 14:44:11
@@ -124,6 +132,8 @@
   * modified: 2002-08-21 00:00:00
   * description: Auto-CTCP Verison on every joining nick
   * version: 0.0.1
+  * **comments:**
+    * check 2018-03-17
 
 ### cp1250_kick.pl
   * modified: 2002-09-28 12:58:26
@@ -144,6 +154,9 @@
   * modified: 2002-10-28 00:29:26
   * description: Print the country name in /WHOIS replies
   * version: 1.0.1
+  * **comments:**
+    * output zb /eval echo ${whois_country}
+    * check 2018-03-17
 
 ### ban.pl
   * modified: 2002-11-19 18:11:09
@@ -295,6 +308,9 @@
   * description: Shows the song playing in amaroK in the active window (channel or query).
   * version: 0.10
   * **travisfail: LOAD**
+  * **comments:**
+    * dcop -> KDE3
+    * Issue #358
 
 ### dancer_forwardfix.pl
   * modified: 2004-05-09 01:19:25
@@ -726,6 +742,8 @@
   * description: convert mirc color and irssi interal formatting to ansi colors, useful for log filtering
   * version: 1.9
   * **travisfail: LOAD,HDR**
+  * **comments:**
+    * run stand alone
 
 ### ircsec.pl
   * modified: 2008-05-25 13:44:01
@@ -1775,6 +1793,8 @@
   * description: Implements SASL authentication and enables CAP "multi-prefix"
   * version: 1.11
   * **travisfail: LOAD**
+  * **comments:**
+    * bulit-in SASL
 
 ### history_search.pl
   * modified: 2015-12-09 23:35:34
@@ -2016,6 +2036,8 @@
   * description: Disconnect from server if SASL authentication fails.
   * version: 2.1
   * **travisfail: LOAD**
+  * **comments:**
+    * please use .. instead of this script
 
 ### nickserv.pl
   * modified: 2017-01-17 00:18:42
