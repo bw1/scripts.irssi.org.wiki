@@ -19,18 +19,6 @@
   name: cloneprot
   url: http://www.shellz.nl/
   version: 1.11
-- authors: Johan "Ion" Kiviniemi
-  comments:
-    - check 2018-03-16 
-  contact: ion at hassers.org
-  description: Answers to /msg's using Chatbot::Eliza when you're away.
-  filename: eliza.pl
-  license: Public Domain
-  modified: 2002-03-14 05:29:00
-  modules: Chatbot::Eliza
-  name: Eliza
-  url: http://ion.amigafin.org/scripts/
-  version: 1.0
 - authors: Maciek 'fahren' Freudenheim
   contact: fahren@bochnia.pl
   description: Hilights window refnumber in statusbar if someone ops/deops you on channel
@@ -77,18 +65,6 @@
   url: http://ion.amigafin.org/irssi/
   version: 0.1
 - authors: Juerd
-  commands: calc
-  comments:
-    - check 2018-03-16
-  contact: juerd@juerd.nl
-  description: Simple /calc mechanism
-  filename: calc.pl
-  license: Public Domain
-  modified: 2002-03-19 11:00:00
-  name: Calculator
-  url: http://juerd.nl/irssi/
-  version: 1.10
-- authors: Juerd
   contact: juerd@juerd.nl
   description: Automatically switch to active windows
   filename: follow.pl
@@ -97,17 +73,6 @@
   name: Follower
   url: http://juerd.nl/irssi/
   version: 1.10
-- authors: Juerd
-  comments:
-    - check 2018-03-16
-  contact: juerd@juerd.nl
-  description: Access script information
-  filename: scriptinfo.pl
-  license: Public Domain
-  modified: 2002-03-19 11:00:00
-  name: Script Information
-  url: http://juerd.nl/irssi/
-  version: 1.20
 - authors: 'JamesOff, Ion'
   contact: james@jamesoff.net
   description: Replaces lines in ALL CAPS with something easier on the eyes
@@ -117,18 +82,6 @@
   name: nocaps
   url: http://www.jamesoff.net
   version: 1.01
-- authors: Rick (strlen) Jansen
-  commands: snmpup
-  comments:
-    - check 2018-03-16
-  contact: strlen@shellz.nl
-  description: This script queries remote hosts (/snmpup <host1> <host2> <hostN>) running snmpd for it's uptime and cpu usage
-  filename: snmpup.pl
-  license: GPL/2
-  modified: 2002-04-06 17:57:28
-  modules: Net::SNMP
-  name: snmpup
-  version: 2.00
 - authors: ulbkold
   contact: solaris@sundevil.de
   description: Removes annoying characters from nicks
@@ -231,17 +184,6 @@
   name: sync-check
   url: http://derwan.irssi.pl
   version: 0.4.9.1
-- authors: Christian 'mordeth' Weber
-  comments:
-    - check 2018-03-17
-  contact: chris@mac.ruhr.de
-  description: Auto-CTCP Verison on every joining nick
-  filename: autoversion.pl
-  license: GPLv2
-  modified: 2002-08-21 00:00:00
-  name: autoversion
-  url: ''
-  version: 0.0.1
 - authors: Tomasz Poradowski
   contact: batonik@irc.pl
   description: Kicks people using cp1250 charset
@@ -267,18 +209,6 @@
   modified: 2002-10-03 20:10:00
   name: miodek
   version: 1.0.2
-- authors: Timo Sirainen
-  commands: country
-  comments:
-    - "output zb /eval echo ${whois_country}"
-    - check 2018-03-17
-  contact: tss@iki.fi
-  description: Print the country name in /WHOIS replies
-  filename: country.pl
-  license: Public Domain
-  modified: 2002-10-28 00:29:26
-  name: country
-  version: 1.0.1
 - authors: Maciek 'fahren' Freudenheim
   contact: fahren@bochnia.pl
   description: '/BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning'
@@ -552,7 +482,7 @@
   version: 1.01
 - authors: Tuukka Lukkala
   comments:
-    - 'dcop -> KDE3'
+    - dcop -> KDE3
     - 'Issue #358'
   contact: ragdim at mbnet dot fi
   description: Shows the song playing in amaroK in the active window (channel or query).
@@ -1345,7 +1275,7 @@
   version: 0.1.7
 - authors: Peder Stray
   comments:
-    - 'run stand alone'
+    - run stand alone
   contact: peder@ninja.no
   description: 'convert mirc color and irssi interal formatting to ansi colors, useful for log filtering'
   filename: log2ansi.pl
@@ -3289,7 +3219,7 @@
   version: 0.3
 - authors: 'Michael Tharp (gxti), Jilles Tjoelker (jilles), Mantas Mikulėnas (grawity)'
   comments:
-    - "bulit-in SASL"
+    - bulit-in SASL
   contact: grawity@gmail.com
   description: Implements SASL authentication and enables CAP "multi-prefix"
   filename: cap_sasl.pl
@@ -3739,7 +3669,7 @@
   version: 0.1
 - authors: Nei
   comments:
-    - "please use .. instead of this script"
+    - please use .. instead of this script
   description: Disconnect from server if SASL authentication fails.
   filename: cap_sasl_fail.pl
   license: GNU GPLv2 or later
@@ -4962,6 +4892,30 @@
   name: Paste
   url: http://the.earth.li/~huggie/irssi/
   version: 0.5
+- authors: Juerd
+  commands: calc
+  comments:
+    - check 2018-03-16
+  contact: juerd@juerd.nl
+  description: Simple /calc mechanism
+  filename: calc.pl
+  license: Public Domain
+  modified: 2002-03-19 11:00:00
+  name: Calculator
+  url: http://juerd.nl/irssi/
+  version: 1.10
+- authors: Johan "Ion" Kiviniemi
+  comments:
+    - check 2018-03-16
+  contact: ion at hassers.org
+  description: Answers to /msg's using Chatbot::Eliza when you're away.
+  filename: eliza.pl
+  license: Public Domain
+  modified: 2002-03-14 05:29:00
+  modules: Chatbot::Eliza
+  name: Eliza
+  url: http://ion.amigafin.org/scripts/
+  version: 1.0
 - authors: Johan "Ion" Kiviniemi
   commands: kernel_version
   comments:
@@ -4977,3 +4931,49 @@
   name: Kernel
   url: http://scripts.irssi.org/
   version: 0.10
+- authors: Juerd
+  comments:
+    - check 2018-03-16
+  contact: juerd@juerd.nl
+  description: Access script information
+  filename: scriptinfo.pl
+  license: Public Domain
+  modified: 2002-03-19 11:00:00
+  name: Script Information
+  url: http://juerd.nl/irssi/
+  version: 1.20
+- authors: Rick (strlen) Jansen
+  commands: snmpup
+  comments:
+    - check 2018-03-16
+  contact: strlen@shellz.nl
+  description: This script queries remote hosts (/snmpup <host1> <host2> <hostN>) running snmpd for it's uptime and cpu usage
+  filename: snmpup.pl
+  license: GPL/2
+  modified: 2002-04-06 17:57:28
+  modules: Net::SNMP
+  name: snmpup
+  version: 2.00
+- authors: Christian 'mordeth' Weber
+  comments:
+    - check 2018-03-17
+  contact: chris@mac.ruhr.de
+  description: Auto-CTCP Verison on every joining nick
+  filename: autoversion.pl
+  license: GPLv2
+  modified: 2002-08-21 00:00:00
+  name: autoversion
+  url: ''
+  version: 0.0.1
+- authors: Timo Sirainen
+  commands: country
+  comments:
+    - 'output zb /eval echo ${whois_country}'
+    - check 2018-03-17
+  contact: tss@iki.fi
+  description: Print the country name in /WHOIS replies
+  filename: country.pl
+  license: Public Domain
+  modified: 2002-10-28 00:29:26
+  name: country
+  version: 1.0.1

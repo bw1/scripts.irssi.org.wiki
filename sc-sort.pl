@@ -9,7 +9,7 @@ binmode(STDOUT, ":utf8");
 
 
 # hollt sich die script übersicht 
-my $dat=LoadFile("../script-irssi/_data/scripts.yaml");
+my $dat=LoadFile("scripts.yaml");
 
 
 # holt sich den vorgänger

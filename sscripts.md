@@ -10,13 +10,6 @@
   * description: Parses OperServ notices to make autokill aliases from clonewarnings
   * version: 1.11
 
-### eliza.pl
-  * modified: 2002-03-14 05:29:00
-  * description: Answers to /msg's using Chatbot::Eliza when you're away.
-  * version: 1.0
-  * **comments:**
-    * check 2018-03-16
-
 ### opnotify.pl
   * modified: 2002-03-15 15:09:42
   * description: Hilights window refnumber in statusbar if someone ops/deops you on channel
@@ -42,36 +35,15 @@
   * description: /sana command, translates english-finnish-english.
   * version: 0.1
 
-### calc.pl
-  * modified: 2002-03-19 11:00:00
-  * description: Simple /calc mechanism
-  * version: 1.10
-  * **comments:**
-    * check 2018-03-16
-
 ### follow.pl
   * modified: 2002-03-19 11:00:00
   * description: Automatically switch to active windows
   * version: 1.10
 
-### scriptinfo.pl
-  * modified: 2002-03-19 11:00:00
-  * description: Access script information
-  * version: 1.20
-  * **comments:**
-    * check 2018-03-16
-
 ### nocaps.pl
   * modified: 2002-03-22 12:34:38
   * description: Replaces lines in ALL CAPS with something easier on the eyes
   * version: 1.01
-
-### snmpup.pl
-  * modified: 2002-04-06 17:57:28
-  * description: This script queries remote hosts (/snmpup <host1> <host2> <hostN>) running snmpd for it's uptime and cpu usage
-  * version: 2.00
-  * **comments:**
-    * check 2018-03-16
 
 ### washnicks.pl
   * modified: 2002-04-12 14:44:11
@@ -128,13 +100,6 @@
   * description: Script checking channel synchronization. Usage: /sync-check [channel (servers)|-stop]
   * version: 0.4.9.1
 
-### autoversion.pl
-  * modified: 2002-08-21 00:00:00
-  * description: Auto-CTCP Verison on every joining nick
-  * version: 0.0.1
-  * **comments:**
-    * check 2018-03-17
-
 ### cp1250_kick.pl
   * modified: 2002-09-28 12:58:26
   * description: Kicks people using cp1250 charset
@@ -149,14 +114,6 @@
   * modified: 2002-10-03 20:10:00
   * description: Simple wordkick system, with extended polish dictionary for channels enforcing correct polish.
   * version: 1.0.2
-
-### country.pl
-  * modified: 2002-10-28 00:29:26
-  * description: Print the country name in /WHOIS replies
-  * version: 1.0.1
-  * **comments:**
-    * output zb /eval echo ${whois_country}
-    * check 2018-03-17
 
 ### ban.pl
   * modified: 2002-11-19 18:11:09
@@ -2698,6 +2655,20 @@
   * **comments:**
     * check 2018-03-15
 
+### calc.pl
+  * modified: 2002-03-19 11:00:00
+  * description: Simple /calc mechanism
+  * version: 1.10
+  * **comments:**
+    * check 2018-03-16
+
+### eliza.pl
+  * modified: 2002-03-14 05:29:00
+  * description: Answers to /msg's using Chatbot::Eliza when you're away.
+  * version: 1.0
+  * **comments:**
+    * check 2018-03-16
+
 ### kernel.pl
   * modified: 2018-03-11 20:53:39
   * description: Fetches the version(s) of the latest Linux kernel(s).
@@ -2706,4 +2677,33 @@
     * fix 2018-03-15
     * pull #487
     * check 2018-03-16
+
+### scriptinfo.pl
+  * modified: 2002-03-19 11:00:00
+  * description: Access script information
+  * version: 1.20
+  * **comments:**
+    * check 2018-03-16
+
+### snmpup.pl
+  * modified: 2002-04-06 17:57:28
+  * description: This script queries remote hosts (/snmpup <host1> <host2> <hostN>) running snmpd for it's uptime and cpu usage
+  * version: 2.00
+  * **comments:**
+    * check 2018-03-16
+
+### autoversion.pl
+  * modified: 2002-08-21 00:00:00
+  * description: Auto-CTCP Verison on every joining nick
+  * version: 0.0.1
+  * **comments:**
+    * check 2018-03-17
+
+### country.pl
+  * modified: 2002-10-28 00:29:26
+  * description: Print the country name in /WHOIS replies
+  * version: 1.0.1
+  * **comments:**
+    * output zb /eval echo ${whois_country}
+    * check 2018-03-17
 
