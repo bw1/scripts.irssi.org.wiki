@@ -10,25 +10,12 @@
   * description: Parses OperServ notices to make autokill aliases from clonewarnings
   * version: 1.11
 
-### opnotify.pl
-  * modified: 2002-03-15 15:09:42
-  * description: Hilights window refnumber in statusbar if someone ops/deops you on channel
-  * version: 1.0
-
-### rk.pl
-  * modified: 2002-03-15 15:09:42
-  * description: /RK [-o | -l | -a] - kicks random nick from ops | lusers | all on channel
-  * version: 0.9
-
-### tlock.pl
-  * modified: 2002-03-15 15:09:42
-  * description: /TLOCK [-d] [channel] [topic] - locks current or specified topic on [channel]
-  * version: 1.1
-
 ### whois.pl
   * modified: 2002-03-15 15:09:42
   * description: Hilights '@' in whois channel reply
   * version: 1.0
+  * **comments:**
+    * ? 2018-03-18
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -533,11 +520,6 @@
   * modified: 2008-05-17 17:39:11
   * description: translates via dict.leo.org
   * version: 20040515
-
-### map.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Generates simple tree of IRC network based on the output of the LINKS command.
-  * version: 1.2
 
 ### mood.pl
   * modified: 2008-05-17 17:39:11
@@ -2706,4 +2688,32 @@
   * **comments:**
     * output zb /eval echo ${whois_country}
     * check 2018-03-17
+
+### map.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Generates simple tree of IRC network based on the output of the LINKS command.
+  * version: 1.2
+  * **comments:**
+    * check 2018-03-17
+
+### opnotify.pl
+  * modified: 2002-03-15 15:09:42
+  * description: Hilights window refnumber in statusbar if someone ops/deops you on channel
+  * version: 1.0
+  * **comments:**
+    * check 2018-03-18
+
+### rk.pl
+  * modified: 2002-03-15 15:09:42
+  * description: /RK [-o | -l | -a] - kicks random nick from ops | lusers | all on channel
+  * version: 0.9
+  * **comments:**
+    * check 2018-03-18
+
+### tlock.pl
+  * modified: 2002-03-15 15:09:42
+  * description: /TLOCK [-d] [channel] [topic] - locks current or specified topic on [channel]
+  * version: 1.1
+  * **comments:**
+    * check 2018-03-18
 

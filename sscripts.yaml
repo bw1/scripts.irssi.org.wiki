@@ -20,32 +20,8 @@
   url: http://www.shellz.nl/
   version: 1.11
 - authors: Maciek 'fahren' Freudenheim
-  contact: fahren@bochnia.pl
-  description: Hilights window refnumber in statusbar if someone ops/deops you on channel
-  filename: opnotify.pl
-  license: GNU GPLv2 or later
-  modified: 2002-03-15 15:09:42
-  name: opnotify
-  version: 1.0
-- authors: Maciek 'fahren' Freudenheim
-  commands: rk
-  contact: fahren@bochnia.pl
-  description: '/RK [-o | -l | -a] - kicks random nick from ops | lusers | all on channel'
-  filename: rk.pl
-  license: GNU GPLv2 or later
-  modified: 2002-03-15 15:09:42
-  name: Random kicker
-  version: 0.9
-- authors: Maciek 'fahren' Freudenheim
-  commands: tlock
-  contact: fahren@bochnia.pl
-  description: '/TLOCK [-d] [channel] [topic] - locks current or specified topic on [channel]'
-  filename: tlock.pl
-  license: GNU GPLv2 or later
-  modified: 2002-03-15 15:09:42
-  name: Topic Lock
-  version: 1.1
-- authors: Maciek 'fahren' Freudenheim
+  comments:
+    - '? 2018-03-18'
   contact: fahren@bochnia.pl
   description: Hilights '@' in whois channel reply
   filename: whois.pl
@@ -976,15 +952,6 @@
   name: leodict
   url: http://irssi.org/scripts/
   version: 20040515
-- authors: Petr Baudis
-  contact: pasky@ji.cz
-  description: Generates simple tree of IRC network based on the output of the LINKS command.
-  filename: map.pl
-  license: 'GPLv2, not later'
-  modified: 2008-05-17 17:39:09
-  name: map
-  url: http://pasky.ji.cz/~pasky/dev/irssi/
-  version: 1.2
 - authors: Stefan 'tommie' Tomanek
   contact: stefan@pico.ruhr.de
   description: Keeps track of the channel mood
@@ -4977,3 +4944,46 @@
   modified: 2002-10-28 00:29:26
   name: country
   version: 1.0.1
+- authors: Petr Baudis
+  comments:
+    - check 2018-03-17
+  contact: pasky@ji.cz
+  description: Generates simple tree of IRC network based on the output of the LINKS command.
+  filename: map.pl
+  license: 'GPLv2, not later'
+  modified: 2008-05-17 17:39:09
+  name: map
+  url: http://pasky.ji.cz/~pasky/dev/irssi/
+  version: 1.2
+- authors: Maciek 'fahren' Freudenheim
+  comments:
+    - check 2018-03-18
+  contact: fahren@bochnia.pl
+  description: Hilights window refnumber in statusbar if someone ops/deops you on channel
+  filename: opnotify.pl
+  license: GNU GPLv2 or later
+  modified: 2002-03-15 15:09:42
+  name: opnotify
+  version: 1.0
+- authors: Maciek 'fahren' Freudenheim
+  commands: rk
+  comments:
+    - check 2018-03-18
+  contact: fahren@bochnia.pl
+  description: '/RK [-o | -l | -a] - kicks random nick from ops | lusers | all on channel'
+  filename: rk.pl
+  license: GNU GPLv2 or later
+  modified: 2002-03-15 15:09:42
+  name: Random kicker
+  version: 0.9
+- authors: Maciek 'fahren' Freudenheim
+  commands: tlock
+  comments:
+    - check 2018-03-18
+  contact: fahren@bochnia.pl
+  description: '/TLOCK [-d] [channel] [topic] - locks current or specified topic on [channel]'
+  filename: tlock.pl
+  license: GNU GPLv2 or later
+  modified: 2002-03-15 15:09:42
+  name: Topic Lock
+  version: 1.1
