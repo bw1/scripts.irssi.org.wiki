@@ -19,16 +19,6 @@
   name: cloneprot
   url: http://www.shellz.nl/
   version: 1.11
-- authors: Maciek 'fahren' Freudenheim
-  comments:
-    - '? 2018-03-18'
-  contact: fahren@bochnia.pl
-  description: Hilights '@' in whois channel reply
-  filename: whois.pl
-  license: GNU GPLv2 or later
-  modified: 2002-03-15 15:09:42
-  name: cwhois
-  version: 1.0
 - authors: "Johan \"Ion\" Kiviniemi, idea taken from Riku Voipio's sana.pl"
   commands: sana
   contact: ion at hassers.org
@@ -40,15 +30,6 @@
   name: sana-cmd
   url: http://ion.amigafin.org/irssi/
   version: 0.1
-- authors: Juerd
-  contact: juerd@juerd.nl
-  description: Automatically switch to active windows
-  filename: follow.pl
-  license: Public Domain
-  modified: 2002-03-19 11:00:00
-  name: Follower
-  url: http://juerd.nl/irssi/
-  version: 1.10
 - authors: 'JamesOff, Ion'
   contact: james@jamesoff.net
   description: Replaces lines in ALL CAPS with something easier on the eyes
@@ -758,6 +739,10 @@
   version: 2003020801
 - authors: '[^BgTA^]'
   commands: bgdebian bggoogle bghelp bgperl bgphp bgphpwb bgversion bgwwwd
+  comments:
+    - https://rt.cpan.org/Public/Bug/Display.html?id=53447
+    - BUG 2018-03-20
+    - github @bgta
   contact: raul@bgta.net
   description: Byte's Gallery of the TAilor Script
   filename: bgta.pl
@@ -3821,6 +3806,8 @@
   version: 0.1
 - authors: Clemens Heidinger
   commands: dau
+  comments:
+    - check 2017-03-19
   contact: heidinger@dau.pl
   description: write like an idiot
   filename: dau.pl
@@ -4597,14 +4584,6 @@
   name: deadbeef
   url: http://github.com/bcattaneo
   version: 1.0.0
-- authors: Jari Matilainen
-  commands: hide_levels_all show_levels_all
-  contact: vague!#irssi@freenode on irc
-  description: Toggle hidden levels on per window basis
-  filename: toggle_winlevels.pl
-  modified: 2018-01-03 15:14:11
-  name: toggle_winlevels
-  version: 0.3
 - authors: 'Matt "f0rked" Sparks, Miklos Vajna'
   commands: anames
   contact: ms+irssi@quadpoint.org
@@ -4921,6 +4900,14 @@
   modules: Net::SNMP
   name: snmpup
   version: 2.00
+- authors: Jari Matilainen
+  commands: dump_window_hash hide_levels_all show_levels_all
+  contact: vague!#irssi@freenode on irc
+  description: Toggle hidden levels on per window basis
+  filename: toggle_winlevels.pl
+  modified: 2018-03-16 11:00:27
+  name: toggle_winlevels
+  version: 0.3.1
 - authors: Christian 'mordeth' Weber
   comments:
     - check 2018-03-17
@@ -4987,3 +4974,28 @@
   modified: 2002-03-15 15:09:42
   name: Topic Lock
   version: 1.1
+- authors: Juerd
+  comments:
+    - check 2018-03-19
+  contact: juerd@juerd.nl
+  description: Automatically switch to active windows
+  filename: follow.pl
+  license: Public Domain
+  modified: 2002-03-19 11:00:00
+  name: Follower
+  url: http://juerd.nl/irssi/
+  version: 1.10
+- authors: Maciek 'fahren' Freudenheim
+  comments:
+    - '? 2018-03-18'
+    - /whois bw*
+    - black on black
+    - confusing
+    - check 2018-03-19
+  contact: fahren@bochnia.pl
+  description: Hilights '@' in whois channel reply
+  filename: whois.pl
+  license: GNU GPLv2 or later
+  modified: 2002-03-15 15:09:42
+  name: cwhois
+  version: 1.0

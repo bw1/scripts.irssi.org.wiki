@@ -10,22 +10,10 @@
   * description: Parses OperServ notices to make autokill aliases from clonewarnings
   * version: 1.11
 
-### whois.pl
-  * modified: 2002-03-15 15:09:42
-  * description: Hilights '@' in whois channel reply
-  * version: 1.0
-  * **comments:**
-    * ? 2018-03-18
-
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
   * description: /sana command, translates english-finnish-english.
   * version: 0.1
-
-### follow.pl
-  * modified: 2002-03-19 11:00:00
-  * description: Automatically switch to active windows
-  * version: 1.10
 
 ### nocaps.pl
   * modified: 2002-03-22 12:34:38
@@ -419,6 +407,10 @@
   * modified: 2008-05-17 17:39:11
   * description: Byte's Gallery of the TAilor Script
   * version: 0.0.1
+  * **comments:**
+    * https://rt.cpan.org/Public/Bug/Display.html?id=53447
+    * BUG 2018-03-20
+    * github @bgta
 
 ### binary.pl
   * modified: 2008-05-17 17:39:11
@@ -2078,6 +2070,8 @@
   * modified: 2017-03-19 21:19:42
   * description: write like an idiot
   * version: 2.4.3
+  * **comments:**
+    * check 2017-03-19
 
 ### ogg123.pl
   * modified: 2017-03-20 14:19:18
@@ -2489,11 +2483,6 @@
   * description: deadbeef control and now playing script
   * version: 1.0.0
 
-### toggle_winlevels.pl
-  * modified: 2018-01-03 15:14:11
-  * description: Toggle hidden levels on per window basis
-  * version: 0.3
-
 ### anames.pl
   * modified: 2018-01-05 13:56:55
   * description: a /names display with away nicks coloured
@@ -2674,6 +2663,11 @@
   * **comments:**
     * check 2018-03-16
 
+### toggle_winlevels.pl
+  * modified: 2018-03-16 11:00:27
+  * description: Toggle hidden levels on per window basis
+  * version: 0.3.1
+
 ### autoversion.pl
   * modified: 2002-08-21 00:00:00
   * description: Auto-CTCP Verison on every joining nick
@@ -2716,4 +2710,22 @@
   * version: 1.1
   * **comments:**
     * check 2018-03-18
+
+### follow.pl
+  * modified: 2002-03-19 11:00:00
+  * description: Automatically switch to active windows
+  * version: 1.10
+  * **comments:**
+    * check 2018-03-19
+
+### whois.pl
+  * modified: 2002-03-15 15:09:42
+  * description: Hilights '@' in whois channel reply
+  * version: 1.0
+  * **comments:**
+    * ? 2018-03-18
+    * /whois bw*
+    * black on black
+    * confusing
+    * check 2018-03-19
 
