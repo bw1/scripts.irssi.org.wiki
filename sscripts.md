@@ -411,6 +411,8 @@
     * https://rt.cpan.org/Public/Bug/Display.html?id=53447
     * BUG 2018-03-20
     * github @bgta
+    * website ok: bgdebian bgphp bgphpwb
+    * website broken: bgperl bgwwwd bggoogle
 
 ### binary.pl
   * modified: 2008-05-17 17:39:11
