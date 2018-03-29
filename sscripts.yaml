@@ -101,16 +101,6 @@
   name: hideauth
   url: http://www.jamesoff.net
   version: 1.01
-- authors: Gerfried Fuchs
-  commands: dekenny kenny
-  contact: alfie@channel.debian.de
-  description: 'autodekennyfies /kenny, adds /kenny, /dekenny. Based on Jan-Pieter Cornets signature version'
-  filename: kenny.pl
-  license: BSD
-  modified: 2002-06-13 00:00:00
-  name: kenny speech
-  url: http://alfie.ist.org/projects/irssi/scripts/kenny.pl
-  version: 2.3.1
 - authors: Marcin Rozycki
   commands: ascii colkick colme colquit colsay coltopic
   contact: derwan@irssi.pl
@@ -745,6 +735,7 @@
     - github @bgta
     - 'website ok: bgdebian bgphp bgphpwb'
     - 'website broken: bgperl bgwwwd bggoogle'
+    - '2018-03-28 pull #494 to remove'
   contact: raul@bgta.net
   description: Byte's Gallery of the TAilor Script
   filename: bgta.pl
@@ -5001,3 +4992,15 @@
   modified: 2002-03-15 15:09:42
   name: cwhois
   version: 1.0
+- authors: Gerfried Fuchs
+  commands: dekenny kenny
+  comments:
+    - check 2018-03-23
+  contact: alfie@channel.debian.de
+  description: 'autodekennyfies /kenny, adds /kenny, /dekenny. Based on Jan-Pieter Cornets signature version'
+  filename: kenny.pl
+  license: BSD
+  modified: 2002-06-13 00:00:00
+  name: kenny speech
+  url: http://alfie.ist.org/projects/irssi/scripts/kenny.pl
+  version: 2.3.1

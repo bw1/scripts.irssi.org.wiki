@@ -27,6 +27,9 @@ my $dat=LoadFile("sscripts.yaml");
 #   version: 0.9
 
 foreach ( @{$dat} ) {
+	my $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
+	if ($t->year >2008 ) { last; }
+
 	print fa "### $_->{filename}\n";
 	print fa "  * modified: $_->{modified}\n";
 	print fa "  * description: $_->{description}\n";
