@@ -15,15 +15,13 @@
   * description: /sana command, translates english-finnish-english.
   * version: 0.1
 
-### nocaps.pl
-  * modified: 2002-03-22 12:34:38
-  * description: Replaces lines in ALL CAPS with something easier on the eyes
-  * version: 1.01
-
 ### washnicks.pl
   * modified: 2002-04-12 14:44:11
   * description: Removes annoying characters from nicks
   * version: 1.01
+  * **comments:**
+    * config in script 2018-04-03
+    * pull #498
 
 ### autorejoinpunish.pl
   * modified: 2002-05-02 22:04:48
@@ -397,18 +395,6 @@
   * modified: 2008-05-17 17:39:09
   * description: stoibers your messages
   * version: 2003020801
-
-### bgta.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Byte's Gallery of the TAilor Script
-  * version: 0.0.1
-  * **comments:**
-    * https://rt.cpan.org/Public/Bug/Display.html?id=53447
-    * BUG 2018-03-20
-    * github @bgta
-    * website ok: bgdebian bgphp bgphpwb
-    * website broken: bgperl bgwwwd bggoogle
-    * 2018-03-28 pull #494 to remove
 
 ### binary.pl
   * modified: 2008-05-17 17:39:11
