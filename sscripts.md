@@ -22,31 +22,20 @@
   * **comments:**
     * config in script 2018-04-03
     * pull #498
-
-### autorejoinpunish.pl
-  * modified: 2002-05-02 22:04:48
-  * description: Kickbans or knockouts people who use autorejoin on kick.
-  * version: 0.3
-
-### cwho.pl
-  * modified: 2002-05-06 14:02:25
-  * description: Usage: /CWHO [-a | -l | -o | -v ] [ mask ]
-  * version: 1.1
+    * crash irssi
+    * pull #499
 
 ### guts.pl
   * modified: 2002-05-18 21:40:00
   * description: Adds the uppercased version of the tab completes
   * version: 1.00
+  * **comments:**
+    * ? 2018-04-04
 
 ### events.pl
   * modified: 2002-05-20 04:04:47
   * description: Expand "event mode" and emit "event mode {channel,user,server} *"
   * version: 1.0
-
-### chanpeak.pl
-  * modified: 2002-06-02 17:00:00
-  * description: Log maximum number of people ever been in a channel
-  * version: 0.2.2
 
 ### hideauth.pl
   * modified: 2002-06-04 20:56:00

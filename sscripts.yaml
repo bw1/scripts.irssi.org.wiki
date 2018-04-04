@@ -34,6 +34,8 @@
   comments:
     - config in script 2018-04-03
     - 'pull #498'
+    - crash irssi
+    - 'pull #499'
   contact: solaris@sundevil.de
   description: Removes annoying characters from nicks
   filename: washnicks.pl
@@ -42,25 +44,9 @@
   name: washnicks
   url: n/a
   version: 1.01
-- authors: Paul 'laaama' Raade
-  contact: paul\@raade.org
-  description: Kickbans or knockouts people who use autorejoin on kick.
-  filename: autorejoinpunish.pl
-  license: BSD
-  modified: 2002-05-02 22:04:48
-  name: Autorejoin punisher
-  url: http://www.raade.org/~paul/irssi/scripts/
-  version: 0.3
-- authors: Maciek 'fahren' Freudenheim
-  commands: cwho
-  contact: fahren@bochnia.pl
-  description: 'Usage: /CWHO [-a | -l | -o | -v ] [ mask ]'
-  filename: cwho.pl
-  license: GNU GPLv2 or later
-  modified: 2002-05-06 14:02:25
-  name: Cached WHO
-  version: 1.1
 - authors: Juerd
+  comments:
+    - '? 2018-04-04'
   contact: juerd@juerd.nl
   description: Adds the uppercased version of the tab completes
   filename: guts.pl
@@ -78,14 +64,6 @@
   name: Extended events
   url: http://scripts.irssi.de
   version: 1.0
-- authors: Bjoern 'fuchs' Krombholz
-  contact: bjkro@gmx.de
-  description: Log maximum number of people ever been in a channel
-  filename: chanpeak.pl
-  license: Public Domain
-  modified: 2002-06-02 17:00:00
-  name: chanpeak
-  version: 0.2.2
 - authors: JamesOff
   contact: james@jamesoff.net
   description: Stops eggdrop passwords showing up
@@ -4405,14 +4383,6 @@
   name: List nicks in channel
   url: http://www.penguin-breeder.org/irssi/
   version: 0.03
-- authors: "Timo 'cras' Sirainen, Leszek Matok"
-  contact: lam@lac.pl
-  description: 'Automatically rejoin to channel after being kicked, after a (short) user-defined delay'
-  filename: autorejoin.pl
-  license: GPLv2
-  modified: 2017-09-26 02:40:01
-  name: autorejoin
-  version: 1.1.0
 - authors: 'Olof "zibri" Johansson, Cyprien Debu'
   commands: vidinfo
   contact: 'olof@ethup.se, frey@notk.org'
@@ -4992,3 +4962,47 @@
   name: HiliteUrl
   url: http://senseless.codedump.ch
   version: 0.2
+- authors: "Timo 'cras' Sirainen, Leszek Matok"
+  comments:
+    - check 2018-04-04
+  contact: lam@lac.pl
+  description: 'Automatically rejoin to channel after being kicked, after a (short) user-defined delay'
+  filename: autorejoin.pl
+  license: GPLv2
+  modified: 2017-09-26 02:40:01
+  name: autorejoin
+  version: 1.1.0
+- authors: Paul 'laaama' Raade
+  comments:
+    - check 2018-04-04
+  contact: paul\@raade.org
+  description: Kickbans or knockouts people who use autorejoin on kick.
+  filename: autorejoinpunish.pl
+  license: BSD
+  modified: 2002-05-02 22:04:48
+  name: Autorejoin punisher
+  url: http://www.raade.org/~paul/irssi/scripts/
+  version: 0.3
+- authors: Bjoern 'fuchs' Krombholz
+  comments:
+    - hard-coded data dir
+    - talkatively
+    - check 2018-04-04
+  contact: bjkro@gmx.de
+  description: Log maximum number of people ever been in a channel
+  filename: chanpeak.pl
+  license: Public Domain
+  modified: 2002-06-02 17:00:00
+  name: chanpeak
+  version: 0.2.2
+- authors: Maciek 'fahren' Freudenheim
+  commands: cwho
+  comments:
+    - check 2018-04-04
+  contact: fahren@bochnia.pl
+  description: 'Usage: /CWHO [-a | -l | -o | -v ] [ mask ]'
+  filename: cwho.pl
+  license: GNU GPLv2 or later
+  modified: 2002-05-06 14:02:25
+  name: Cached WHO
+  version: 1.1
