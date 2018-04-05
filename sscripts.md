@@ -42,11 +42,6 @@
   * description: Stops eggdrop passwords showing up
   * version: 1.01
 
-### ascii.pl
-  * modified: 2002-06-21 17:17:53
-  * description: Ascii-art bassed on figlet. Available commands: /ASCII, /COLSAY, /COLME, /COLTOPIC, /COLKICK, /COLQUIT.
-  * version: 1.6.3
-
 ### hide.pl
   * modified: 2002-07-21 06:53:21
   * description: a little interface to irssi's activity_hide_* settings

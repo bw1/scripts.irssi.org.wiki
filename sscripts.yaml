@@ -73,16 +73,6 @@
   name: hideauth
   url: http://www.jamesoff.net
   version: 1.01
-- authors: Marcin Rozycki
-  commands: ascii colkick colme colquit colsay coltopic
-  contact: derwan@irssi.pl
-  description: 'Ascii-art bassed on figlet. Available commands: /ASCII, /COLSAY, /COLME, /COLTOPIC, /COLKICK, /COLQUIT.'
-  filename: ascii.pl
-  license: GNU GPL v2
-  modified: 2002-06-21 17:17:53
-  name: ascii-art
-  url: http://derwan.irssi.pl
-  version: 1.6.3
 - authors: Marcus Rueckert
   commands: hide
   contact: darix@irssi.de
@@ -5006,3 +4996,15 @@
   modified: 2002-05-06 14:02:25
   name: Cached WHO
   version: 1.1
+- authors: Marcin Rozycki
+  commands: ascii colkick colme colquit colsay coltopic
+  comments:
+    - check 2018-04-05
+  contact: derwan@irssi.pl
+  description: 'Ascii-art bassed on figlet. Available commands: /ASCII, /COLSAY, /COLME, /COLTOPIC, /COLKICK, /COLQUIT.'
+  filename: ascii.pl
+  license: GNU GPL v2
+  modified: 2002-06-21 17:17:53
+  name: ascii-art
+  url: http://derwan.irssi.pl
+  version: 1.6.3
