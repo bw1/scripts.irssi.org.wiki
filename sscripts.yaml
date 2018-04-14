@@ -21,6 +21,10 @@
   version: 1.11
 - authors: "Johan \"Ion\" Kiviniemi, idea taken from Riku Voipio's sana.pl"
   commands: sana
+  comments:
+    - web connect brocken
+    - github @ion1
+    - 2018-04-12
   contact: ion at hassers.org
   description: '/sana command, translates english-finnish-english.'
   filename: sana_cmd.pl
@@ -126,17 +130,6 @@
   modified: 2002-11-19 18:11:09
   name: ban
   version: 1.4d
-- authors: Dominic Battre
-  commands: qc
-  contact: dominic@battre.de
-  description: 'Better quoting of content from clipboard (without leading spaces) -- requires Perl/Tk'
-  filename: clipboard.pl
-  license: Public Domain
-  modified: 2002-12-06 23:23:31
-  modules: Tk
-  name: Quoting from X clipboard
-  url: http://www.battre.de
-  version: 1.2
 - authors: Mantis
   contact: mantis@inta-link.com
   description: shows events happening in all channels you are in that may concern you
@@ -214,6 +207,10 @@
   url: http://chown.ath.cx/~greg/antiplenk/
   version: 0.2.1
 - authors: Eric Jansen
+  comments:
+    - web connect brocken
+    - 2018-04-09
+    - 'pull #500'
   contact: chaos@sorcery.net
   description: Automatically lookup IMDB-numbers in nicknames
   filename: imdb.pl
@@ -5008,3 +5005,16 @@
   name: ascii-art
   url: http://derwan.irssi.pl
   version: 1.6.3
+- authors: Dominic Battre
+  commands: qc
+  comments:
+    - check 2018-04-12
+  contact: dominic@battre.de
+  description: 'Better quoting of content from clipboard (without leading spaces) -- requires Perl/Tk'
+  filename: clipboard.pl
+  license: Public Domain
+  modified: 2002-12-06 23:23:31
+  modules: Tk
+  name: Quoting from X clipboard
+  url: http://www.battre.de
+  version: 1.2

@@ -14,6 +14,10 @@
   * modified: 2002-03-16 06:20:00
   * description: /sana command, translates english-finnish-english.
   * version: 0.1
+  * **comments:**
+    * web connect brocken
+    * github @ion1
+    * 2018-04-12
 
 ### washnicks.pl
   * modified: 2002-04-12 14:44:11
@@ -72,11 +76,6 @@
   * description: /BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning
   * version: 1.4d
 
-### clipboard.pl
-  * modified: 2002-12-06 23:23:31
-  * description: Better quoting of content from clipboard (without leading spaces) -- requires Perl/Tk
-  * version: 1.2
-
 ### highlite.pl
   * modified: 2003-01-03 00:00:00
   * description: shows events happening in all channels you are in that may concern you
@@ -121,6 +120,10 @@
   * modified: 2003-03-01 12:39:49
   * description: Automatically lookup IMDB-numbers in nicknames
   * version: 1.01
+  * **comments:**
+    * web connect brocken
+    * 2018-04-09
+    * pull #500
 
 ### identify-md5.pl
   * modified: 2003-03-01 13:32:30
