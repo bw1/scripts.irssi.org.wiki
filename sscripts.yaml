@@ -1429,6 +1429,10 @@
   version: 1.0.0
 - authors: Julius Michaelis
   commands: feed
+  comments:
+    - old version
+    - bug 2018-04-14
+    - pull irssi/irssi-scripts#501
   contact: iRRSi@cserv.dyndns.org
   description: Parses and announces XML/Atom feeds
   filename: irssi-feed.pl
