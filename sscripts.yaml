@@ -1432,7 +1432,7 @@
   comments:
     - old version
     - bug 2018-04-14
-    - pull irssi/irssi-scripts#501
+    - pull irssi/scripts.irssi.org#501
   contact: iRRSi@cserv.dyndns.org
   description: Parses and announces XML/Atom feeds
   filename: irssi-feed.pl
