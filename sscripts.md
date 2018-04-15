@@ -25,9 +25,9 @@
   * version: 1.01
   * **comments:**
     * config in script 2018-04-03
-    * pull #498
+    * pull irssi/scripts.irssi.org#498
     * crash irssi
-    * pull #499
+    * pull irssi/scripts.irssi.org#499
 
 ### guts.pl
   * modified: 2002-05-18 21:40:00

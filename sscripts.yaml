@@ -37,9 +37,9 @@
 - authors: ulbkold
   comments:
     - config in script 2018-04-03
-    - 'pull #498'
+    - pull irssi/scripts.irssi.org#498
     - crash irssi
-    - 'pull #499'
+    - pull irssi/scripts.irssi.org#499
   contact: solaris@sundevil.de
   description: Removes annoying characters from nicks
   filename: washnicks.pl
