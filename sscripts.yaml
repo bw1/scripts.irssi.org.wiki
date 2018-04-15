@@ -4582,6 +4582,8 @@
   url: https://github.com/lifeforms/irssi-smartfilter
   version: 0.4
 - HIDDEN: 1
+  comments:
+    - remove by ailin-nemui
   description: This script has been replaced with trackbar.pl.
   filename: trackbar22.pl
   modified: 2018-02-01 16:16:29
