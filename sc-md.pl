@@ -11,6 +11,29 @@ open fa,"> :utf8","sscripts.md";
 
 my $dat=LoadFile("sscripts.yaml");
 
+print fa "## Statistic\n";
+print fa "  * Scripts: ",$#{$dat}+1 ,"\n";
+my $old=0;
+my $travis=0;
+my $com=0;
+foreach ( @{$dat} ) {
+	my $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
+	if ($t->year <2008 ) {$old++; }
+	
+	if (exists $_->{travisfail}) {
+		$travis++;
+	}
+	if (exists $_->{comments}) {
+		$com++;
+	}
+}
+
+print fa "  * older as 2008 and not checket: ".$old."\n";
+print fa "  * problem with travis: ".$travis."\n";
+print fa "  * comments: ".$com."\n";
+
+print fa "## Liste\n";
+
 # - authors: Johan "Ion" Kiviniemi
 #   commands: kernel_version
 #   comments:
@@ -25,6 +48,7 @@ my $dat=LoadFile("sscripts.yaml");
 #   travisfail: LOAD
 #   url: http://ion.amigafin.org/irssi/
 #   version: 0.9
+#
 
 foreach ( @{$dat} ) {
 	my $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");

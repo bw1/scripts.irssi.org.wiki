@@ -1,3 +1,9 @@
+## Statistic
+  * Scripts: 523
+  * older as 2008 and not checket: 87
+  * problem with travis: 16
+  * comments: 51
+## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
   * description: Channel mode locking
