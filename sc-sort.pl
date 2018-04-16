@@ -3,7 +3,7 @@
 # sortiert die script.yaml
 #
 use utf8;
-use YAML qw/LoadFile DumpFile/;
+use YAML qw/LoadFile DumpFile Dump/;
 use Time::Piece;
 binmode(STDOUT, ":utf8");
 
@@ -121,4 +121,9 @@ foreach (@ndat) {
 	}
 }
 
-DumpFile("sscripts.yaml",\@ndat);
+#DumpFile("sscripts.yaml",\@ndat);
+open $fa,"> :utf8","sscripts.yaml";
+print $fa "# vim:set ts=2 sw=2 expandtab:\n";
+print $fa Dump(\@ndat);
+close $fa;
+
