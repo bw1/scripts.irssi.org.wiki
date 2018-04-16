@@ -29,6 +29,13 @@ foreach (@$odat) {
 			print "Error: $_->{filename}\n";
 		}
 	}
+	if (exists $_->{www}) {
+		if (exists $byname{$_->{filename}}) {
+			$byname{$_->{filename}}->{www}=$_->{www};
+		} else {
+			print "Error: $_->{filename}\n";
+		}
+	}
 }
 
 # sortiert und legt es in ndat

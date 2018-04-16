@@ -34,6 +34,8 @@
   name: sana-cmd
   url: http://ion.amigafin.org/irssi/
   version: 0.1
+  www:
+    - http://www.tracetech.net:8081/?word=hello
 - authors: ulbkold
   comments:
     - config in script 2018-04-03
