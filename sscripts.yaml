@@ -2019,6 +2019,8 @@
   version: 0.0.1
 - authors: Peder Stray
   commands: keepnick listnick unkeepnick
+  comments:
+    - 'issue #431'
   contact: peder@ninja.no
   description: Try to get your nick back when it becomes available.
   filename: keepnick.pl
