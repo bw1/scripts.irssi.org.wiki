@@ -389,6 +389,8 @@
   name: myimdb
   url: http://home.mysth.be/~timvw
   version: 1.01
+  www:
+    - http://us.imdb.com/Title?=hallo
 - authors: Tuukka Lukkala
   comments:
     - dcop -> KDE3
@@ -732,6 +734,8 @@
   version: 2003011700
 - authors: Stefan 'tommie' Tomanek
   commands: chansearch
+  comments:
+    - web connect broken  2018-04-20
   contact: stefan@pico.ruhr.de
   description: searches for specific channels
   filename: chansearch.pl
@@ -741,6 +745,8 @@
   name: ChanSearch
   url: http://scripts.irssi.org/
   version: 20021019
+  www:
+    - http://www.ludd.luth.se/irc/bin/csearch.cgi
 - authors: Peder Stray
   commands: chansort
   contact: peder@ninja.no
@@ -820,6 +826,8 @@
   modules: LWP::UserAgent
   name: Google
   version: 1.00
+  www:
+    - http://www.google.com/search?hl=en&q=test
 - authors: 'original idea by valvoline, irssi porting by pallotron'
   commands: about erasepass greets manual setpass validate verify
   contact: pallotron@freaknet.org
@@ -852,6 +860,10 @@
   name: iDonkey
   travisfail: LOAD
   version: 2004051601
+  www:
+    - http://edonkeyfakes.ath.cx/fakecheck/update/fakecheck.php
+    - http://www.sharereactor.com/
+    - http://www.bytemonsoon.com/
 - authors: Stefan 'tommie' Tomanek
   comments:
     - Net::vICQ.pm
@@ -2342,6 +2354,8 @@
   version: 0.1
 - authors: 'eo, tsaavik'
   commands: shorturl
+  comments:
+    - one service disable  2018-04-21
   contact: 'irssi@eosin.org, dave001@hellspark.com'
   description: Private/Public url reduction script.
   filename: shorturl.pl
@@ -2350,6 +2364,9 @@
   modules: LWP::Simple LWP::UserAgent
   name: shorturl.pl
   version: 20090904
+  www:
+    - http://metamark.net/api/rest/simple?long_url=https://www.youtube.com/watch?v=ghGoI7xVtSI
+    - http://tinyurl.com/api-create.php?url=https://www.youtube.com/watch?v=ghGoI7xVtSI
 - authors: Maciek 'fahren' Freudenheim
   commands: addsms delsms listsms sms smsadd smsdel smslist smsstat
   contact: fahren@bochnia.pl
@@ -3799,6 +3816,8 @@
   name: pushsafer
   url: https://www.pushsafer.com
   version: 0.0.1
+  www:
+    - https://www.pushsafer.com/api
 - authors: Stefan 'tommie' Tomanek
   commands: localize
   contact: stefan@pico.ruhr.de
@@ -3979,6 +3998,8 @@
   name: ircgmessagenotify
   url: http://www.verkonpaino.net/
   version: 0.1b
+  www:
+    - http://irc-galleria.net/login.php
 - authors: legion
   commands: anp anpa cleanbar np npa npinfo npsend
   contact: a.lepore@email.it
@@ -4389,6 +4410,10 @@
   modules: HTML::Entities JSON::Parse LWP::UserAgent Regexp::Common URI URI::QueryParam XML::Simple
   name: vidinfo
   version: 1.01
+  www:
+    - 'https://api.dailymotion.com/video/1234?fields=title,duration'
+    - http://vimeo.com/api/v2/video/1234.json
+    - https://www.youtube.com/watch?v=ghGoI7xVtSI
 - authors: "Andreas 'ads' Scherbaum <ads@wars-nicht.de>"
   description: 'set (un)away, if screen is attached/detached'
   filename: screen_away.pl
@@ -4656,6 +4681,9 @@
   name: scriptassist
   url: http://irssi.org/scripts/
   version: 2003020806
+  www:
+    - http://ratings.irssi.de/irssirate.pl
+    - https://scripts.irssi.org/scripts.dmp
 - authors: David Leadbeater
   comments:
     - 'issue #306'
