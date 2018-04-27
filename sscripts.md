@@ -2,7 +2,7 @@
   * Scripts: 523
   * older as 2008 and not checket: 87
   * problem with travis: 16
-  * comments: 56
+  * comments: 58
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -190,6 +190,9 @@
   * modified: 2003-10-29 01:27:00
   * description: Find CDs by Artist, Disc name or Track name in CDDB.
   * version: 1.21
+  * **comments:**
+    * web connect brocken 2018-04-27
+    * pull #502
 
 ### showhost.pl
   * modified: 2003-12-08 19:23:51
@@ -220,6 +223,8 @@
   * modified: 2004-03-13 01:43:00
   * description: Query imdb
   * version: 1.01
+  * **comments:**
+    * web connect brocken  2018-04-28
 
 ### amaroknp.pl
   * modified: 2004-03-30 23:20:00

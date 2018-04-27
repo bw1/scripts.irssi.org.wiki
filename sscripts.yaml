@@ -329,6 +329,9 @@
   url: http://mental.mine.nu
   version: 0.3
 - authors: ZaMz0n
+  comments:
+    - web connect brocken 2018-04-27
+    - 'pull #502'
   contact: zamzon@freakpower.com
   description: 'Find CDs by Artist, Disc name or Track name in CDDB.'
   filename: cddb.pl
@@ -385,6 +388,8 @@
   url: http://irssi.hauwaerts.be/dancer_hide_477.pl
   version: 0.01
 - authors: Tim Van Wassenhove
+  comments:
+    - web connect brocken  2018-04-28
   contact: timvw@users.sourceforge.net
   description: Query imdb
   filename: myimdb.pl
