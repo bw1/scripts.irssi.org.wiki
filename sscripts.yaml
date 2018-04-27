@@ -223,6 +223,9 @@
   name: imdb
   url: http://xyrion.org/irssi/
   version: 1.01
+  www:
+    - https://www.imdb.com/title/tt1234567/
+    - https://www.imdb.com/title/tt0234567/
 - authors: Eric Jansen
   commands: identify-md5
   contact: chaos@sorcery.net
@@ -335,6 +338,8 @@
   name: cddb
   url: http://www.gracenote.com/music/
   version: 1.21
+  www:
+    - http://www.gracenote.com/music/search-adv.html?n=1&x=0&y=0&q=EAV
 - authors: Michiel v Vaardegem
   contact: michielv@zeelandnet.nl
   description: show host kicks
@@ -434,6 +439,8 @@
   name: shortenurl
   url: http://derwan.irssi.pl
   version: 0.7.1
+  www:
+    - http://42.pl/url/?auto=1&url=https://www.youtube.com/watch?v=ghGoI7xVtSI
 - authors: Svante Kvarnström
   contact: sjk@ankeborg.nu
   description: warns you if someone kicks you out of a channel
@@ -887,6 +894,8 @@
   name: leodict
   url: http://irssi.org/scripts/
   version: 20040515
+  www:
+    - http://dict.leo.org/?search=hallo&relink=off
 - authors: Stefan 'tommie' Tomanek
   contact: stefan@pico.ruhr.de
   description: Keeps track of the channel mood
@@ -934,6 +943,8 @@
   version: 2002123101
 - authors: Stefan 'tommie' Tomanek
   commands: ontv
+  comments:
+    - the site make other things 2018-04-21
   contact: stefan@pico.ruhr.de
   description: turns irssi into a tv program guide
   filename: ontv.pl
@@ -942,6 +953,10 @@
   modules: HTML::Entities LWP::Simple
   name: OnTV
   version: 20050226
+  www:
+    - http://www.tvmovie.de/tv-programm/jetzt.html?nocache=true
+    - http://www.tvmovie.de/tv-programm/gleich.html?nocache=true
+    - http://www.tvmovie.de/tv-programm/2015.html
 - authors: Stefan 'tommie' Tomanek
   commands: openurl
   contact: stefan@pico.ruhr.de
@@ -1601,6 +1616,8 @@
   name: spotify
   url: https://github.com/op/irssi-spotify
   version: 1.1
+  www:
+    - https://accounts.spotify.com/api/token
 - authors: "Stefan 'tommie' Tomanek, Obfuscoder"
   commands: xdccget
   contact: obfuscoder@obfusco.de
@@ -1793,6 +1810,8 @@
   name: deliciousurl
   url: http://ranger.befunk.com/
   version: 0.5
+  www:
+    - https://del.icio.us/
 - authors: 'Juerd (first version: Timo Sirainen)'
   contact: juerd@juerd.nl
   description: Caching dictionary based tab completion
@@ -2066,6 +2085,8 @@
   name: lastfm
   url: http://soy.se/code/
   version: 5.8
+  www:
+    - https://www.last.fm/user/darksoy
 - authors: Sander Smeenk
   contact: irssi@freshdot.net
   description: Remembers what people said last on what channels
@@ -2376,6 +2397,10 @@
   modified: 2014-10-24 23:01:30
   name: SMS
   version: 1.5b
+  www:
+    - http://boa.eragsm.com.pl/sms/sendsms.asp
+    - http://sms.plusgsm.pl/sms/sendsms.php
+    - http://sms.idea.pl/sendsms.asp
 - authors: David Rudie
   commands: sysinfo
   contact: david@inexistent.com
@@ -2434,6 +2459,8 @@
   modified: 2014-10-24 23:01:30
   name: tvmusor
   travisfail: HDR
+  www:
+    - http://www.port.hu/pls/tv/tv.prog?i_days=1&i_ch=1&i_ch_nr=1
 - authors: John Engelbrecht
   contact: jengelbr@yahoo.com
   description: IRC version of Social Commands
@@ -2686,6 +2713,8 @@
   name: gsi
   url: http://irssi.org/scripts
   version: 220904-04:30:00
+  www:
+    - http://www.gulesider.no/gsi/numberSearch.do?tel=1234
 - authors: John Morrissey
   contact: jwm@horde.net
   description: Translate nicks to HipChat "mention names"
@@ -3829,6 +3858,11 @@
   name: localize
   url: ''
   version: 2017040101
+  www:
+    - http://xml.utrace.de/?query=www.utrace.de
+    - http://www.xpenguin.com/plot.php?address=8.8.8.8
+    - http://netgeo.caida.org/perl/netgeo.cgi?target=www.linux.de
+    - http://www.astro.com/atlas/horoscope/?expr=vienna
 - authors: c0ffee
   contact: c0ffee@penguin-breeder.org
   description: Enhances /k /kb and /kn with some nice options.
@@ -3887,6 +3921,9 @@
   modules: LWP::UserAgent Unicode::String XML::RSS
   name: Newsline
   version: 2017040101
+  www:
+    - http://www.heise.de/newsticker/heise.rdf
+    - http://freshmeat.net/backend/fm.rdf
 - authors: Alexander Wirt
   contact: formorer@formorer.de
   description: Shows your battery status in your Statusbar
@@ -4602,6 +4639,8 @@
   modules: LWP::Simple
   name: settingshelp
   version: 1.0
+  www:
+    - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
 - authors: 'Christian Brassat, Niall Bunting, Walter Hop and Frantisek Sumsal'
   contact: irssi-smartfilter@spam.lifeforms.nl
   description: 'Improved smart filter for join, part, quit, nick messages'
@@ -4642,6 +4681,8 @@
   name: smshi
   url: https://github.com/zonidjan/irssi-scripts
   version: 1.0
+  www:
+    - https://api.twilio.com/2010-04-01/Accounts/ACXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX/Messages.json
 - authors: "Timo 'cras' Sirainen, Mark 'znx' Sangster, Kimberly 'rummik' Zick"
   contact: 'tss@iki.fi, znxster@gmail.com, git@zick.kim'
   description: Print hilighted messages to window named "hilight"
@@ -4815,6 +4856,8 @@
   name: Kernel
   url: http://scripts.irssi.org/
   version: 0.10
+  www:
+    - https://www.kernel.org/finger_banner
 - authors: Juerd
   comments:
     - check 2018-03-16
