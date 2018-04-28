@@ -1,6 +1,6 @@
 ## Statistic
   * Scripts: 523
-  * older as 2008 and not checket: 87
+  * older as 2008 and not checket: 86
   * problem with travis: 16
   * comments: 58
 ## Liste
@@ -24,16 +24,6 @@
     * web connect brocken
     * github @ion1
     * 2018-04-12
-
-### washnicks.pl
-  * modified: 2002-04-12 14:44:11
-  * description: Removes annoying characters from nicks
-  * version: 1.01
-  * **comments:**
-    * config in script 2018-04-03
-    * pull irssi/scripts.irssi.org#498
-    * crash irssi
-    * pull irssi/scripts.irssi.org#499
 
 ### guts.pl
   * modified: 2002-05-18 21:40:00
@@ -225,6 +215,7 @@
   * version: 1.01
   * **comments:**
     * web connect brocken  2018-04-28
+    * github @timvw
 
 ### amaroknp.pl
   * modified: 2004-03-30 23:20:00

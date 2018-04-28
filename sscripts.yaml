@@ -37,20 +37,6 @@
   version: 0.1
   www:
     - http://www.tracetech.net:8081/?word=hello
-- authors: ulbkold
-  comments:
-    - config in script 2018-04-03
-    - pull irssi/scripts.irssi.org#498
-    - crash irssi
-    - pull irssi/scripts.irssi.org#499
-  contact: solaris@sundevil.de
-  description: Removes annoying characters from nicks
-  filename: washnicks.pl
-  license: GPL
-  modified: 2002-04-12 14:44:11
-  name: washnicks
-  url: n/a
-  version: 1.01
 - authors: Juerd
   comments:
     - '? 2018-04-04'
@@ -390,6 +376,7 @@
 - authors: Tim Van Wassenhove
   comments:
     - web connect brocken  2018-04-28
+    - github @timvw
   contact: timvw@users.sourceforge.net
   description: Query imdb
   filename: myimdb.pl
@@ -1583,15 +1570,6 @@
   name: oopsie
   url: http://dgl.cx/irssi
   version: 1.0
-- authors: 'Erik Scharwaechter, Tobias Böhm, Mikkel Kroman'
-  commands: np
-  contact: 'diozaka@gmx.de, code@aibor.de, mk@maero.dk'
-  description: print the song you are listening to
-  filename: mpd.pl
-  license: GPLv2
-  modified: 2014-08-20 21:54:33
-  name: mpd
-  version: 0.7
 - authors: Doug Freed
   contact: dwfreed!#irssi@freenode
   description: Authenticates you to QuakeNet's Q immediately on connect using CHALLENGEAUTH
@@ -5080,6 +5058,20 @@
   modified: 2002-05-06 14:02:25
   name: Cached WHO
   version: 1.1
+- authors: ulbkold
+  comments:
+    - config in script 2018-04-03
+    - pull irssi/scripts.irssi.org#498
+    - crash irssi
+    - pull irssi/scripts.irssi.org#499
+  contact: solaris@sundevil.de
+  description: Removes annoying characters from nicks
+  filename: washnicks.pl
+  license: GPL
+  modified: 2018-04-04 21:23:35
+  name: washnicks
+  url: n/a
+  version: 1.02
 - authors: Marcin Rozycki
   commands: ascii colkick colme colquit colsay coltopic
   comments:
@@ -5105,3 +5097,12 @@
   name: Quoting from X clipboard
   url: http://www.battre.de
   version: 1.2
+- authors: 'Erik Scharwaechter, Tobias Böhm, Mikkel Kroman'
+  commands: np
+  contact: 'diozaka@gmx.de, code@aibor.de, mk@maero.dk'
+  description: print the song you are listening to
+  filename: mpd.pl
+  license: GPLv2
+  modified: 2018-04-28 18:08:24
+  name: mpd
+  version: 0.8
