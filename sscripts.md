@@ -2,7 +2,7 @@
   * Scripts: 523
   * older as 2008 and not checket: 86
   * problem with travis: 16
-  * comments: 58
+  * comments: 59
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -41,11 +41,6 @@
   * modified: 2002-06-04 20:56:00
   * description: Stops eggdrop passwords showing up
   * version: 1.01
-
-### hide.pl
-  * modified: 2002-07-21 06:53:21
-  * description: a little interface to irssi's activity_hide_* settings
-  * version: 0.0.7
 
 ### synccheck.pl
   * modified: 2002-08-09 23:00:00
@@ -216,6 +211,7 @@
   * **comments:**
     * web connect brocken  2018-04-28
     * github @timvw
+    * pull #503
 
 ### amaroknp.pl
   * modified: 2004-03-30 23:20:00

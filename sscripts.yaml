@@ -66,16 +66,6 @@
   name: hideauth
   url: http://www.jamesoff.net
   version: 1.01
-- authors: Marcus Rueckert
-  commands: hide
-  contact: darix@irssi.de
-  description: a little interface to irssi's activity_hide_* settings
-  filename: hide.pl
-  license: Public Domain
-  modified: 2002-07-21 06:53:21
-  name: hide tools
-  url: http://scripts.irssi.de/
-  version: 0.0.7
 - authors: Marcin Rozycki
   commands: sync-check
   contact: derwan@irssi.pl
@@ -377,6 +367,7 @@
   comments:
     - web connect brocken  2018-04-28
     - github @timvw
+    - 'pull #503'
   contact: timvw@users.sourceforge.net
   description: Query imdb
   filename: myimdb.pl
@@ -5106,3 +5097,15 @@
   modified: 2018-04-28 18:08:24
   name: mpd
   version: 0.8
+- authors: Marcus Rueckert
+  commands: hide
+  comments:
+    - check 2018-05-01
+  contact: darix@irssi.de
+  description: a little interface to irssi's activity_hide_* settings
+  filename: hide.pl
+  license: Public Domain
+  modified: 2002-07-21 06:53:21
+  name: hide tools
+  url: http://scripts.irssi.de/
+  version: 0.0.7
