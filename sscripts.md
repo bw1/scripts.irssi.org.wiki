@@ -2,7 +2,7 @@
   * Scripts: 523
   * older as 2008 and not checket: 86
   * problem with travis: 16
-  * comments: 59
+  * comments: 62
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -47,11 +47,6 @@
   * description: Script checking channel synchronization. Usage: /sync-check [channel (servers)|-stop]
   * version: 0.4.9.1
 
-### cp1250_kick.pl
-  * modified: 2002-09-28 12:58:26
-  * description: Kicks people using cp1250 charset
-  * version: 1.3
-
 ### wilm.pl
   * modified: 2002-10-03 14:00:00
   * description: Provides /wilm and /wiilm commands, which do a whois on a person who sent you last private message
@@ -76,16 +71,6 @@
   * modified: 2003-01-03 23:20:06
   * description: Auto regain ops in empty opless channels
   * version: 0.4
-
-### foo.pl
-  * modified: 2003-01-21 01:40:00
-  * description: Rot n+i encryption and decryption
-  * version: 3.00
-
-### autorealname.pl
-  * modified: 2003-01-24 15:40:22
-  * description: Print realname of everyone who join to channels
-  * version: 0.8.6
 
 ### UNIBG-autoident.pl
   * modified: 2003-01-25 02:35:40

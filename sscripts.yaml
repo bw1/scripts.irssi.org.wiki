@@ -76,14 +76,6 @@
   name: sync-check
   url: http://derwan.irssi.pl
   version: 0.4.9.1
-- authors: Tomasz Poradowski
-  contact: batonik@irc.pl
-  description: Kicks people using cp1250 charset
-  filename: cp1250_kick.pl
-  license: GPL
-  modified: 2002-09-28 12:58:26
-  name: cp1250_kick
-  version: 1.3
 - authors: Leszek Matok
   commands: wiilm wilm
   contact: lam@lac.pl
@@ -128,25 +120,6 @@
   name: autocycle
   url: http://derwan.irssi.pl
   version: 0.4
-- authors: 'Juerd, Shiar'
-  commands: rot
-  contact: 'juerd@juerd.nl, shiar@shiar.org'
-  description: Rot n+i encryption and decryption
-  filename: foo.pl
-  license: Public Domain
-  modified: 2003-01-21 01:40:00
-  name: UeberRot encryption
-  url: http://juerd.nl/site.plp/irssi
-  version: 3.00
-- authors: "Timo 'cras' Sirainen, Bastian Blank"
-  contact: 'tss@iki.fi, waldi@debian.org'
-  description: Print realname of everyone who join to channels
-  filename: autorealname.pl
-  license: GPLv2 or later
-  modified: 2003-01-24 15:40:22
-  name: auto realname
-  url: http://irssi.org/
-  version: 0.8.6
 - authors: Doncho N. Gunchev
   commands: id
   contact: mr_700@yahoo.com
@@ -5109,3 +5082,37 @@
   name: hide tools
   url: http://scripts.irssi.de/
   version: 0.0.7
+- authors: "Timo 'cras' Sirainen, Bastian Blank"
+  comments:
+    - check 2018-05-04
+  contact: 'tss@iki.fi, waldi@debian.org'
+  description: Print realname of everyone who join to channels
+  filename: autorealname.pl
+  license: GPLv2 or later
+  modified: 2003-01-24 15:40:22
+  name: auto realname
+  url: http://irssi.org/
+  version: 0.8.6
+- authors: Tomasz Poradowski
+  comments:
+    - check 2018-05-04
+  contact: batonik@irc.pl
+  description: Kicks people using cp1250 charset
+  filename: cp1250_kick.pl
+  license: GPL
+  modified: 2002-09-28 12:58:26
+  name: cp1250_kick
+  version: 1.3
+- authors: 'Juerd, Shiar'
+  commands: rot
+  comments:
+    - hat probleme mit umlaute
+    - check 2018-05-04
+  contact: 'juerd@juerd.nl, shiar@shiar.org'
+  description: Rot n+i encryption and decryption
+  filename: foo.pl
+  license: Public Domain
+  modified: 2003-01-21 01:40:00
+  name: UeberRot encryption
+  url: http://juerd.nl/site.plp/irssi
+  version: 3.00
