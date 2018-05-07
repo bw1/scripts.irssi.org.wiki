@@ -2,7 +2,7 @@
   * Scripts: 523
   * older as 2008 and not checket: 86
   * problem with travis: 16
-  * comments: 62
+  * comments: 63
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -105,6 +105,10 @@
   * modified: 2003-03-01 13:32:30
   * description: MD5 NickServ identification script for SorceryNet
   * version: 1.05
+  * **comments:**
+    * out of order
+    * pull #504
+    * 2018-05-07
 
 ### special_complete.pl
   * modified: 2003-07-28 00:00:00

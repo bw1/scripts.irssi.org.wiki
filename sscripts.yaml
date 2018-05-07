@@ -177,6 +177,10 @@
     - https://www.imdb.com/title/tt0234567/
 - authors: Eric Jansen
   commands: identify-md5
+  comments:
+    - out of order
+    - 'pull #504'
+    - 2018-05-07
   contact: chaos@sorcery.net
   description: MD5 NickServ identification script for SorceryNet
   filename: identify-md5.pl
