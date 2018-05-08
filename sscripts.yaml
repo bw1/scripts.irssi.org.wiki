@@ -101,15 +101,6 @@
   modified: 2002-11-19 18:11:09
   name: ban
   version: 1.4d
-- authors: Mantis
-  contact: mantis@inta-link.com
-  description: shows events happening in all channels you are in that may concern you
-  filename: highlite.pl
-  license: GNU GPL v2
-  modified: 2003-01-03 00:00:00
-  name: highlite
-  url: http://www.inta-link.com/
-  version: 1.0
 - authors: Marcin Rozycki
   commands: autocycle
   contact: derwan@irssi.pl
@@ -5120,3 +5111,14 @@
   name: UeberRot encryption
   url: http://juerd.nl/site.plp/irssi
   version: 3.00
+- authors: Mantis
+  comments:
+    - check 2018-05-08
+  contact: mantis@inta-link.com
+  description: shows events happening in all channels you are in that may concern you
+  filename: highlite.pl
+  license: GNU GPL v2
+  modified: 2003-01-03 00:00:00
+  name: highlite
+  url: http://www.inta-link.com/
+  version: 1.0

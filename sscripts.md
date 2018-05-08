@@ -2,7 +2,7 @@
   * Scripts: 523
   * older as 2008 and not checket: 86
   * problem with travis: 16
-  * comments: 63
+  * comments: 64
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -61,11 +61,6 @@
   * modified: 2002-11-19 18:11:09
   * description: /BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning
   * version: 1.4d
-
-### highlite.pl
-  * modified: 2003-01-03 00:00:00
-  * description: shows events happening in all channels you are in that may concern you
-  * version: 1.0
 
 ### autocycle.pl
   * modified: 2003-01-03 23:20:06
