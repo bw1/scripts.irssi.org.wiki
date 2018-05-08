@@ -1,6 +1,6 @@
 ## Statistic
   * Scripts: 523
-  * older as 2008 and not checket: 86
+  * older as 2008 and not checket: 56
   * problem with travis: 16
   * comments: 64
 ## Liste

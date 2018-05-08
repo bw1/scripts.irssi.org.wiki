@@ -18,7 +18,19 @@ my $travis=0;
 my $com=0;
 foreach ( @{$dat} ) {
 	my $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
-	if ($t->year <2008 ) {$old++; }
+	if ($t->year <2008 ) {
+		my $check=0;
+		if (exists $_->{comments}) {
+			foreach (@{$_->{comments}}) {
+				if ( $_=~ m/^check/ ) {
+					$check=1;
+				}
+			}
+		}
+		if ($check == 0) {
+			$old++;
+		};
+	}
 	
 	if (exists $_->{travisfail}) {
 		$travis++;
