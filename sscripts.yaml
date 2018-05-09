@@ -15,11 +15,11 @@
   comments:
     - 2018-05-08
     - SorceryNet
-    - unfunc:
-      - trigger
-      - autokill
-      - tempakill
     - 'pull #506'
+    - unfunc:
+        - trigger
+        - autokill
+        - tempakill
   contact: strlen@shellz.nl
   description: Parses OperServ notices to make autokill aliases from clonewarnings
   filename: cloneprot.pl
