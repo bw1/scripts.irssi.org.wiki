@@ -12,6 +12,14 @@
   version: 1.00
 - authors: Rick (strlen) Jansen
   commands: ak cw tk tr
+  comments:
+    - 2018-05-08
+    - SorceryNet
+    - unfunc:
+      - trigger
+      - autokill
+      - tempakill
+    - 'pull #506'
   contact: strlen@shellz.nl
   description: Parses OperServ notices to make autokill aliases from clonewarnings
   filename: cloneprot.pl
