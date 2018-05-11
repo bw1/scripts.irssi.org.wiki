@@ -152,6 +152,9 @@
   url: http://derwan.irssi.pl
   version: 0.5
 - authors: Koenraad Heijlen
+  comments:
+    - 2018-05-11
+    - 'pull #507'
   contact: vipie@ulyssis.org
   description: A script that scrambles all the letters in a word except the first and last.
   filename: wordscramble.pl

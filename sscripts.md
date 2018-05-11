@@ -2,7 +2,7 @@
   * Scripts: 523
   * older as 2008 and not checket: 49
   * problem with travis: 16
-  * comments: 72
+  * comments: 73
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -19,7 +19,7 @@
     * 2018-05-08
     * SorceryNet
     * pull #506
-    * HASH(0x9014e98)
+    * HASH(0x9c68a40)
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -94,6 +94,9 @@
   * modified: 2003-09-15 00:00:00
   * description: A script that scrambles all the letters in a word except the first and last.
   * version: 0.0.2
+  * **comments:**
+    * 2018-05-11
+    * pull #507
 
 ### active_notify.pl
   * modified: 2003-09-17 23:00:11
