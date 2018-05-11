@@ -102,15 +102,6 @@
   name: chansync
   url: ''
   version: 0.22
-- authors: Grigori Goronzy
-  contact: greg@chown.ath.cx
-  description: notices users who "plenk"
-  filename: antiplenk.pl
-  license: BSD
-  modified: 2003-02-12 07:00:05
-  name: antiplenk
-  url: http://chown.ath.cx/~greg/antiplenk/
-  version: 0.2.1
 - authors: Eric Jansen
   comments:
     - web connect brocken
@@ -142,15 +133,6 @@
   name: identify-md5
   url: http://xyrion.org/irssi/
   version: 1.05
-- authors: Wouter Coekaerts
-  contact: 'wouter@coekaerts.be, coekie@#irssi'
-  description: (tab)complete irssi special variables (words that start with $) by evaluating them
-  filename: special_complete.pl
-  license: GPLv2
-  modified: 2003-07-28 00:00:00
-  name: special_complete
-  url: http://wouter.coekaerts.be/irssi/
-  version: 1.1
 - authors: Kalle 'rpr' Marjola
   contact: marjola@iki.fi
   description: "Ignores any nick changes when only the case or special characters are modified, like 'rpr -> Rpr' or 'rpr_ -> rpr', with optional pattern for more complicated ignores"
@@ -5084,6 +5066,17 @@
   name: highlite
   url: http://www.inta-link.com/
   version: 1.0
+- authors: Grigori Goronzy
+  comments:
+    - check 2018-05-11
+  contact: greg@chown.ath.cx
+  description: notices users who "plenk"
+  filename: antiplenk.pl
+  license: BSD
+  modified: 2003-02-12 07:00:05
+  name: antiplenk
+  url: http://chown.ath.cx/~greg/antiplenk/
+  version: 0.2.1
 - authors: Marcin Rozycki
   commands: autocycle
   comments:
@@ -5118,6 +5111,17 @@
   modified: 2002-10-03 20:10:00
   name: miodek
   version: 1.0.2
+- authors: Wouter Coekaerts
+  comments:
+    - check 2018-05-11
+  contact: 'wouter@coekaerts.be, coekie@#irssi'
+  description: (tab)complete irssi special variables (words that start with $) by evaluating them
+  filename: special_complete.pl
+  license: GPLv2
+  modified: 2003-07-28 00:00:00
+  name: special_complete
+  url: http://wouter.coekaerts.be/irssi/
+  version: 1.1
 - authors: Marcin Rozycki
   commands: sync-check
   comments:

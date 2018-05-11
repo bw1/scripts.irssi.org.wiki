@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 523
-  * older as 2008 and not checket: 51
+  * older as 2008 and not checket: 49
   * problem with travis: 16
-  * comments: 70
+  * comments: 72
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -19,7 +19,7 @@
     * 2018-05-08
     * SorceryNet
     * pull #506
-    * HASH(0x9926e20)
+    * HASH(0x9014e98)
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -62,11 +62,6 @@
   * description: /who a channel and optionaly executes a command
   * version: 0.22
 
-### antiplenk.pl
-  * modified: 2003-02-12 07:00:05
-  * description: notices users who "plenk"
-  * version: 0.2.1
-
 ### imdb.pl
   * modified: 2003-03-01 12:39:49
   * description: Automatically lookup IMDB-numbers in nicknames
@@ -84,11 +79,6 @@
     * out of order
     * pull #504
     * 2018-05-07
-
-### special_complete.pl
-  * modified: 2003-07-28 00:00:00
-  * description: (tab)complete irssi special variables (words that start with $) by evaluating them
-  * version: 1.1
 
 ### nickignore.pl
   * modified: 2003-08-26 00:00:00
