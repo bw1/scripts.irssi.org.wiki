@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 523
-  * older as 2008 and not checket: 52
+  * older as 2008 and not checket: 51
   * problem with travis: 16
-  * comments: 69
+  * comments: 70
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -19,7 +19,7 @@
     * 2018-05-08
     * SorceryNet
     * pull #506
-    * HASH(0x9718d10)
+    * HASH(0x9926e20)
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -46,11 +46,6 @@
   * modified: 2002-06-04 20:56:00
   * description: Stops eggdrop passwords showing up
   * version: 1.01
-
-### wilm.pl
-  * modified: 2002-10-03 14:00:00
-  * description: Provides /wilm and /wiilm commands, which do a whois on a person who sent you last private message
-  * version: 1.0.1
 
 ### ban.pl
   * modified: 2002-11-19 18:11:09
