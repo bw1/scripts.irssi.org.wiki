@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 523
-  * older as 2008 and not checket: 56
+  * older as 2008 and not checket: 52
   * problem with travis: 16
-  * comments: 65
+  * comments: 69
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -19,7 +19,7 @@
     * 2018-05-08
     * SorceryNet
     * pull #506
-    * HASH(0x96b3ee0)
+    * HASH(0x9718d10)
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -47,39 +47,19 @@
   * description: Stops eggdrop passwords showing up
   * version: 1.01
 
-### synccheck.pl
-  * modified: 2002-08-09 23:00:00
-  * description: Script checking channel synchronization. Usage: /sync-check [channel (servers)|-stop]
-  * version: 0.4.9.1
-
 ### wilm.pl
   * modified: 2002-10-03 14:00:00
   * description: Provides /wilm and /wiilm commands, which do a whois on a person who sent you last private message
   * version: 1.0.1
-
-### miodek.pl
-  * modified: 2002-10-03 20:10:00
-  * description: Simple wordkick system, with extended polish dictionary for channels enforcing correct polish.
-  * version: 1.0.2
 
 ### ban.pl
   * modified: 2002-11-19 18:11:09
   * description: /BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning
   * version: 1.4d
 
-### autocycle.pl
-  * modified: 2003-01-03 23:20:06
-  * description: Auto regain ops in empty opless channels
-  * version: 0.4
-
 ### UNIBG-autoident.pl
   * modified: 2003-01-25 02:35:40
   * description: Automaticaly /msg ident NS yourpassword when you connect or services come back from death
-  * version: 0.1
-
-### chanfull_duden.pl
-  * modified: 2003-02-08 18:08:54
-  * description: Notify if Channellimit is reached
   * version: 0.1
 
 ### chansync.pl

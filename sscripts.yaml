@@ -74,16 +74,6 @@
   name: hideauth
   url: http://www.jamesoff.net
   version: 1.01
-- authors: Marcin Rozycki
-  commands: sync-check
-  contact: derwan@irssi.pl
-  description: 'Script checking channel synchronization. Usage: /sync-check [channel (servers)|-stop]'
-  filename: synccheck.pl
-  license: GNU GPL v2
-  modified: 2002-08-09 23:00:00
-  name: sync-check
-  url: http://derwan.irssi.pl
-  version: 0.4.9.1
 - authors: Leszek Matok
   commands: wiilm wilm
   contact: lam@lac.pl
@@ -93,14 +83,6 @@
   modified: 2002-10-03 14:00:00
   name: wilm
   version: 1.0.1
-- authors: 'Leszek Matok, Andrzej Jagodziñski'
-  contact: lam@lac.pl
-  description: 'Simple wordkick system, with extended polish dictionary for channels enforcing correct polish.'
-  filename: miodek.pl
-  license: GPLv2
-  modified: 2002-10-03 20:10:00
-  name: miodek
-  version: 1.0.2
 - authors: Maciek 'fahren' Freudenheim
   contact: fahren@bochnia.pl
   description: '/BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning'
@@ -109,16 +91,6 @@
   modified: 2002-11-19 18:11:09
   name: ban
   version: 1.4d
-- authors: Marcin Rozycki
-  commands: autocycle
-  contact: derwan@irssi.pl
-  description: Auto regain ops in empty opless channels
-  filename: autocycle.pl
-  license: GNU GPL v2
-  modified: 2003-01-03 23:20:06
-  name: autocycle
-  url: http://derwan.irssi.pl
-  version: 0.4
 - authors: Doncho N. Gunchev
   commands: id
   contact: mr_700@yahoo.com
@@ -128,15 +100,6 @@
   modified: 2003-01-25 02:35:40
   name: UNIBG-autoident
   url: http://not.available.yet/
-  version: 0.1
-- authors: Uwe 'duden' Dudenhoeffer
-  contact: script@duden.eu.org
-  description: Notify if Channellimit is reached
-  filename: chanfull_duden.pl
-  license: GPLv2
-  modified: 2003-02-08 18:08:54
-  name: chanfull
-  url: ''
   version: 0.1
 - authors: Uwe 'duden' Dudenhoeffer
   commands: chansync
@@ -5130,3 +5093,49 @@
   name: highlite
   url: http://www.inta-link.com/
   version: 1.0
+- authors: Marcin Rozycki
+  commands: autocycle
+  comments:
+    - check 2018-05-11
+  contact: derwan@irssi.pl
+  description: Auto regain ops in empty opless channels
+  filename: autocycle.pl
+  license: GNU GPL v2
+  modified: 2003-01-03 23:20:06
+  name: autocycle
+  url: http://derwan.irssi.pl
+  version: 0.4
+- authors: Uwe 'duden' Dudenhoeffer
+  comments:
+    - check 2018-05-11
+  contact: script@duden.eu.org
+  description: Notify if Channellimit is reached
+  filename: chanfull_duden.pl
+  license: GPLv2
+  modified: 2003-02-08 18:08:54
+  name: chanfull
+  url: ''
+  version: 0.1
+- authors: 'Leszek Matok, Andrzej Jagodziñski'
+  comments:
+    - latin2
+    - check 2018-05-11
+  contact: lam@lac.pl
+  description: 'Simple wordkick system, with extended polish dictionary for channels enforcing correct polish.'
+  filename: miodek.pl
+  license: GPLv2
+  modified: 2002-10-03 20:10:00
+  name: miodek
+  version: 1.0.2
+- authors: Marcin Rozycki
+  commands: sync-check
+  comments:
+    - check 2018-05-11
+  contact: derwan@irssi.pl
+  description: 'Script checking channel synchronization. Usage: /sync-check [channel (servers)|-stop]'
+  filename: synccheck.pl
+  license: GNU GPL v2
+  modified: 2002-08-09 23:00:00
+  name: sync-check
+  url: http://derwan.irssi.pl
+  version: 0.4.9.1
