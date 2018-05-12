@@ -65,15 +65,6 @@
   name: Extended events
   url: http://scripts.irssi.de
   version: 1.0
-- authors: JamesOff
-  contact: james@jamesoff.net
-  description: Stops eggdrop passwords showing up
-  filename: hideauth.pl
-  license: Public Domain
-  modified: 2002-06-04 20:56:00
-  name: hideauth
-  url: http://www.jamesoff.net
-  version: 1.01
 - authors: Maciek 'fahren' Freudenheim
   contact: fahren@bochnia.pl
   description: '/BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning'
@@ -133,15 +124,6 @@
   name: identify-md5
   url: http://xyrion.org/irssi/
   version: 1.05
-- authors: Kalle 'rpr' Marjola
-  contact: marjola@iki.fi
-  description: "Ignores any nick changes when only the case or special characters are modified, like 'rpr -> Rpr' or 'rpr_ -> rpr', with optional pattern for more complicated ignores"
-  filename: nickignore.pl
-  license: Public Domain
-  modified: 2003-08-26 00:00:00
-  name: ignore (minimal) nick changes
-  url: http://iki.fi/rpr/irssi/nickignore.pl
-  version: 0.03
 - authors: Marcin Rozycki
   contact: derwan@irssi.pl
   description: stops public repeating
@@ -5148,3 +5130,25 @@
   modified: 2002-10-03 14:00:00
   name: wilm
   version: 1.0.1
+- authors: JamesOff
+  comments:
+    - check 2018-05-12
+  contact: james@jamesoff.net
+  description: Stops eggdrop passwords showing up
+  filename: hideauth.pl
+  license: Public Domain
+  modified: 2002-06-04 20:56:00
+  name: hideauth
+  url: http://www.jamesoff.net
+  version: 1.01
+- authors: Kalle 'rpr' Marjola
+  comments:
+    - check 2018-05-12
+  contact: marjola@iki.fi
+  description: "Ignores any nick changes when only the case or special characters are modified, like 'rpr -> Rpr' or 'rpr_ -> rpr', with optional pattern for more complicated ignores"
+  filename: nickignore.pl
+  license: Public Domain
+  modified: 2003-08-26 00:00:00
+  name: ignore (minimal) nick changes
+  url: http://iki.fi/rpr/irssi/nickignore.pl
+  version: 0.03

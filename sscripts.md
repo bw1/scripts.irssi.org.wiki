@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 523
-  * older as 2008 and not checket: 49
+  * older as 2008 and not checket: 47
   * problem with travis: 16
-  * comments: 73
+  * comments: 75
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -19,7 +19,7 @@
     * 2018-05-08
     * SorceryNet
     * pull #506
-    * HASH(0x9c68a40)
+    * HASH(0x8addd80)
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -41,11 +41,6 @@
   * modified: 2002-05-20 04:04:47
   * description: Expand "event mode" and emit "event mode {channel,user,server} *"
   * version: 1.0
-
-### hideauth.pl
-  * modified: 2002-06-04 20:56:00
-  * description: Stops eggdrop passwords showing up
-  * version: 1.01
 
 ### ban.pl
   * modified: 2002-11-19 18:11:09
@@ -79,11 +74,6 @@
     * out of order
     * pull #504
     * 2018-05-07
-
-### nickignore.pl
-  * modified: 2003-08-26 00:00:00
-  * description: Ignores any nick changes when only the case or special characters are modified, like 'rpr -> Rpr' or 'rpr_ -> rpr', with optional pattern for more complicated ignores
-  * version: 0.03
 
 ### norepeat.pl
   * modified: 2003-09-09 16:34:44
