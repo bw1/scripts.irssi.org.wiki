@@ -147,15 +147,6 @@
   version: 0.0.2
 - authors: Geert Hauwaerts
   contact: geert@irssi.org
-  description: This script will display notify messages into the active window or broadcast it so all the windows.
-  filename: active_notify.pl
-  license: GNU General Public License
-  modified: 2003-09-17 23:00:11
-  name: active_notify.pl
-  url: http://irssi.hauwaerts.be/active_notify.pl
-  version: 0.07
-- authors: Geert Hauwaerts
-  contact: geert@irssi.org
   description: This script will filter some Freenode IRCD (Dancer) servernotices.
   filename: freenode_filter.pl
   license: GNU General Public License
@@ -163,16 +154,6 @@
   name: default.pl
   url: http://irssi.hauwaerts.be/freenode_filter.pl
   version: 0.06
-- authors: Geert Hauwaerts
-  commands: fuckem
-  contact: geert@irssi.org
-  description: Simulates the BitchX /FUCKEM command. Deop/Dehalfop everyone on the channel including you.
-  filename: fuckem.pl
-  license: GNU General Public License
-  modified: 2003-09-17 23:00:11
-  name: fuckem.pl
-  url: http://irssi.hauwaerts.be/fuckem.pl
-  version: 0.05
 - authors: Geert Hauwaerts
   contact: geert@irssi.org
   description: This script shows a warning in the statuswindow if somebody preforms a /KlINE or /UNKLINE.
@@ -192,15 +173,6 @@
   name: hignore.pl
   url: http://irssi.hauwaerts.be/hignore.pl
   version: 0.02
-- authors: Jørgen Tjernø
-  contact: darkthorne@samsen.com
-  description: 'Simple script that removes colors and other formatting (bold, etc) from public channels'
-  filename: cleanpublic.pl
-  license: GPL
-  modified: 2003-09-24 13:17:15
-  name: CleanPublic
-  url: http://mental.mine.nu
-  version: 0.3
 - authors: ZaMz0n
   comments:
     - web connect brocken 2018-04-27
@@ -5152,3 +5124,37 @@
   name: ignore (minimal) nick changes
   url: http://iki.fi/rpr/irssi/nickignore.pl
   version: 0.03
+- authors: Geert Hauwaerts
+  comments:
+    - check 2018-05-13
+  contact: geert@irssi.org
+  description: This script will display notify messages into the active window or broadcast it so all the windows.
+  filename: active_notify.pl
+  license: GNU General Public License
+  modified: 2003-09-17 23:00:11
+  name: active_notify.pl
+  url: http://irssi.hauwaerts.be/active_notify.pl
+  version: 0.07
+- authors: Jørgen Tjernø
+  comments:
+    - check 2018-05-13
+  contact: darkthorne@samsen.com
+  description: 'Simple script that removes colors and other formatting (bold, etc) from public channels'
+  filename: cleanpublic.pl
+  license: GPL
+  modified: 2003-09-24 13:17:15
+  name: CleanPublic
+  url: http://mental.mine.nu
+  version: 0.3
+- authors: Geert Hauwaerts
+  commands: fuckem
+  comments:
+    - check 2018-05-13
+  contact: geert@irssi.org
+  description: Simulates the BitchX /FUCKEM command. Deop/Dehalfop everyone on the channel including you.
+  filename: fuckem.pl
+  license: GNU General Public License
+  modified: 2003-09-17 23:00:11
+  name: fuckem.pl
+  url: http://irssi.hauwaerts.be/fuckem.pl
+  version: 0.05

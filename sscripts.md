@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 523
-  * older as 2008 and not checket: 47
+  * older as 2008 and not checket: 44
   * problem with travis: 16
-  * comments: 75
+  * comments: 78
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -19,7 +19,7 @@
     * 2018-05-08
     * SorceryNet
     * pull #506
-    * HASH(0x8addd80)
+    * HASH(0x8564cf8)
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -88,20 +88,10 @@
     * 2018-05-11
     * pull #507
 
-### active_notify.pl
-  * modified: 2003-09-17 23:00:11
-  * description: This script will display notify messages into the active window or broadcast it so all the windows.
-  * version: 0.07
-
 ### freenode_filter.pl
   * modified: 2003-09-17 23:00:11
   * description: This script will filter some Freenode IRCD (Dancer) servernotices.
   * version: 0.06
-
-### fuckem.pl
-  * modified: 2003-09-17 23:00:11
-  * description: Simulates the BitchX /FUCKEM command. Deop/Dehalfop everyone on the channel including you.
-  * version: 0.05
 
 ### kline_warning.pl
   * modified: 2003-09-17 23:00:11
@@ -112,11 +102,6 @@
   * modified: 2003-09-17 23:51:38
   * description: This script will add the HIGNORE command, if you use this command in a query it will ignore the host.
   * version: 0.02
-
-### cleanpublic.pl
-  * modified: 2003-09-24 13:17:15
-  * description: Simple script that removes colors and other formatting (bold, etc) from public channels
-  * version: 0.3
 
 ### cddb.pl
   * modified: 2003-10-29 01:27:00
