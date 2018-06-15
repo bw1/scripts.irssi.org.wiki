@@ -10,24 +10,6 @@
   modified: 2002-03-10 23:18:00
   name: mlock
   version: 1.00
-- authors: Rick (strlen) Jansen
-  commands: ak cw tk tr
-  comments:
-    - 2018-05-08
-    - SorceryNet
-    - 'pull #506'
-    - unfunc:
-        - trigger
-        - autokill
-        - tempakill
-  contact: strlen@shellz.nl
-  description: Parses OperServ notices to make autokill aliases from clonewarnings
-  filename: cloneprot.pl
-  license: GPL/1
-  modified: 2002-03-13 20:26:46
-  name: cloneprot
-  url: http://www.shellz.nl/
-  version: 1.11
 - authors: "Johan \"Ion\" Kiviniemi, idea taken from Riku Voipio's sana.pl"
   commands: sana
   comments:
@@ -110,20 +92,6 @@
   www:
     - https://www.imdb.com/title/tt1234567/
     - https://www.imdb.com/title/tt0234567/
-- authors: Eric Jansen
-  commands: identify-md5
-  comments:
-    - out of order
-    - 'pull #504'
-    - 2018-05-07
-  contact: chaos@sorcery.net
-  description: MD5 NickServ identification script for SorceryNet
-  filename: identify-md5.pl
-  license: GPL
-  modified: 2003-03-01 13:32:30
-  name: identify-md5
-  url: http://xyrion.org/irssi/
-  version: 1.05
 - authors: Marcin Rozycki
   contact: derwan@irssi.pl
   description: stops public repeating
@@ -133,18 +101,6 @@
   name: norepeat
   url: http://derwan.irssi.pl
   version: 0.5
-- authors: Koenraad Heijlen
-  comments:
-    - 2018-05-11
-    - 'pull #507'
-  contact: vipie@ulyssis.org
-  description: A script that scrambles all the letters in a word except the first and last.
-  filename: wordscramble.pl
-  license: GNU GPL version 2
-  modified: 2003-09-15 00:00:00
-  name: word_scramble
-  url: http://vipie.studentenweb.org/dev/irssi/wordscramble
-  version: 0.0.2
 - authors: Geert Hauwaerts
   contact: geert@irssi.org
   description: This script will filter some Freenode IRCD (Dancer) servernotices.
@@ -173,21 +129,6 @@
   name: hignore.pl
   url: http://irssi.hauwaerts.be/hignore.pl
   version: 0.02
-- authors: ZaMz0n
-  comments:
-    - web connect brocken 2018-04-27
-    - 'pull #502'
-  contact: zamzon@freakpower.com
-  description: 'Find CDs by Artist, Disc name or Track name in CDDB.'
-  filename: cddb.pl
-  license: Free
-  modified: 2003-10-29 01:27:00
-  modules: LWP::Simple
-  name: cddb
-  url: http://www.gracenote.com/music/
-  version: 1.21
-  www:
-    - http://www.gracenote.com/music/search-adv.html?n=1&x=0&y=0&q=EAV
 - authors: Michiel v Vaardegem
   contact: michielv@zeelandnet.nl
   description: show host kicks
@@ -232,22 +173,6 @@
   name: dancer_hide_477.pl
   url: http://irssi.hauwaerts.be/dancer_hide_477.pl
   version: 0.01
-- authors: Tim Van Wassenhove
-  comments:
-    - web connect brocken  2018-04-28
-    - github @timvw
-    - 'pull #503'
-  contact: timvw@users.sourceforge.net
-  description: Query imdb
-  filename: myimdb.pl
-  license: BSD
-  modified: 2004-03-13 01:43:00
-  modules: LWP::UserAgent
-  name: myimdb
-  url: http://home.mysth.be/~timvw
-  version: 1.01
-  www:
-    - http://us.imdb.com/Title?=hallo
 - authors: Tuukka Lukkala
   comments:
     - dcop -> KDE3
@@ -280,19 +205,6 @@
   name: modelist
   url: http://derwan.irssi.pl
   version: 0.7.2
-- authors: Marcin Rozycki
-  commands: 42.pl shortenurl
-  contact: derwan@irssi.pl
-  description: shortenurl
-  filename: shortenurl.pl
-  license: GNU GPL v2
-  modified: 2004-06-26 19:17:02
-  modules: LWP::UserAgent
-  name: shortenurl
-  url: http://derwan.irssi.pl
-  version: 0.7.1
-  www:
-    - http://42.pl/url/?auto=1&url=https://www.youtube.com/watch?v=ghGoI7xVtSI
 - authors: Svante Kvarnström
   contact: sjk@ankeborg.nu
   description: warns you if someone kicks you out of a channel
@@ -1309,21 +1221,6 @@
   name: netswitch
   url: http://trancer.nl
   version: 1.0.0
-- authors: Julius Michaelis
-  commands: feed
-  comments:
-    - old version
-    - bug 2018-04-14
-    - pull irssi/scripts.irssi.org#501
-  contact: iRRSi@cserv.dyndns.org
-  description: Parses and announces XML/Atom feeds
-  filename: irssi-feed.pl
-  license: GPLv3
-  modified: 2013-07-12 20:44:55
-  modules: XML::Feed
-  name: iRSSi feed reader
-  url: https://github.com/jcaesar/irssi-feed
-  version: 20130209
 - authors: ResDev (Ben Reser)
   contact: ben@reser.org
   description: Formats msgs and notices when the identify-msg and/or identify-ctcp capability is available.
@@ -1721,16 +1618,6 @@
   name: Find
   url: http://xulfad.inside.org/~flux/software/irssi/
   version: 0.2
-- authors: Thomas Karlsson
-  commands: findbotactivesends findbotqueue findbotreload findbotremove findbotreset
-  contact: findbot@planet.eu.org
-  description: Public command @find script
-  filename: findbot.pl
-  license: GPL
-  modified: 2014-10-17 22:54:13
-  name: Findbot
-  url: http://hem.passagen.se/thka2315/
-  version: 1.57
 - authors: Piotr Krukowiecki
   commands: fleech
   contact: piotr //at// krukowiecki //dot// net
@@ -2219,6 +2106,7 @@
 - authors: 'eo, tsaavik'
   commands: shorturl
   comments:
+    - https://metamark.net/ disable
     - one service disable  2018-04-21
   contact: 'irssi@eosin.org, dave001@hellspark.com'
   description: Private/Public url reduction script.
@@ -4206,14 +4094,6 @@
   name: osd
   url: http://vipie.studentenweb.org/dev/irssi/
   version: 0.3.4
-- authors: Thiago de Arruda
-  contact: tpadilha84@gmail.com
-  description: displays a list of nicks in a separate tmux pane
-  filename: tmux-nicklist-portable.pl
-  license: WTFPL
-  modified: 2017-07-05 13:47:27
-  name: tmux-nicklist
-  version: 0.1.6
 - authors: Nei
   commands: neatcolor
   description: colourise nicks
@@ -4222,16 +4102,6 @@
   modified: 2017-07-05 13:52:36
   name: nickcolor_expando
   version: 0.4.0
-- authors: Wouter Coekaerts
-  commands: trigger
-  contact: wouter@coekaerts.be
-  description: 'execute a command or replace text, triggered by an event in irssi'
-  filename: trigger.pl
-  license: GPLv2 or later
-  modified: 2017-07-31 23:01:45
-  name: trigger
-  url: http://wouter.coekaerts.be/irssi/
-  version: 1.2
 - authors: Grzegorz Jaskiewicz
   commands: ryawn yawn
   contact: gj@pointblue.com.pl
@@ -4444,15 +4314,6 @@
   name: query_whois
   url: http://explodingferret.com/linux/irssi/query_whois.pl
   version: 0.02
-- authors: 'Kimmo Lehto, Marcus Rueckert'
-  commands: timer
-  contact: 'kimmo@a-men.org, darix@irssi.org'
-  description: Provides /timer command for mIRC/BitchX type timer functionality.
-  filename: timer.pl
-  license: Public Domain
-  modified: 2018-01-17 00:32:02
-  name: Timer
-  version: 0.7
 - authors: darix
   contact: darix@irssi.org
   description: oidentd support for irssi
@@ -4844,16 +4705,6 @@
   name: Scroll buffer restorer
   url: http://juerd.nl/irssi/
   version: 3.00
-- authors: Wouter Coekaerts
-  commands: nicklist
-  contact: coekie@irssi.org
-  description: 'draws a nicklist to another terminal, or at the right of your irssi in the same terminal'
-  filename: nicklist.pl
-  license: GPLv2
-  modified: 2018-04-02 23:32:07
-  name: nicklist
-  url: http://wouter.coekaerts.be/irssi
-  version: 0.4.10
 - authors: 'JamesOff, Ion'
   comments:
     - check 2018-04-03
@@ -5023,6 +4874,16 @@
   name: highlite
   url: http://www.inta-link.com/
   version: 1.0
+- authors: Wouter Coekaerts
+  commands: trigger
+  contact: wouter@coekaerts.be
+  description: 'execute a command or replace text, triggered by an event in irssi'
+  filename: trigger.pl
+  license: GPLv2 or later
+  modified: 2018-05-09 15:46:00
+  name: trigger
+  url: http://wouter.coekaerts.be/irssi/
+  version: 1.2.1
 - authors: Grigori Goronzy
   comments:
     - check 2018-05-11
@@ -5158,3 +5019,82 @@
   name: fuckem.pl
   url: http://irssi.hauwaerts.be/fuckem.pl
   version: 0.05
+- authors: Marcin Rozycki
+  commands: 42.pl shortenurl
+  comments:
+    - check 2018-05-20
+  contact: derwan@irssi.pl
+  description: shortenurl
+  filename: shortenurl.pl
+  license: GNU GPL v2
+  modified: 2004-06-26 19:17:02
+  modules: LWP::UserAgent
+  name: shortenurl
+  url: http://derwan.irssi.pl
+  version: 0.7.1
+  www:
+    - http://42.pl/url/?auto=1&url=https://www.youtube.com/watch?v=ghGoI7xVtSI
+- authors: 'Kimmo Lehto, Marcus Rueckert'
+  commands: timer
+  contact: 'kimmo@a-men.org, darix@irssi.org'
+  description: Provides /timer command for mIRC/BitchX type timer functionality.
+  filename: timer.pl
+  license: Public Domain
+  modified: 2018-05-20 11:39:42
+  name: Timer
+  version: 0.8
+- authors: Thomas Karlsson
+  commands: findbotactivesends findbotqueue findbotreload findbotremove findbotreset
+  contact: findbot@planet.eu.org
+  description: Public command @find script
+  filename: findbot.pl
+  license: GPL
+  modified: 2018-05-22 13:10:54
+  name: Findbot
+  url: http://hem.passagen.se/thka2315/
+  version: 1.58
+- authors: Koenraad Heijlen
+  comments:
+    - 2018-05-11
+    - 'pull #507'
+  contact: vipie@ulyssis.org
+  description: A script that scrambles all the letters in a word except the first and last.
+  filename: wordscramble.pl
+  license: GNU GPL version 2
+  modified: 2018-05-22 22:22:59
+  name: word_scramble
+  url: http://vipie.studentenweb.org/dev/irssi/wordscramble
+  version: 0.0.3
+- authors: Thiago de Arruda
+  contact: tpadilha84@gmail.com
+  description: displays a list of nicks in a separate tmux pane
+  filename: tmux-nicklist-portable.pl
+  license: WTFPL
+  modified: 2018-05-25 22:18:13
+  name: tmux-nicklist
+  version: 0.1.7
+- authors: Julius Michaelis
+  commands: feed feed_test
+  comments:
+    - old version
+    - bug 2018-04-14
+    - pull irssi/scripts.irssi.org#501
+  contact: iRRSi@liftm.de
+  description: Parses and announces XML/Atom feeds
+  filename: irssi-feed.pl
+  license: GPLv3
+  modified: 2018-05-27 09:58:35
+  modules: XML::Feed
+  name: iRSSi feed reader
+  url: https://github.com/jcaesar/irssi-feed
+  version: 20180414
+- authors: Wouter Coekaerts
+  commands: nicklist
+  contact: coekie@irssi.org
+  description: 'draws a nicklist to another terminal, or at the right of your irssi in the same terminal'
+  filename: nicklist.pl
+  license: GPLv2
+  modified: 2018-06-01 11:21:18
+  name: nicklist
+  url: http://wouter.coekaerts.be/irssi
+  version: 0.4.11

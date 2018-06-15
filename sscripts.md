@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 523
-  * older as 2008 and not checket: 44
+  * Scripts: 519
+  * older as 2008 and not checket: 38
   * problem with travis: 16
-  * comments: 78
+  * comments: 75
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -10,16 +10,6 @@
   * version: 1.00
   * **comments:**
     * ? 2018-03-16
-
-### cloneprot.pl
-  * modified: 2002-03-13 20:26:46
-  * description: Parses OperServ notices to make autokill aliases from clonewarnings
-  * version: 1.11
-  * **comments:**
-    * 2018-05-08
-    * SorceryNet
-    * pull #506
-    * HASH(0x8564cf8)
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -66,27 +56,10 @@
     * 2018-04-09
     * pull #500
 
-### identify-md5.pl
-  * modified: 2003-03-01 13:32:30
-  * description: MD5 NickServ identification script for SorceryNet
-  * version: 1.05
-  * **comments:**
-    * out of order
-    * pull #504
-    * 2018-05-07
-
 ### norepeat.pl
   * modified: 2003-09-09 16:34:44
   * description: stops public repeating
   * version: 0.5
-
-### wordscramble.pl
-  * modified: 2003-09-15 00:00:00
-  * description: A script that scrambles all the letters in a word except the first and last.
-  * version: 0.0.2
-  * **comments:**
-    * 2018-05-11
-    * pull #507
 
 ### freenode_filter.pl
   * modified: 2003-09-17 23:00:11
@@ -102,14 +75,6 @@
   * modified: 2003-09-17 23:51:38
   * description: This script will add the HIGNORE command, if you use this command in a query it will ignore the host.
   * version: 0.02
-
-### cddb.pl
-  * modified: 2003-10-29 01:27:00
-  * description: Find CDs by Artist, Disc name or Track name in CDDB.
-  * version: 1.21
-  * **comments:**
-    * web connect brocken 2018-04-27
-    * pull #502
 
 ### showhost.pl
   * modified: 2003-12-08 19:23:51
@@ -136,15 +101,6 @@
   * description: This script hides the 477 numerics from the dancer IRCd.
   * version: 0.01
 
-### myimdb.pl
-  * modified: 2004-03-13 01:43:00
-  * description: Query imdb
-  * version: 1.01
-  * **comments:**
-    * web connect brocken  2018-04-28
-    * github @timvw
-    * pull #503
-
 ### amaroknp.pl
   * modified: 2004-03-30 23:20:00
   * description: Shows the song playing in amaroK in the active window (channel or query).
@@ -163,11 +119,6 @@
   * modified: 2004-06-05 22:38:59
   * description: Cache of invites and ban exceptions in channel. Usage: /si, /se, /unexcept [indexes], /uninvite [indexes]
   * version: 0.7.2
-
-### shortenurl.pl
-  * modified: 2004-06-26 19:17:02
-  * description: shortenurl
-  * version: 0.7.1
 
 ### warnkick.pl
   * modified: 2004-09-28 03:51:00
