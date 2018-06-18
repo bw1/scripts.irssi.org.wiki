@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 38
+  * older as 2008 and not checket: 36
   * problem with travis: 16
-  * comments: 75
+  * comments: 78
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -46,6 +46,10 @@
   * modified: 2003-02-09 18:27:51
   * description: /who a channel and optionaly executes a command
   * version: 0.22
+  * **comments:**
+    * 2018-06-17
+    * silent event who
+    * pull #514
 
 ### imdb.pl
   * modified: 2003-03-01 12:39:49
@@ -55,11 +59,6 @@
     * web connect brocken
     * 2018-04-09
     * pull #500
-
-### norepeat.pl
-  * modified: 2003-09-09 16:34:44
-  * description: stops public repeating
-  * version: 0.5
 
 ### freenode_filter.pl
   * modified: 2003-09-17 23:00:11
@@ -119,11 +118,6 @@
   * modified: 2004-06-05 22:38:59
   * description: Cache of invites and ban exceptions in channel. Usage: /si, /se, /unexcept [indexes], /uninvite [indexes]
   * version: 0.7.2
-
-### warnkick.pl
-  * modified: 2004-09-28 03:51:00
-  * description: warns you if someone kicks you out of a channel
-  * version: 0.0.3
 
 ### mkick.pl
   * modified: 2004-10-06 20:58:38

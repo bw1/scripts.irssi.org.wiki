@@ -67,6 +67,10 @@
   version: 0.1
 - authors: Uwe 'duden' Dudenhoeffer
   commands: chansync
+  comments:
+    - 2018-06-17
+    - silent event who
+    - 'pull #514'
   contact: script@duden.eu.org
   description: /who a channel and optionaly executes a command
   filename: chansync.pl
@@ -92,15 +96,6 @@
   www:
     - https://www.imdb.com/title/tt1234567/
     - https://www.imdb.com/title/tt0234567/
-- authors: Marcin Rozycki
-  contact: derwan@irssi.pl
-  description: stops public repeating
-  filename: norepeat.pl
-  license: GNU GPL v2
-  modified: 2003-09-09 16:34:44
-  name: norepeat
-  url: http://derwan.irssi.pl
-  version: 0.5
 - authors: Geert Hauwaerts
   contact: geert@irssi.org
   description: This script will filter some Freenode IRCD (Dancer) servernotices.
@@ -205,15 +200,6 @@
   name: modelist
   url: http://derwan.irssi.pl
   version: 0.7.2
-- authors: Svante Kvarnström
-  contact: sjk@ankeborg.nu
-  description: warns you if someone kicks you out of a channel
-  filename: warnkick.pl
-  license: GPL
-  modified: 2004-09-28 03:51:00
-  name: warnkick
-  url: http://ankeborg.nu
-  version: 0.0.3
 - authors: Marcin Rozycki
   commands: mkick
   contact: derwan@irssi.pl
@@ -5098,3 +5084,25 @@
   name: nicklist
   url: http://wouter.coekaerts.be/irssi
   version: 0.4.11
+- authors: Marcin Rozycki
+  comments:
+    - check 2018-06-15
+  contact: derwan@irssi.pl
+  description: stops public repeating
+  filename: norepeat.pl
+  license: GNU GPL v2
+  modified: 2003-09-09 16:34:44
+  name: norepeat
+  url: http://derwan.irssi.pl
+  version: 0.5
+- authors: Svante Kvarnström
+  comments:
+    - check 2018-06-17
+  contact: sjk@ankeborg.nu
+  description: warns you if someone kicks you out of a channel
+  filename: warnkick.pl
+  license: GPL
+  modified: 2004-09-28 03:51:00
+  name: warnkick
+  url: http://ankeborg.nu
+  version: 0.0.3
