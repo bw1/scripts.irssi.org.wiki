@@ -212,6 +212,9 @@
   version: 0.9
 - authors: Marcin Rozycki
   commands: paste
+  comments:
+    - 2018-07-14
+    - 'Issue #520'
   contact: derwan@irssi.pl
   description: 'Pasting lines to specified targets, type "/paste -help" for help'
   filename: paste_derwan.pl
@@ -243,14 +246,6 @@
   name: joininfo
   url: http://pieter-bas.ijdens.com/irssi/
   version: 1.0.0
-- authors: Karl Siegemund
-  contact: 'q [at] spuk.de'
-  description: Filters msgs which appear the same on different channels.
-  filename: doublefilter.pl
-  license: GPLv2
-  modified: 2005-04-22 09:50:00
-  name: doublefilter
-  version: 0.3
 - authors: Adam Wysocki
   contact: gophi <at> efnet.pl
   description: Replaces polish national characters with their corresponding letters
@@ -5106,3 +5101,13 @@
   name: warnkick
   url: http://ankeborg.nu
   version: 0.0.3
+- authors: Karl Siegemund
+  comments:
+    - check 2018-07-14
+  contact: 'q [at] spuk.de'
+  description: Filters msgs which appear the same on different channels.
+  filename: doublefilter.pl
+  license: GPLv2
+  modified: 2005-04-22 09:50:00
+  name: doublefilter
+  version: 0.3

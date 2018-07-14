@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 36
+  * older as 2008 and not checket: 35
   * problem with travis: 16
-  * comments: 78
+  * comments: 80
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -128,6 +128,9 @@
   * modified: 2004-11-13 14:32:13
   * description: Pasting lines to specified targets, type "/paste -help" for help
   * version: 1.0-rc5
+  * **comments:**
+    * 2018-07-14
+    * Issue #520
 
 ### dnsspam.pl
   * modified: 2005-03-10 00:00:00
@@ -141,11 +144,6 @@
   * modified: 2005-03-10 00:00:00
   * description: Reports WHOIS information and channel list for those who join a channel
   * version: 1.0.0
-
-### doublefilter.pl
-  * modified: 2005-04-22 09:50:00
-  * description: Filters msgs which appear the same on different channels.
-  * version: 0.3
 
 ### nopl.pl
   * modified: 2005-05-10 16:12:32
