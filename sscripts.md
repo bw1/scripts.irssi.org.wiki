@@ -2,7 +2,7 @@
   * Scripts: 519
   * older as 2008 and not checket: 30
   * problem with travis: 16
-  * comments: 87
+  * comments: 90
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -508,6 +508,8 @@
   * modified: 2008-05-25 13:44:01
   * description: secures your conversation
   * version: 2008051101
+  * **comments:**
+    * ? 2018-07-15
 
 ### oops.pl
   * modified: 2008-05-25 14:29:31
@@ -518,6 +520,9 @@
   * modified: 2008-05-25 14:29:31
   * description: 
   * version: 20071209
+  * **comments:**
+    * 2018-07-15
+    * issue #521
 
 ### elist.pl
   * modified: 2008-05-25 14:42:28
@@ -543,11 +548,6 @@
   * modified: 2008-06-16 10:12:13
   * description: This script will automatically detect people using the Tor anonymity network and append ".TOR" to their hostname, to make things like /ignore -time 3600 *!*@*.TOR possible (e.g. when your favourite channel gets flooded).
   * version: 0.0.1
-
-### binary_time.pl
-  * modified: 2008-06-16 10:12:35
-  * description: Prints the timestamp in binary format
-  * version: 20060826
 
 ### ircops.pl
   * modified: 2008-06-16 10:46:07

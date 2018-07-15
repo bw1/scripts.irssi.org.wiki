@@ -907,6 +907,8 @@
   version: 1.9
 - authors: Stefan 'tommie' Tomanek
   commands: ircsec
+  comments:
+    - '? 2018-07-15'
   contact: stefan@pico.ruhr.de
   description: secures your conversation
   filename: ircsec.pl
@@ -925,6 +927,9 @@
   version: 20071209
 - authors: ''
   commands: ownage
+  comments:
+    - 2018-07-15
+    - 'issue #521'
   contact: ''
   description: ''
   filename: ownage.pl
@@ -977,14 +982,6 @@
   modules: Net::DNS
   name: Tor autodetection for Irssi
   version: 0.0.1
-- authors: 'Aaron Toponce, Knut Auvor Grythe'
-  contact: 'aaron.toponce@gmail.com, irssi@auvor.no'
-  description: Prints the timestamp in binary format
-  filename: binary_time.pl
-  license: GPL
-  modified: 2008-06-16 10:12:35
-  name: binary_time
-  version: 20060826
 - authors: BC-bd
   commands: ircops
   contact: bd@bc-bd.org
@@ -5091,6 +5088,16 @@
   name: away_verbose
   url: http://vipie.studentenweb.org/dev/irssi/
   version: 0.0.7
+- authors: 'Aaron Toponce, Knut Auvor Grythe'
+  comments:
+    - check 2018-07-15
+  contact: 'aaron.toponce@gmail.com, irssi@auvor.no'
+  description: Prints the timestamp in binary format
+  filename: binary_time.pl
+  license: GPL
+  modified: 2008-06-16 10:12:35
+  name: binary_time
+  version: 20060826
 - authors: Cybertinus
   commands: hello
   comments:
