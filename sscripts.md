@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 34
+  * older as 2008 and not checket: 30
   * problem with travis: 16
-  * comments: 81
+  * comments: 87
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -79,11 +79,9 @@
   * modified: 2003-12-31 15:37:24
   * description: This script will notice your away message to the person who just hilighted you.
   * version: 0.10
-
-### away_verbose.pl
-  * modified: 2004-01-01 00:00:00
-  * description: A verbose away script, displays a verbose away/back message in the channels you are in. BUT it can limit the channels (not spamming every channel!)
-  * version: 0.0.7
+  * **comments:**
+    * 2018-07-15
+    * issue #519
 
 ### nocollide.pl
   * modified: 2004-02-16 10:08:59
@@ -135,25 +133,17 @@
   * **comments:**
     * spamcalc::SpamCalc <- no cpan ✔
 
-### joininfo.pl
-  * modified: 2005-03-10 00:00:00
-  * description: Reports WHOIS information and channel list for those who join a channel
-  * version: 1.0.0
-
 ### nopl.pl
   * modified: 2005-05-10 16:12:32
   * description: Replaces polish national characters with their corresponding letters
-  * version: 1.00
-
-### hello.pl
-  * modified: 2005-05-25 13:42:00
-  * description: This script allows you to greet the channel You're joining with the command /hello. The text it shows depends on the time you're living.
   * version: 1.00
 
 ### whois_hexip.pl
   * modified: 2005-12-24 00:00:00
   * description: Every time a WHOIS or WHOWAS is run, this script checks the ident and realname for a hex encoded IP address, then decodes it, reverses it, and adds it to the printed WHOIS/WHOWAS result. Useful for looking at CGI::IRC clients.
   * version: 1.4
+  * **comments:**
+    * ? 2018-07-15
 
 ### spell.pl
   * modified: 2006-01-02 17:02:12
@@ -200,11 +190,6 @@
   * modified: 2007-07-28 00:00:00
   * description: show modes in parts, quits, kicks, topic changes or actions, like show_nickmode does for public messages
   * version: 0.3
-
-### autochannel.pl
-  * modified: 2007-09-20 08:58:11
-  * description: Auto add channels to channel list on join
-  * version: 1.2
 
 ### fcountry.pl
   * modified: 2008-05-11 20:20:00

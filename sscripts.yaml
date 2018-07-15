@@ -123,6 +123,9 @@
   name: showhost
   version: 0.2
 - authors: Geert Hauwaerts
+  comments:
+    - 2018-07-15
+    - 'issue #519'
   contact: geert@irssi.org
   description: This script will notice your away message to the person who just hilighted you.
   filename: away_hilight_notice.pl
@@ -131,15 +134,6 @@
   name: away_hilight_notice.pl
   url: http://irssi.hauwaerts.be/away_hilight_notice.pl
   version: 0.10
-- authors: 'Wouter Coekaerts, Koenraad Heijlen'
-  contact: 'vipie@ulyssis.org, wouter@coekaerts.be'
-  description: 'A verbose away script, displays a verbose away/back message in the channels you are in. BUT it can limit the channels (not spamming every channel!)'
-  filename: away_verbose.pl
-  license: GNU GPL version 2
-  modified: 2004-01-01 00:00:00
-  name: away_verbose
-  url: http://vipie.studentenweb.org/dev/irssi/
-  version: 0.0.7
 - authors: Marcin Rozycki
   contact: derwan@irssi.pl
   description: Automatically changes nick (to randnick or uid on ircd 2.11) when certain amount of nick colissionstakes place on channel
@@ -226,16 +220,6 @@
   travisfail: LOAD
   url: http://pieter-bas.ijdens.com/irssi/
   version: 1.0.0
-- authors: Pieter-Bas IJdens
-  commands: joininfo
-  contact: irssi-scripts@nospam.mi4.org.uk
-  description: Reports WHOIS information and channel list for those who join a channel
-  filename: joininfo.pl
-  license: GPLv2 or later
-  modified: 2005-03-10 00:00:00
-  name: joininfo
-  url: http://pieter-bas.ijdens.com/irssi/
-  version: 1.0.0
 - authors: Adam Wysocki
   contact: gophi <at> efnet.pl
   description: Replaces polish national characters with their corresponding letters
@@ -245,16 +229,9 @@
   name: nopl
   url: http://www.gophi.rotfl.pl/
   version: 1.00
-- authors: Cybertinus
-  commands: hello
-  contact: cybertinus@cybertinus.nl
-  description: This script allows you to greet the channel You're joining with the command /hello. The text it shows depends on the time you're living.
-  filename: hello.pl
-  license: GPL2
-  modified: 2005-05-25 13:42:00
-  name: Greeter
-  version: 1.00
 - authors: Michael Kowalchuk
+  comments:
+    - '? 2018-07-15'
   contact: michael_kowalchuk@umanitoba.ca
   description: 'Every time a WHOIS or WHOWAS is run, this script checks the ident and realname for a hex encoded IP address, then decodes it, reverses it, and adds it to the printed WHOIS/WHOWAS result. Useful for looking at CGI::IRC clients.'
   filename: whois_hexip.pl
@@ -342,15 +319,6 @@
   modified: 2007-07-28 00:00:00
   name: showmode
   version: 0.3
-- authors: Peder Stray
-  contact: peder@ninja.no
-  description: Auto add channels to channel list on join
-  filename: autochannel.pl
-  license: GPL
-  modified: 2007-09-20 08:58:11
-  name: autochannel
-  url: http://ninja.no/irssi/autochannel.pl
-  version: 1.2
 - authors: Stefan Jakobs
   commands: fcountry
   contact: stefan.jakobs@rus.uni-stuttgart.de
@@ -5101,6 +5069,39 @@
   modified: 2005-04-22 09:50:00
   name: doublefilter
   version: 0.3
+- authors: Peder Stray
+  comments:
+    - check 2018-07-15
+  contact: peder@ninja.no
+  description: Auto add channels to channel list on join
+  filename: autochannel.pl
+  license: GPL
+  modified: 2007-09-20 08:58:11
+  name: autochannel
+  url: http://ninja.no/irssi/autochannel.pl
+  version: 1.2
+- authors: 'Wouter Coekaerts, Koenraad Heijlen'
+  comments:
+    - check 2018-07-15
+  contact: 'vipie@ulyssis.org, wouter@coekaerts.be'
+  description: 'A verbose away script, displays a verbose away/back message in the channels you are in. BUT it can limit the channels (not spamming every channel!)'
+  filename: away_verbose.pl
+  license: GNU GPL version 2
+  modified: 2004-01-01 00:00:00
+  name: away_verbose
+  url: http://vipie.studentenweb.org/dev/irssi/
+  version: 0.0.7
+- authors: Cybertinus
+  commands: hello
+  comments:
+    - check 2018-07-15
+  contact: cybertinus@cybertinus.nl
+  description: This script allows you to greet the channel You're joining with the command /hello. The text it shows depends on the time you're living.
+  filename: hello.pl
+  license: GPL2
+  modified: 2005-05-25 13:42:00
+  name: Greeter
+  version: 1.00
 - authors: Geert Hauwaerts
   commands: hignore
   comments:
@@ -5113,3 +5114,15 @@
   name: hignore.pl
   url: http://irssi.hauwaerts.be/hignore.pl
   version: 0.02
+- authors: Pieter-Bas IJdens
+  commands: joininfo
+  comments:
+    - check 2018-07-15
+  contact: irssi-scripts@nospam.mi4.org.uk
+  description: Reports WHOIS information and channel list for those who join a channel
+  filename: joininfo.pl
+  license: GPLv2 or later
+  modified: 2005-03-10 00:00:00
+  name: joininfo
+  url: http://pieter-bas.ijdens.com/irssi/
+  version: 1.0.0
