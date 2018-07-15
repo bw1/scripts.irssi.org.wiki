@@ -114,16 +114,6 @@
   name: kline_warning.pl
   url: http://irssi.hauwaerts.be/kline_warning.pl
   version: 1.08
-- authors: Geert Hauwaerts
-  commands: hignore
-  contact: geert@irssi.org
-  description: 'This script will add the HIGNORE command, if you use this command in a query it will ignore the host.'
-  filename: hignore.pl
-  license: Public Domain
-  modified: 2003-09-17 23:51:38
-  name: hignore.pl
-  url: http://irssi.hauwaerts.be/hignore.pl
-  version: 0.02
 - authors: Michiel v Vaardegem
   contact: michielv@zeelandnet.nl
   description: show host kicks
@@ -5111,3 +5101,15 @@
   modified: 2005-04-22 09:50:00
   name: doublefilter
   version: 0.3
+- authors: Geert Hauwaerts
+  commands: hignore
+  comments:
+    - check 2018-07-15
+  contact: geert@irssi.org
+  description: 'This script will add the HIGNORE command, if you use this command in a query it will ignore the host.'
+  filename: hignore.pl
+  license: Public Domain
+  modified: 2003-09-17 23:51:38
+  name: hignore.pl
+  url: http://irssi.hauwaerts.be/hignore.pl
+  version: 0.02

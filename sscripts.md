@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 35
+  * older as 2008 and not checket: 34
   * problem with travis: 16
-  * comments: 80
+  * comments: 81
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -69,11 +69,6 @@
   * modified: 2003-09-17 23:00:11
   * description: This script shows a warning in the statuswindow if somebody preforms a /KlINE or /UNKLINE.
   * version: 1.08
-
-### hignore.pl
-  * modified: 2003-09-17 23:51:38
-  * description: This script will add the HIGNORE command, if you use this command in a query it will ignore the host.
-  * version: 0.02
 
 ### showhost.pl
   * modified: 2003-12-08 19:23:51
