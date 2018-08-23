@@ -2827,14 +2827,14 @@
   url: http://wouter.coekaerts.be/irssi/
   version: 1.1
 - authors: Geert Hauwaerts
-  contact: geert@irssi.org
-  description: This script shows notices into the active channel unless it has its own window.
+  contact: geert@hauwaerts.be
+  description: This script shows incoming notices into the active channel.
   filename: active_notice.pl
   license: GNU General Public License
   modified: 2016-01-20 22:59:49
   name: active_notice.pl
-  url: http://irssi.hauwaerts.be/active_notice.pl
-  version: 1.08
+  url: https://github.com/GeertHauwaerts/irssi-scripts/blob/master/src/active_notice.pl
+  version: 18.01.01
 - authors: 'Tyler Abair, Thorsten Leemhuis, James Shubin, Serge van Ginderachter'
   contact: 'fedora@leemhuis.info, serge@vanginderachter.be'
   description: Write notifications to a file in a consistent format.
@@ -3449,19 +3449,6 @@
   name: fullrain
   url: http://github.com/kjensenxz
   version: 1.0.0
-- authors: Kevin Siml
-  commands: pushignore pushtest
-  contact: kevinsiml@googlemail.com
-  description: Push hilights and private messages when away by the pushsafer.com API
-  filename: pushsafer.pl
-  license: BSD
-  modified: 2017-03-31 15:30:51
-  modules: LWP::UserAgent
-  name: pushsafer
-  url: https://www.pushsafer.com
-  version: 0.0.1
-  www:
-    - https://www.pushsafer.com/api
 - authors: Stefan 'tommie' Tomanek
   commands: localize
   contact: stefan@pico.ruhr.de
@@ -5133,3 +5120,16 @@
   modified: 2018-07-15 18:05:48
   name: ownage
   version: 20180715
+- authors: Kevin Siml
+  commands: pushignore pushtest
+  contact: kevinsiml@googlemail.com
+  description: Push hilights and private messages when away by the pushsafer.com API
+  filename: pushsafer.pl
+  license: BSD
+  modified: 2018-08-21 08:30:47
+  modules: LWP::UserAgent
+  name: pushsafer
+  url: https://www.pushsafer.com
+  version: 0.0.2
+  www:
+    - https://www.pushsafer.com/api
