@@ -1,6 +1,6 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 30
+  * older as 2008 and not checket: 27
   * problem with travis: 16
   * comments: 90
 ## Liste
@@ -51,15 +51,6 @@
     * silent event who
     * pull #514
 
-### imdb.pl
-  * modified: 2003-03-01 12:39:49
-  * description: Automatically lookup IMDB-numbers in nicknames
-  * version: 1.01
-  * **comments:**
-    * web connect brocken
-    * 2018-04-09
-    * pull #500
-
 ### freenode_filter.pl
   * modified: 2003-09-17 23:00:11
   * description: This script will filter some Freenode IRCD (Dancer) servernotices.
@@ -74,14 +65,6 @@
   * modified: 2003-12-08 19:23:51
   * description: show host kicks
   * version: 0.2
-
-### away_hilight_notice.pl
-  * modified: 2003-12-31 15:37:24
-  * description: This script will notice your away message to the person who just hilighted you.
-  * version: 0.10
-  * **comments:**
-    * 2018-07-15
-    * issue #519
 
 ### nocollide.pl
   * modified: 2004-02-16 10:08:59
@@ -116,14 +99,6 @@
   * modified: 2004-10-06 20:58:38
   * description: Masskick, usage: /mkick [-aovdln6 (hostmask)] <[:]reason>
   * version: 0.9
-
-### paste_derwan.pl
-  * modified: 2004-11-13 14:32:13
-  * description: Pasting lines to specified targets, type "/paste -help" for help
-  * version: 1.0-rc5
-  * **comments:**
-    * 2018-07-14
-    * Issue #520
 
 ### dnsspam.pl
   * modified: 2005-03-10 00:00:00
@@ -515,14 +490,6 @@
   * modified: 2008-05-25 14:29:31
   * description: turns 'ls' in the beginning of a sent line into the names or whois commands
   * version: 20071209
-
-### ownage.pl
-  * modified: 2008-05-25 14:29:31
-  * description: 
-  * version: 20071209
-  * **comments:**
-    * 2018-07-15
-    * issue #521
 
 ### elist.pl
   * modified: 2008-05-25 14:42:28

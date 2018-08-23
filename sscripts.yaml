@@ -79,23 +79,6 @@
   name: chansync
   url: ''
   version: 0.22
-- authors: Eric Jansen
-  comments:
-    - web connect brocken
-    - 2018-04-09
-    - 'pull #500'
-  contact: chaos@sorcery.net
-  description: Automatically lookup IMDB-numbers in nicknames
-  filename: imdb.pl
-  license: GPL
-  modified: 2003-03-01 12:39:49
-  modules: LWP::UserAgent
-  name: imdb
-  url: http://xyrion.org/irssi/
-  version: 1.01
-  www:
-    - https://www.imdb.com/title/tt1234567/
-    - https://www.imdb.com/title/tt0234567/
 - authors: Geert Hauwaerts
   contact: geert@irssi.org
   description: This script will filter some Freenode IRCD (Dancer) servernotices.
@@ -122,18 +105,6 @@
   modified: 2003-12-08 19:23:51
   name: showhost
   version: 0.2
-- authors: Geert Hauwaerts
-  comments:
-    - 2018-07-15
-    - 'issue #519'
-  contact: geert@irssi.org
-  description: This script will notice your away message to the person who just hilighted you.
-  filename: away_hilight_notice.pl
-  license: GNU General Public License
-  modified: 2003-12-31 15:37:24
-  name: away_hilight_notice.pl
-  url: http://irssi.hauwaerts.be/away_hilight_notice.pl
-  version: 0.10
 - authors: Marcin Rozycki
   contact: derwan@irssi.pl
   description: Automatically changes nick (to randnick or uid on ircd 2.11) when certain amount of nick colissionstakes place on channel
@@ -194,19 +165,6 @@
   name: mkick
   url: http://derwan.irssi.pl
   version: 0.9
-- authors: Marcin Rozycki
-  commands: paste
-  comments:
-    - 2018-07-14
-    - 'Issue #520'
-  contact: derwan@irssi.pl
-  description: 'Pasting lines to specified targets, type "/paste -help" for help'
-  filename: paste_derwan.pl
-  license: GNU GPL v2
-  modified: 2004-11-13 14:32:13
-  name: paste
-  url: http://derwan.irssi.pl
-  version: 1.0-rc5
 - authors: Pieter-Bas IJdens
   comments:
     - 'spamcalc::SpamCalc <- no cpan ✔'
@@ -924,18 +882,6 @@
   license: Public Domain
   modified: 2008-05-25 14:29:31
   name: oops
-  version: 20071209
-- authors: ''
-  commands: ownage
-  comments:
-    - 2018-07-15
-    - 'issue #521'
-  contact: ''
-  description: ''
-  filename: ownage.pl
-  license: ''
-  modified: 2008-05-25 14:29:31
-  name: ''
   version: 20071209
 - authors: Ilya Cassina
   commands: elist
@@ -2565,6 +2511,18 @@
   name: xdcc.pl
   url: http://asdf.us/xdcc/
   version: 1.0
+- authors: Geert Hauwaerts
+  comments:
+    - 2018-07-15
+    - 'issue #519'
+  contact: geert@hauwaerts.be
+  description: This script will notice your away message in response to a hilight.
+  filename: away_hilight_notice.pl
+  license: GNU General Public License
+  modified: 2015-06-25 22:51:33
+  name: away_hilight_notice.pl
+  url: https://github.com/GeertHauwaerts/irssi-scripts/blob/master/src/away_hilight_notice.pl
+  version: 15.01.01
 - authors: Thomas B. Ruecker
   contact: 'thomas@ruecker.fi, tbr on irc.freenode.net'
   description: Sends out notifications via XMPP. Based on a script by Peter Krenesky.
@@ -3268,16 +3226,6 @@
   name: cap_sasl_fail
   travisfail: LOAD
   version: 2.1
-- authors: Geert Hauwaerts
-  commands: nickserv ns
-  contact: geert@irssi.org
-  description: This script will authorize you into NickServ.
-  filename: nickserv.pl
-  license: GNU General Public License
-  modified: 2017-01-17 00:18:42
-  name: nickserv.pl
-  url: https://github.com/irssi/scripts.irssi.org/blob/master/scripts/nickserv.pl
-  version: 1.11
 - authors: Geert Hauwaerts
   commands: invitejoin
   contact: geert@irssi.org
@@ -4234,14 +4182,6 @@
   name: Nick Color
   url: http://irssi.org/
   version: 2.1
-- authors: 'Lars Djerf, Nei, Phoenix616'
-  contact: 'lars.djerf@gmail.com, Nei @ anti@conference.jabber.teamidiot.de, Phoenix616 @ mail@moep.tv'
-  description: 'Replace words between :...: in messages according to a text file. Was intended for Unicode Emoji on certain proprietary platforms.'
-  filename: colon_emoji.pl
-  license: GPLv3
-  modified: 2018-01-09 16:56:23
-  name: colon_emoji
-  version: 0.2
 - authors: ferret
   contact: 'ferret(tA)explodingferret(moCtoD), ferret on irc.freenode.net'
   description: whois on every query open (and only then)
@@ -5034,6 +4974,23 @@
   name: nicklist
   url: http://wouter.coekaerts.be/irssi
   version: 0.4.11
+- authors: Eric Jansen
+  comments:
+    - web connect brocken
+    - 2018-04-09
+    - 'pull #500'
+  contact: chaos@sorcery.net
+  description: Automatically lookup IMDB-numbers in nicknames
+  filename: imdb.pl
+  license: GPL
+  modified: 2018-06-14 20:57:12
+  modules: HTML::Entities LWP::UserAgent
+  name: imdb
+  url: http://xyrion.org/irssi/
+  version: 1.02
+  www:
+    - https://www.imdb.com/title/tt1234567/
+    - https://www.imdb.com/title/tt0234567/
 - authors: Marcin Rozycki
   comments:
     - check 2018-06-15
@@ -5056,6 +5013,24 @@
   name: warnkick
   url: http://ankeborg.nu
   version: 0.0.3
+- authors: Geert Hauwaerts
+  commands: nickserv ns
+  contact: geert@irssi.org
+  description: This script will authorize you into NickServ.
+  filename: nickserv.pl
+  license: GNU General Public License
+  modified: 2018-06-27 19:10:40
+  name: nickserv.pl
+  url: https://github.com/irssi/scripts.irssi.org/blob/master/scripts/nickserv.pl
+  version: 1.12
+- authors: 'Lars Djerf, Nei, Phoenix616'
+  contact: 'lars.djerf@gmail.com, Nei @ anti@conference.jabber.teamidiot.de, Phoenix616 @ mail@moep.tv'
+  description: 'Replace words between :...: in messages according to a text file. Was intended for Unicode Emoji on certain proprietary platforms.'
+  filename: colon_emoji.pl
+  license: GPLv3
+  modified: 2018-07-10 20:06:14
+  name: colon_emoji
+  version: 0.3
 - authors: Karl Siegemund
   comments:
     - check 2018-07-14
@@ -5066,6 +5041,19 @@
   modified: 2005-04-22 09:50:00
   name: doublefilter
   version: 0.3
+- authors: Marcin Rozycki
+  commands: paste
+  comments:
+    - 2018-07-14
+    - 'Issue #520'
+  contact: derwan@irssi.pl
+  description: 'Pasting lines to specified targets, type "/paste -help" for help'
+  filename: paste_derwan.pl
+  license: GNU GPL v2
+  modified: 2018-07-14 17:49:40
+  name: paste
+  url: http://derwan.irssi.pl
+  version: 1.1
 - authors: Peder Stray
   comments:
     - check 2018-07-15
@@ -5133,3 +5121,15 @@
   name: joininfo
   url: http://pieter-bas.ijdens.com/irssi/
   version: 1.0.0
+- authors: ''
+  commands: ownage
+  comments:
+    - 2018-07-15
+    - 'issue #521'
+  contact: ''
+  description: "shows how many channels you're joined and how many in them you're op, and\r\nhow many nicks are in those channels"
+  filename: ownage.pl
+  license: ''
+  modified: 2018-07-15 18:05:48
+  name: ownage
+  version: 20180715
