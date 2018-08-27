@@ -47,16 +47,11 @@
   name: Extended events
   url: http://scripts.irssi.de
   version: 1.0
-- authors: Maciek 'fahren' Freudenheim
-  contact: fahren@bochnia.pl
-  description: '/BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning'
-  filename: ban.pl
-  license: GNU GPLv2 or later
-  modified: 2002-11-19 18:11:09
-  name: ban
-  version: 1.4d
 - authors: Doncho N. Gunchev
   commands: id
+  comments:
+    - brocken
+    - 2018-08-27
   contact: mr_700@yahoo.com
   description: "Automaticaly \x02/msg ident NS yourpassword\x02 when you connect or services come back from death"
   filename: UNIBG-autoident.pl
@@ -97,14 +92,6 @@
   name: kline_warning.pl
   url: http://irssi.hauwaerts.be/kline_warning.pl
   version: 1.08
-- authors: Michiel v Vaardegem
-  contact: michielv@zeelandnet.nl
-  description: show host kicks
-  filename: showhost.pl
-  license: GPL
-  modified: 2003-12-08 19:23:51
-  name: showhost
-  version: 0.2
 - authors: Marcin Rozycki
   contact: derwan@irssi.pl
   description: Automatically changes nick (to randnick or uid on ircd 2.11) when certain amount of nick colissionstakes place on channel
@@ -3833,15 +3820,6 @@
   name: twtopic.pl
   url: "http://irssi.darktalker.net\n"
   version: 1.01
-- authors: 'David Leadbeater, Timo Sirainen, Georg Lukas'
-  contact: 'dgl@dgl.cx, tss@iki.fi, georg@boerde.de'
-  description: Adds a usercount for a channel as a statusbar item
-  filename: usercount.pl
-  license: GNU GPLv2 or later
-  modified: 2017-04-07 16:34:31
-  name: usercount
-  url: http://irssi.dgl.cx/
-  version: 1.19
 - authors: Wouter Coekaerts
   commands: ws
   contact: coekie@irssi.org
@@ -5133,3 +5111,32 @@
   version: 0.0.2
   www:
     - https://www.pushsafer.com/api
+- authors: 'David Leadbeater, Timo Sirainen, Georg Lukas'
+  contact: 'dgl@dgl.cx, tss@iki.fi, georg@boerde.de'
+  description: Adds a usercount for a channel as a statusbar item
+  filename: usercount.pl
+  license: GNU GPLv2 or later
+  modified: 2018-08-21 10:23:36
+  name: usercount
+  url: http://irssi.dgl.cx/
+  version: 1.20
+- authors: Maciek 'fahren' Freudenheim
+  comments:
+    - check 2018-08-26
+  contact: fahren@bochnia.pl
+  description: '/BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning'
+  filename: ban.pl
+  license: GNU GPLv2 or later
+  modified: 2002-11-19 18:11:09
+  name: ban
+  version: 1.4d
+- authors: Michiel v Vaardegem
+  comments:
+    - check 2018-08-27
+  contact: michielv@zeelandnet.nl
+  description: show host kicks
+  filename: showhost.pl
+  license: GPL
+  modified: 2003-12-08 19:23:51
+  name: showhost
+  version: 0.2

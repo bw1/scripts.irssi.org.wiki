@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 27
+  * older as 2008 and not checket: 25
   * problem with travis: 16
-  * comments: 90
+  * comments: 93
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -32,15 +32,13 @@
   * description: Expand "event mode" and emit "event mode {channel,user,server} *"
   * version: 1.0
 
-### ban.pl
-  * modified: 2002-11-19 18:11:09
-  * description: /BAN [channel] [-normal|-host|-user|-domain|-crap|-ip|-class -before|-after "cmd" nick|mask] ... - bans several nicks/masks on channel, removes any conflicting bans before banning
-  * version: 1.4d
-
 ### UNIBG-autoident.pl
   * modified: 2003-01-25 02:35:40
   * description: Automaticaly /msg ident NS yourpassword when you connect or services come back from death
   * version: 0.1
+  * **comments:**
+    * brocken
+    * 2018-08-27
 
 ### chansync.pl
   * modified: 2003-02-09 18:27:51
@@ -60,11 +58,6 @@
   * modified: 2003-09-17 23:00:11
   * description: This script shows a warning in the statuswindow if somebody preforms a /KlINE or /UNKLINE.
   * version: 1.08
-
-### showhost.pl
-  * modified: 2003-12-08 19:23:51
-  * description: show host kicks
-  * version: 0.2
 
 ### nocollide.pl
   * modified: 2004-02-16 10:08:59
