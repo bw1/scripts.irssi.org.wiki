@@ -64,7 +64,7 @@ print fa "## Liste\n";
 
 foreach ( @{$dat} ) {
 	my $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
-	if ($t->year =>2008 ) { last; }
+	if ($t->year >=2008 ) { last; }
 
 	print fa "### $_->{filename}\n";
 	print fa "  * modified: $_->{modified}\n";
