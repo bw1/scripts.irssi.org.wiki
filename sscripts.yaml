@@ -744,55 +744,6 @@
   name: Target
   url: http://scripts.irssi.org
   version: 2003020801
-- authors: Stefan 'tommie' Tomanek
-  commands: topics
-  contact: stefan@pico.ruhr.de
-  description: records a topic history and locks the channel topic
-  filename: topics.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: topics
-  url: http://irssi.org/scripts/
-  version: 2003020801
-- authors: Stefan 'tommie' Tomanek
-  commands: trustweb
-  contact: stefan@pico.ruhr.de
-  description: Illustrates the trust between ops
-  filename: trustweb.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: TrustWeb
-  version: 2003020801
-- authors: Peder Stray
-  commands: upgradeinfo
-  contact: peder@ninja.no
-  description: Statusbaritem notifying you about updated binary
-  filename: upgradeinfo.pl
-  license: GPL
-  modified: 2008-05-17 17:39:09
-  name: upgradeinfo
-  url: http://ninja.no/irssi/upgradeinfo.pl
-  version: 1.7
-- authors: Stefan 'tommie' Tomanek
-  commands: verstats
-  contact: stefan@pico.ruhr.de
-  description: Draws a diagram of the used clients in a channel
-  filename: verstats.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: VerStats
-  url: http://scripts.irssi.org
-  version: 20030208
-- authors: Jakub Jankowski
-  commands: vme vsay vtopic
-  contact: shasta@atn.pl
-  description: 'Silly script, removes vowels, idea taken from #linuxnews ;-)'
-  filename: vowels.pl
-  license: GNU GPLv2 or later
-  modified: 2008-05-17 17:39:11
-  name: vowels
-  url: http://irssi.atn.pl/
-  version: 1.0
 - authors: Erik Fears
   commands: whos
   contact: strtok@softhome.net
@@ -5140,3 +5091,62 @@
   modified: 2003-12-08 19:23:51
   name: showhost
   version: 0.2
+- authors: Stefan 'tommie' Tomanek
+  commands: topics
+  comments:
+    - check 2018-08-28
+  contact: stefan@pico.ruhr.de
+  description: records a topic history and locks the channel topic
+  filename: topics.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: topics
+  url: http://irssi.org/scripts/
+  version: 2003020801
+- authors: Stefan 'tommie' Tomanek
+  commands: trustweb
+  comments:
+    - check 2018-08-28
+  contact: stefan@pico.ruhr.de
+  description: Illustrates the trust between ops
+  filename: trustweb.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: TrustWeb
+  version: 2003020801
+- authors: Peder Stray
+  commands: upgradeinfo
+  comments:
+    - check 2018-08-28
+  contact: peder@ninja.no
+  description: Statusbaritem notifying you about updated binary
+  filename: upgradeinfo.pl
+  license: GPL
+  modified: 2008-05-17 17:39:09
+  name: upgradeinfo
+  url: http://ninja.no/irssi/upgradeinfo.pl
+  version: 1.7
+- authors: Stefan 'tommie' Tomanek
+  commands: verstats
+  comments:
+    - check 2018-08-28
+  contact: stefan@pico.ruhr.de
+  description: Draws a diagram of the used clients in a channel
+  filename: verstats.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: VerStats
+  url: http://scripts.irssi.org
+  version: 20030208
+- authors: Jakub Jankowski
+  commands: vme vsay vtopic
+  comments:
+    - check 2018-08-28
+  contact: shasta@atn.pl
+  description: 'Silly script, removes vowels, idea taken from #linuxnews ;-)'
+  filename: vowels.pl
+  license: GNU GPLv2 or later
+  modified: 2008-05-17 17:39:11
+  name: vowels
+  url: http://irssi.atn.pl/
+  version: 1.0

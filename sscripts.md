@@ -2,7 +2,7 @@
   * Scripts: 519
   * older as 2008 and not checket: 25
   * problem with travis: 16
-  * comments: 93
+  * comments: 98
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -413,31 +413,6 @@
   * modified: 2008-05-17 17:39:09
   * description: advances IRC warfare to the next level ;)
   * version: 2003020801
-
-### topics.pl
-  * modified: 2008-05-17 17:39:11
-  * description: records a topic history and locks the channel topic
-  * version: 2003020801
-
-### trustweb.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Illustrates the trust between ops
-  * version: 2003020801
-
-### upgradeinfo.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Statusbaritem notifying you about updated binary
-  * version: 1.7
-
-### verstats.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Draws a diagram of the used clients in a channel
-  * version: 20030208
-
-### vowels.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Silly script, removes vowels, idea taken from #linuxnews ;-)
-  * version: 1.0
 
 ### whos.pl
   * modified: 2008-05-17 17:39:09
