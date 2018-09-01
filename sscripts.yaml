@@ -245,7 +245,9 @@
   version: 0.2+1
 - authors: Tuomas Jormola
   comments:
-    - 'Irssi::XMMSInfo <- no cpan'
+    - Irssi::XMMSInfo -> debian pkg
+    - libinfopipe-1.3.so -> www
+    - run -> ok
   contact: tjormola@cc.hut.fi
   description: /xmmsinfo to tell what you're currently playing
   filename: xmmsinfo.pl
@@ -256,14 +258,6 @@
   travisfail: LOAD
   url: http://shakti.tky.hut.fi/stuff.xml#irssi
   version: 1.01
-- authors: Wouter Coekaerts
-  contact: wouter@coekaerts.be
-  description: 'show modes in parts, quits, kicks, topic changes or actions, like show_nickmode does for public messages'
-  filename: showmode.pl
-  license: GPLv2 or later
-  modified: 2007-07-28 00:00:00
-  name: showmode
-  version: 0.3
 - authors: Stefan Jakobs
   commands: fcountry
   contact: stefan.jakobs@rus.uni-stuttgart.de
@@ -2538,14 +2532,6 @@
   license: GNU GPLv2 or later
   modified: 2015-09-19 03:19:49
   name: pangotext
-  version: 1.1
-- authors: 'Morten Lied Johansen, Jonas Berlin'
-  contact: mortenjo@ifi.uio.no
-  description: 'Prefix nicks with @ when completing nicks to match conventions on networks like Slack, Flowdock, Gitter etc'
-  filename: slack_complete.pl
-  license: GPL
-  modified: 2015-11-09 13:04:58
-  name: slack_complete
   version: 1.1
 - commands: clearable
   contact: Nei @ anti@conference.jabber.teamidiot.de
@@ -5150,3 +5136,21 @@
   name: vowels
   url: http://irssi.atn.pl/
   version: 1.0
+- authors: Wouter Coekaerts
+  comments:
+    - check 2018-08-29
+  contact: wouter@coekaerts.be
+  description: 'show modes in parts, quits, kicks, topic changes or actions, like show_nickmode does for public messages'
+  filename: showmode.pl
+  license: GPLv2 or later
+  modified: 2007-07-28 00:00:00
+  name: showmode
+  version: 0.3
+- authors: 'Morten Lied Johansen, Jonas Berlin, Ossi Hakkarainen'
+  contact: mortenjo@ifi.uio.no
+  description: 'Prefix nicks with @ when completing nicks to match conventions on networks like Slack, Flowdock, Gitter etc'
+  filename: slack_complete.pl
+  license: GPL
+  modified: 2018-08-29 00:46:06
+  name: slack_complete
+  version: 2.0

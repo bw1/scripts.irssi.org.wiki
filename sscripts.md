@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 25
+  * older as 2008 and not checket: 24
   * problem with travis: 16
-  * comments: 98
+  * comments: 99
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -152,10 +152,7 @@
   * version: 1.01
   * **travisfail: LOAD**
   * **comments:**
-    * Irssi::XMMSInfo <- no cpan
-
-### showmode.pl
-  * modified: 2007-07-28 00:00:00
-  * description: show modes in parts, quits, kicks, topic changes or actions, like show_nickmode does for public messages
-  * version: 0.3
+    * Irssi::XMMSInfo -> debian pkg
+    * libinfopipe-1.3.so -> www
+    * run -> ok
 
