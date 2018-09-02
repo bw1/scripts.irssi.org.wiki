@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 24
+  * older as 2008 and not checket: 23
   * problem with travis: 16
-  * comments: 99
+  * comments: 101
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -68,6 +68,9 @@
   * modified: 2004-03-12 19:46:24
   * description: This script hides the 477 numerics from the dancer IRCd.
   * version: 0.01
+  * **comments:**
+    * 2018-09-01
+    * pull #525
 
 ### amaroknp.pl
   * modified: 2004-03-30 23:20:00
@@ -87,11 +90,6 @@
   * modified: 2004-06-05 22:38:59
   * description: Cache of invites and ban exceptions in channel. Usage: /si, /se, /unexcept [indexes], /uninvite [indexes]
   * version: 0.7.2
-
-### mkick.pl
-  * modified: 2004-10-06 20:58:38
-  * description: Masskick, usage: /mkick [-aovdln6 (hostmask)] <[:]reason>
-  * version: 0.9
 
 ### dnsspam.pl
   * modified: 2005-03-10 00:00:00

@@ -102,6 +102,9 @@
   url: http://derwan.irssi.pl
   version: 0.2.3
 - authors: Geert Hauwaerts
+  comments:
+    - 2018-09-01
+    - 'pull #525'
   contact: geert@irssi.org
   description: This script hides the 477 numerics from the dancer IRCd.
   filename: dancer_hide_477.pl
@@ -142,16 +145,6 @@
   name: modelist
   url: http://derwan.irssi.pl
   version: 0.7.2
-- authors: Marcin Rozycki
-  commands: mkick
-  contact: derwan@irssi.pl
-  description: 'Masskick, usage: /mkick [-aovdln6 (hostmask)] <[:]reason>'
-  filename: mkick.pl
-  license: GNU GPL v2
-  modified: 2004-10-06 20:58:38
-  name: mkick
-  url: http://derwan.irssi.pl
-  version: 0.9
 - authors: Pieter-Bas IJdens
   comments:
     - 'spamcalc::SpamCalc <- no cpan ✔'
@@ -5154,3 +5147,15 @@
   modified: 2018-08-29 00:46:06
   name: slack_complete
   version: 2.0
+- authors: Marcin Rozycki
+  commands: mkick
+  comments:
+    - check 2018-09-02
+  contact: derwan@irssi.pl
+  description: 'Masskick, usage: /mkick [-aovdln6 (hostmask)] <[:]reason>'
+  filename: mkick.pl
+  license: GNU GPL v2
+  modified: 2004-10-06 20:58:38
+  name: mkick
+  url: http://derwan.irssi.pl
+  version: 0.9
