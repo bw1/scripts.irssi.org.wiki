@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 23
+  * older as 2008 and not checket: 21
   * problem with travis: 16
-  * comments: 101
+  * comments: 104
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -26,11 +26,6 @@
   * version: 1.00
   * **comments:**
     * ? 2018-04-04
-
-### events.pl
-  * modified: 2002-05-20 04:04:47
-  * description: Expand "event mode" and emit "event mode {channel,user,server} *"
-  * version: 1.0
 
 ### UNIBG-autoident.pl
   * modified: 2003-01-25 02:35:40
@@ -90,6 +85,8 @@
   * modified: 2004-06-05 22:38:59
   * description: Cache of invites and ban exceptions in channel. Usage: /si, /se, /unexcept [indexes], /uninvite [indexes]
   * version: 0.7.2
+  * **comments:**
+    * ? 2018-09-02
 
 ### dnsspam.pl
   * modified: 2005-03-10 00:00:00
@@ -98,11 +95,6 @@
   * **travisfail: LOAD**
   * **comments:**
     * spamcalc::SpamCalc <- no cpan ✔
-
-### nopl.pl
-  * modified: 2005-05-10 16:12:32
-  * description: Replaces polish national characters with their corresponding letters
-  * version: 1.00
 
 ### whois_hexip.pl
   * modified: 2005-12-24 00:00:00

@@ -38,15 +38,6 @@
   name: German Uppercased Tab Stuff
   url: http://juerd.nl/irssi/
   version: 1.00
-- authors: Taneli Kaivola
-  contact: dist@sci.fi
-  description: 'Expand "event mode" and emit "event mode {channel,user,server} *"'
-  filename: events.pl
-  license: GPLv2
-  modified: 2002-05-20 04:04:47
-  name: Extended events
-  url: http://scripts.irssi.de
-  version: 1.0
 - authors: Doncho N. Gunchev
   commands: id
   comments:
@@ -137,6 +128,8 @@
   version: 0.03
 - authors: Marcin Rozycki
   commands: se si unexcept uninvite
+  comments:
+    - '? 2018-09-02'
   contact: derwan@irssi.pl
   description: 'Cache of invites and ban exceptions in channel. Usage: /si, /se, /unexcept [indexes], /uninvite [indexes]'
   filename: modelist.pl
@@ -158,15 +151,6 @@
   travisfail: LOAD
   url: http://pieter-bas.ijdens.com/irssi/
   version: 1.0.0
-- authors: Adam Wysocki
-  contact: gophi <at> efnet.pl
-  description: Replaces polish national characters with their corresponding letters
-  filename: nopl.pl
-  license: Public Domain
-  modified: 2005-05-10 16:12:32
-  name: nopl
-  url: http://www.gophi.rotfl.pl/
-  version: 1.00
 - authors: Michael Kowalchuk
   comments:
     - '? 2018-07-15'
@@ -5159,3 +5143,27 @@
   name: mkick
   url: http://derwan.irssi.pl
   version: 0.9
+- authors: Taneli Kaivola
+  comments:
+    - libary
+    - signal "channel mode changed"
+    - check 2018-09-04
+  contact: dist@sci.fi
+  description: 'Expand "event mode" and emit "event mode {channel,user,server} *"'
+  filename: events.pl
+  license: GPLv2
+  modified: 2002-05-20 04:04:47
+  name: Extended events
+  url: http://scripts.irssi.de
+  version: 1.0
+- authors: Adam Wysocki
+  comments:
+    - check 2018-09-05
+  contact: gophi <at> efnet.pl
+  description: Replaces polish national characters with their corresponding letters
+  filename: nopl.pl
+  license: Public Domain
+  modified: 2005-05-10 16:12:32
+  name: nopl
+  url: http://www.gophi.rotfl.pl/
+  version: 1.00
