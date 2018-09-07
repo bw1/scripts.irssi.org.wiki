@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 21
+  * older as 2008 and not checket: 18
   * problem with travis: 16
-  * comments: 104
+  * comments: 110
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -58,6 +58,8 @@
   * modified: 2004-02-16 10:08:59
   * description: Automatically changes nick (to randnick or uid on ircd 2.11) when certain amount of nick colissionstakes place on channel
   * version: 0.2.3
+  * **comments:**
+    * ? 2018-09-05
 
 ### dancer_hide_477.pl
   * modified: 2004-03-12 19:46:24
@@ -107,21 +109,10 @@
   * modified: 2006-01-02 17:02:12
   * description: A spell checker for irssi.  Hit alt+s and your line will echoed to the active window with mistakes underlined and suggestions noted.  /spell is also provided.  Requires Lingua::Ispell and Ispell.
   * version: 1.0
-
-### len.pl
-  * modified: 2006-03-11 19:30:09
-  * description: If you try to get a nick with 11 characters but only 9 are allowed, this script will prevent the nickchange. The same for too long topics, kickmsgs, partmsgs and quitmsgs.
-  * version: 1.0.0
-
-### wisestamp.pl
-  * modified: 2006-04-12 22:46:00
-  * description: If timestamp_timeout is used, the text will be indented when the stamp is hidden
-  * version: 1.1
-
-### activity_file.pl
-  * modified: 2006-07-19 23:59:00
-  * description: Maintains a representation of window activity status in a file
-  * version: 1.00
+  * **comments:**
+    * 2018-09-05
+    * @mkowalchuk
+    * pull #526
 
 ### bitlbee_blist.pl
   * modified: 2006-10-27 00:00:00

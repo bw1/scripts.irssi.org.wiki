@@ -84,6 +84,8 @@
   url: http://irssi.hauwaerts.be/kline_warning.pl
   version: 1.08
 - authors: Marcin Rozycki
+  comments:
+    - '? 2018-09-05'
   contact: derwan@irssi.pl
   description: Automatically changes nick (to randnick or uid on ircd 2.11) when certain amount of nick colissionstakes place on channel
   filename: nocollide.pl
@@ -164,6 +166,10 @@
   version: 1.4
 - authors: Michael Kowalchuk
   commands: _spellcheck spell
+  comments:
+    - 2018-09-05
+    - '@mkowalchuk'
+    - 'pull #526'
   contact: michael_kowalchuk@umanitoba.ca
   description: A spell checker for irssi.  Hit alt+s and your line will echoed to the active window with mistakes underlined and suggestions noted.  /spell is also provided.  Requires Lingua::Ispell and Ispell.
   filename: spell.pl
@@ -173,30 +179,6 @@
   name: spell
   url: http://home.cc.umanitoba.ca/~umkowa17/
   version: 1.0
-- authors: Clemens Heidinger
-  commands: len
-  contact: heidinger@dau.pl
-  description: 'If you try to get a nick with 11 characters but only 9 are allowed, this script will prevent the nickchange. The same for too long topics, kickmsgs, partmsgs and quitmsgs.'
-  filename: len.pl
-  license: BSD
-  modified: 2006-03-11 19:30:09
-  name: len
-  version: 1.0.0
-- authors: Antti Ruokomäki
-  contact: antti.ruokomaki@mbnet.fi
-  description: 'If timestamp_timeout is used, the text will be indented when the stamp is hidden'
-  filename: wisestamp.pl
-  license: Public Domain
-  modified: 2006-04-12 22:46:00
-  name: wisestamp
-  version: 1.1
-- authors: Antti Vähäkotamäki
-  description: Maintains a representation of window activity status in a file
-  filename: activity_file.pl
-  license: GNU General Public License
-  modified: 2006-07-19 23:59:00
-  name: activity_file
-  version: 1.00
 - authors: Tijmen "timing" Ruizendaal
   commands: blist
   contact: tijmen.ruizendaal@gmail.com
@@ -3726,6 +3708,9 @@
   url: "http://irssi.darktalker.net\n"
   version: 1.00
 - authors: John Engelbrecht
+  comments:
+    - bug  2018-09-07
+    - /set twtopic_size 5 -> crash
   contact: jengelbr@yahoo.com
   description: Animated Topic bar.
   filename: twtopic.pl
@@ -5167,3 +5152,33 @@
   name: nopl
   url: http://www.gophi.rotfl.pl/
   version: 1.00
+- authors: Antti Vähäkotamäki
+  comments:
+    - check 2018-09-06
+  description: Maintains a representation of window activity status in a file
+  filename: activity_file.pl
+  license: GNU General Public License
+  modified: 2006-07-19 23:59:00
+  name: activity_file
+  version: 1.00
+- authors: Clemens Heidinger
+  commands: len
+  comments:
+    - check 2018-09-06
+  contact: heidinger@dau.pl
+  description: 'If you try to get a nick with 11 characters but only 9 are allowed, this script will prevent the nickchange. The same for too long topics, kickmsgs, partmsgs and quitmsgs.'
+  filename: len.pl
+  license: BSD
+  modified: 2006-03-11 19:30:09
+  name: len
+  version: 1.0.0
+- authors: Antti Ruokomäki
+  comments:
+    - check 2018-09-06
+  contact: antti.ruokomaki@mbnet.fi
+  description: 'If timestamp_timeout is used, the text will be indented when the stamp is hidden'
+  filename: wisestamp.pl
+  license: Public Domain
+  modified: 2006-04-12 22:46:00
+  name: wisestamp
+  version: 1.1
