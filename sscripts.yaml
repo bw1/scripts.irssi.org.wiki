@@ -179,16 +179,6 @@
   name: spell
   url: http://home.cc.umanitoba.ca/~umkowa17/
   version: 1.0
-- authors: Tijmen "timing" Ruizendaal
-  commands: blist
-  contact: tijmen.ruizendaal@gmail.com
-  description: '/blist <all|online|offline|away> <word>,  greps <word> from blist for bitlbee'
-  filename: bitlbee_blist.pl
-  license: GPLv2
-  modified: 2006-10-27 00:00:00
-  name: bitlbee_blist
-  url: http://the-timing.nl/stuff/irssi-bitlbee
-  version: 0.4
 - authors: Kristof Korwisi
   comments:
     - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
@@ -3711,6 +3701,7 @@
   comments:
     - bug  2018-09-07
     - /set twtopic_size 5 -> crash
+    - 'pull #529'
   contact: jengelbr@yahoo.com
   description: Animated Topic bar.
   filename: twtopic.pl
@@ -5182,3 +5173,15 @@
   modified: 2006-04-12 22:46:00
   name: wisestamp
   version: 1.1
+- authors: Tijmen "timing" Ruizendaal
+  commands: blist
+  comments:
+    - check 2018-09-09
+  contact: tijmen.ruizendaal@gmail.com
+  description: '/blist <all|online|offline|away> <word>,  greps <word> from blist for bitlbee'
+  filename: bitlbee_blist.pl
+  license: GPLv2
+  modified: 2006-10-27 00:00:00
+  name: bitlbee_blist
+  url: http://the-timing.nl/stuff/irssi-bitlbee
+  version: 0.4

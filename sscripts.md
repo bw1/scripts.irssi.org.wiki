@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 18
+  * older as 2008 and not checket: 17
   * problem with travis: 16
-  * comments: 110
+  * comments: 111
 ## Liste
 ### mlock.pl
   * modified: 2002-03-10 23:18:00
@@ -113,11 +113,6 @@
     * 2018-09-05
     * @mkowalchuk
     * pull #526
-
-### bitlbee_blist.pl
-  * modified: 2006-10-27 00:00:00
-  * description: /blist <all|online|offline|away> <word>,  greps <word> from blist for bitlbee
-  * version: 0.4
 
 ### ixmmsa.pl
   * modified: 2006-10-27 00:00:00
