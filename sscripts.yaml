@@ -1,15 +1,5 @@
 # vim:set ts=2 sw=2 expandtab:
 ---
-- authors: Timo Sirainen
-  commands: mlock
-  comments:
-    - '? 2018-03-16'
-  description: Channel mode locking
-  filename: mlock.pl
-  license: Public Domain
-  modified: 2002-03-10 23:18:00
-  name: mlock
-  version: 1.00
 - authors: "Johan \"Ion\" Kiviniemi, idea taken from Riku Voipio's sana.pl"
   commands: sana
   comments:
@@ -30,6 +20,7 @@
 - authors: Juerd
   comments:
     - '? 2018-04-04'
+    - very small script
   contact: juerd@juerd.nl
   description: Adds the uppercased version of the tab completes
   filename: guts.pl
@@ -43,6 +34,8 @@
   comments:
     - brocken
     - 2018-08-27
+    - '@mr700'
+    - 'pull #530'
   contact: mr_700@yahoo.com
   description: "Automaticaly \x02/msg ident NS yourpassword\x02 when you connect or services come back from death"
   filename: UNIBG-autoident.pl
@@ -5185,3 +5178,13 @@
   name: bitlbee_blist
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 0.4
+- authors: Timo Sirainen
+  commands: mlock
+  comments:
+    - check 2018-09-09
+  description: Channel mode locking
+  filename: mlock.pl
+  license: Public Domain
+  modified: 2002-03-10 23:18:00
+  name: mlock
+  version: 1.00

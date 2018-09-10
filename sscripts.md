@@ -1,16 +1,9 @@
 ## Statistic
   * Scripts: 519
-  * older as 2008 and not checket: 17
+  * older as 2008 and not checket: 16
   * problem with travis: 16
   * comments: 111
 ## Liste
-### mlock.pl
-  * modified: 2002-03-10 23:18:00
-  * description: Channel mode locking
-  * version: 1.00
-  * **comments:**
-    * ? 2018-03-16
-
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
   * description: /sana command, translates english-finnish-english.
@@ -26,6 +19,7 @@
   * version: 1.00
   * **comments:**
     * ? 2018-04-04
+    * very small script
 
 ### UNIBG-autoident.pl
   * modified: 2003-01-25 02:35:40
@@ -34,6 +28,8 @@
   * **comments:**
     * brocken
     * 2018-08-27
+    * @mr700
+    * pull #530
 
 ### chansync.pl
   * modified: 2003-02-09 18:27:51
