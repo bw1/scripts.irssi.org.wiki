@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 519
-  * older as 2008 and not checket: 16
+  * Scripts: 518
+  * older as 2008 and not checket: 13
   * problem with travis: 16
-  * comments: 111
+  * comments: 110
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -20,16 +20,6 @@
   * **comments:**
     * ? 2018-04-04
     * very small script
-
-### UNIBG-autoident.pl
-  * modified: 2003-01-25 02:35:40
-  * description: Automaticaly /msg ident NS yourpassword when you connect or services come back from death
-  * version: 0.1
-  * **comments:**
-    * brocken
-    * 2018-08-27
-    * @mr700
-    * pull #530
 
 ### chansync.pl
   * modified: 2003-02-09 18:27:51
@@ -56,14 +46,6 @@
   * version: 0.2.3
   * **comments:**
     * ? 2018-09-05
-
-### dancer_hide_477.pl
-  * modified: 2004-03-12 19:46:24
-  * description: This script hides the 477 numerics from the dancer IRCd.
-  * version: 0.01
-  * **comments:**
-    * 2018-09-01
-    * pull #525
 
 ### amaroknp.pl
   * modified: 2004-03-30 23:20:00
@@ -100,15 +82,6 @@
   * version: 1.4
   * **comments:**
     * ? 2018-07-15
-
-### spell.pl
-  * modified: 2006-01-02 17:02:12
-  * description: A spell checker for irssi.  Hit alt+s and your line will echoed to the active window with mistakes underlined and suggestions noted.  /spell is also provided.  Requires Lingua::Ispell and Ispell.
-  * version: 1.0
-  * **comments:**
-    * 2018-09-05
-    * @mkowalchuk
-    * pull #526
 
 ### ixmmsa.pl
   * modified: 2006-10-27 00:00:00
