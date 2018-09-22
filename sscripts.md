@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 518
-  * older as 2008 and not checket: 13
+  * Scripts: 519
+  * older as 2008 and not checket: 12
   * problem with travis: 16
-  * comments: 110
+  * comments: 113
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -34,6 +34,9 @@
   * modified: 2003-09-17 23:00:11
   * description: This script will filter some Freenode IRCD (Dancer) servernotices.
   * version: 0.06
+  * **comments:**
+    * 2018-09-13
+    * pull #533
 
 ### kline_warning.pl
   * modified: 2003-09-17 23:00:11
@@ -75,13 +78,6 @@
   * **travisfail: LOAD**
   * **comments:**
     * spamcalc::SpamCalc <- no cpan ✔
-
-### whois_hexip.pl
-  * modified: 2005-12-24 00:00:00
-  * description: Every time a WHOIS or WHOWAS is run, this script checks the ident and realname for a hex encoded IP address, then decodes it, reverses it, and adds it to the printed WHOIS/WHOWAS result. Useful for looking at CGI::IRC clients.
-  * version: 1.4
-  * **comments:**
-    * ? 2018-07-15
 
 ### ixmmsa.pl
   * modified: 2006-10-27 00:00:00

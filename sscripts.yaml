@@ -44,6 +44,9 @@
   url: ''
   version: 0.22
 - authors: Geert Hauwaerts
+  comments:
+    - 2018-09-13
+    - 'pull #533'
   contact: geert@irssi.org
   description: This script will filter some Freenode IRCD (Dancer) servernotices.
   filename: freenode_filter.pl
@@ -119,17 +122,6 @@
   travisfail: LOAD
   url: http://pieter-bas.ijdens.com/irssi/
   version: 1.0.0
-- authors: Michael Kowalchuk
-  comments:
-    - '? 2018-07-15'
-  contact: michael_kowalchuk@umanitoba.ca
-  description: 'Every time a WHOIS or WHOWAS is run, this script checks the ident and realname for a hex encoded IP address, then decodes it, reverses it, and adds it to the printed WHOIS/WHOWAS result. Useful for looking at CGI::IRC clients.'
-  filename: whois_hexip.pl
-  license: MIT
-  modified: 2005-12-24 00:00:00
-  name: whois_hexip
-  url: http://home.cc.umanitoba.ca/~umkowa17/junk/whois_hexip.pl
-  version: 1.4
 - authors: Kristof Korwisi
   comments:
     - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
@@ -367,6 +359,9 @@
   version: 2003071904
 - authors: Oddbjørn Kvalsund
   commands: google
+  comments:
+    - 2018-09-18
+    - broken
   contact: oddbjorn.kvalsund@hiof.no
   description: This script queries google.com and returns the results.
   filename: google.pl
@@ -1305,6 +1300,9 @@
   version: 1.0
 - authors: Geert Hauwaerts
   commands: fctcp
+  comments:
+    - 2018-09-17
+    - bug ?
   contact: geert@irssi.org
   description: This script sends fake ctcp replies to a client using a fake ctcp list.
   filename: fakectcp.pl
@@ -4024,17 +4022,6 @@
   name: trackbar22
   travisfail: 'LOAD,HDR'
   version: 2.5
-- authors: "Peter 'kinlo' Leurs, Uwe Dudenhoeffer, Michiel Holtkamp, Nico R. Wohlgemuth, Geert Hauwaerts"
-  commands: mark trackbar
-  contact: peter@pfoe.be
-  description: Shows a bar where you have last read a window.
-  filename: trackbar.pl
-  license: GNU General Public License
-  modified: 2018-02-03 22:23:52
-  modules: Text::CharWidth
-  name: trackbar
-  url: http://www.pfoe.be/~peter/trackbar/
-  version: 2.5
 - authors: John Runyon
   commands: testsms
   contact: https://github.com/zonidjan/irssi-scripts/issues
@@ -5176,3 +5163,35 @@
   name: UNIBG-autoident
   url: http://not.available.yet/
   version: 0.2
+- authors: "Peter 'kinlo' Leurs, Uwe Dudenhoeffer, Michiel Holtkamp, Nico R. Wohlgemuth, Geert Hauwaerts"
+  commands: mark trackbar
+  contact: peter@pfoe.be
+  description: Shows a bar where you have last read a window.
+  filename: trackbar.pl
+  license: GNU General Public License
+  modified: 2018-09-13 10:18:32
+  modules: Text::CharWidth
+  name: trackbar
+  url: http://www.pfoe.be/~peter/trackbar/
+  version: 2.6
+- authors: Michael Kowalchuk
+  comments:
+    - https://wiki.mibbit.com/index.php/Hexip
+    - check 2018-09-16
+  contact: michael_kowalchuk@umanitoba.ca
+  description: 'Every time a WHOIS or WHOWAS is run, this script checks the ident and realname for a hex encoded IP address, then decodes it, reverses it, and adds it to the printed WHOIS/WHOWAS result. Useful for looking at CGI::IRC clients.'
+  filename: whois_hexip.pl
+  license: MIT
+  modified: 2005-12-24 00:00:00
+  name: whois_hexip
+  url: http://home.cc.umanitoba.ca/~umkowa17/junk/whois_hexip.pl
+  version: 1.4
+- authors: zdleaf
+  contact: leaf@zincldn.co.uk
+  description: Print urls to window named "urls"
+  filename: urlwindow.pl
+  license: Public Domain
+  modified: 2018-09-16 11:31:07
+  name: urlwindow
+  url: http://irssi.org/
+  version: 1.1
