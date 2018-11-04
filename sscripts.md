@@ -29,6 +29,7 @@
     * 2018-06-17
     * silent event who
     * pull #514
+    * close pull
 
 ### freenode_filter.pl
   * modified: 2003-09-17 23:00:11

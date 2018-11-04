@@ -35,6 +35,7 @@
     - 2018-06-17
     - silent event who
     - 'pull #514'
+    - close pull
   contact: script@duden.eu.org
   description: /who a channel and optionaly executes a command
   filename: chansync.pl
