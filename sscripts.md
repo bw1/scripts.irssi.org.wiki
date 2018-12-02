@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 521
-  * older as 2008 and not checket: 12
+  * Scripts: 522
+  * older as 2008 and not checket: 11
   * problem with travis: 16
-  * comments: 113
+  * comments: 112
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -30,14 +30,6 @@
     * silent event who
     * pull #514
     * close pull
-
-### freenode_filter.pl
-  * modified: 2003-09-17 23:00:11
-  * description: This script will filter some Freenode IRCD (Dancer) servernotices.
-  * version: 0.06
-  * **comments:**
-    * 2018-09-13
-    * pull #533
 
 ### kline_warning.pl
   * modified: 2003-09-17 23:00:11

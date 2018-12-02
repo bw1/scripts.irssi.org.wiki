@@ -45,18 +45,6 @@
   url: ''
   version: 0.22
 - authors: Geert Hauwaerts
-  comments:
-    - 2018-09-13
-    - 'pull #533'
-  contact: geert@irssi.org
-  description: This script will filter some Freenode IRCD (Dancer) servernotices.
-  filename: freenode_filter.pl
-  license: GNU General Public License
-  modified: 2003-09-17 23:00:11
-  name: default.pl
-  url: http://irssi.hauwaerts.be/freenode_filter.pl
-  version: 0.06
-- authors: Geert Hauwaerts
   contact: geert@irssi.org
   description: This script shows a warning in the statuswindow if somebody preforms a /KlINE or /UNKLINE.
   filename: kline_warning.pl
@@ -2824,14 +2812,6 @@
   name: hilightcmd
   url: https://github.com/ramnes/hilightcmd
   version: 0.1
-- authors: Uli Baumann
-  contact: f-zappa@irc-muenster.de
-  description: Disables hilighting for messages containing a lot of nicknames
-  filename: mass_hilight_blocker.pl
-  license: GPL
-  modified: 2016-04-26 17:27:32
-  name: mass_hilight_blocker
-  version: 0.3
 - authors: Larry "Vizzie" Daffner
   commands: autoaway
   contact: vizzie@airmail.net
@@ -5195,17 +5175,6 @@
   modified: 2018-10-12 16:07:42
   name: toggle_hidelevel
   version: 0.5.1
-- authors: 'Rocco Caputo (dngor), Nei'
-  contact: 'rcaputo@cpan.org, Nei @ anti@conference.jabber.teamidiot.de'
-  description: Irssi 1.1 settings notes and documentation
-  filename: settingshelp.pl
-  license: 'CC BY-SA 2.5, http://creativecommons.org/licenses/by-sa/2.5/'
-  modified: 2018-10-30 14:30:33
-  modules: LWP::Simple
-  name: settingshelp
-  version: 1.1
-  www:
-    - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
 - authors: Nei
   commands: awl
   contact: Nei @ anti@conference.jabber.teamidiot.de
@@ -5217,3 +5186,40 @@
   name: adv_windowlist
   url: http://anti.teamidiot.de/
   version: 1.7
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Adds a command to navigate to the previously active windows and an optional shortcut to go back when you try to switch to the current window. Think /window last²
+  filename: jump.pl
+  license: ISC
+  modified: 2018-11-07 12:19:46
+  name: jump
+  url: http://anti.teamidiot.de/
+  version: 1.1
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: 'Saves the commands you typed in the input prompt to a history file, so that they persist across /upgrade and restart.'
+  filename: savecmdhist.pl
+  license: ISC
+  modified: 2018-11-07 14:02:31
+  name: savecmdhist
+  url: http://anti.teamidiot.de/
+  version: 1.0
+- authors: 'Rocco Caputo (dngor), Nei'
+  contact: 'rcaputo@cpan.org, Nei @ anti@conference.jabber.teamidiot.de'
+  description: Irssi 1.2 settings notes and documentation
+  filename: settingshelp.pl
+  license: 'CC BY-SA 2.5, http://creativecommons.org/licenses/by-sa/2.5/'
+  modified: 2018-11-08 18:38:49
+  modules: LWP::Simple
+  name: settingshelp
+  version: 1.2
+  www:
+    - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
+- authors: Uli Baumann
+  contact: f-zappa@irc-muenster.de
+  description: Disables hilighting for messages containing a lot of nicknames
+  filename: mass_hilight_blocker.pl
+  license: GPL
+  modified: 2018-11-11 16:14:40
+  name: mass_hilight_blocker
+  version: 0.4
