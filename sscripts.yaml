@@ -2775,15 +2775,6 @@
   name: replace
   url: http://flamero.fi
   version: 1.0
-- authors: ferret
-  commands: logtail logview
-  contact: 'ferret(tA)explodingferret(moCtoD), ferret on irc.freenode.net'
-  description: print last n lines of logs when opening queries/channels
-  filename: logresume.pl
-  modified: 2016-04-04 08:02:24
-  name: logresume
-  url: http://explodingferret.com/linux/irssi/logresume.pl
-  version: 0.6
 - authors: Remco den Breeje
   contact: stacium or stek (most of the time) @ quakenet.org
   description: 'runs arbitrary command instead of system beep, includes flood protection'
@@ -5223,3 +5214,33 @@
   modified: 2018-11-11 16:14:40
   name: mass_hilight_blocker
   version: 0.4
+- authors: Adrian Keet & John Sullivan
+  contact: johnsullivan.pem@gmail.com
+  description: Implements the IRCv3 "server-time" capability
+  filename: server_time.pl
+  license: MIT
+  modified: 2018-11-24 12:46:20
+  modules: DateTime DateTime::TimeZone
+  name: server_time
+  url: https://github.com/itsjohncs/irssi-server-time
+  version: 1.0
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Indicator for input prompt if you are inputting a command or text
+  filename: cmdind.pl
+  license: GNU GPLv2 or later
+  modified: 2018-11-25 17:13:30
+  name: cmdind
+  url: http://anti.teamidiot.de/
+  version: 1.0
+- authors: ferret
+  commands: logtail logview
+  comments:
+    - check 2018-12-14
+  contact: 'ferret(tA)explodingferret(moCtoD), ferret on irc.freenode.net'
+  description: print last n lines of logs when opening queries/channels
+  filename: logresume.pl
+  modified: 2016-04-04 08:02:24
+  name: logresume
+  url: http://explodingferret.com/linux/irssi/logresume.pl
+  version: 0.6
