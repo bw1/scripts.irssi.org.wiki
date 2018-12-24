@@ -139,16 +139,6 @@
   travisfail: LOAD
   url: http://shakti.tky.hut.fi/stuff.xml#irssi
   version: 1.01
-- authors: Stefan Jakobs
-  commands: fcountry
-  contact: stefan.jakobs@rus.uni-stuttgart.de
-  description: Print the country name in /WHOIS replies
-  filename: fcountry.pl
-  license: GPLv2
-  modified: 2008-05-11 20:20:00
-  modules: Geography::Countries IP::Country::Fast
-  name: fast_country
-  version: 1.0.0
 - authors: Chris 'raz' Hoogenboezem
   contact: chrish@carrier6.com
   description: 'Instead of displaying semi-raw data, a /whois now gives a tidy accountname on Asuka/lain servers (if applicable).'
@@ -157,60 +147,6 @@
   modified: 2008-05-17 17:39:09
   name: accountname
   version: 1.0
-- authors: ak
-  commands: akftp
-  contact: ocb23@freenet.removethis.de
-  description: Full configurable FTP advertiser for Irssi
-  filename: akftp.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:09
-  name: ak FTP-Ad
-  url: http://members.tripod.com.br/archiv/
-  version: 1.4
-- authors: Christian 'mordeth' Weber
-  commands: alamer
-  contact: mordeth\@mac.com
-  description: Converts towards lame speech
-  filename: alame.pl
-  license: GPL v2
-  modified: 2008-05-17 17:39:09
-  name: alame
-  url: http://
-  version: 0.0.1
-- authors: Stefan 'tommie' Tomanek
-  contact: stefan@pico.ruhr.de
-  description: Another auto away script
-  filename: anotherway.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: anotherway
-  version: 2003010201
-- authors: Terry Lewis
-  commands: start stop
-  contact: terry@kryogenic.co.uk
-  description: This script Reminds people to do stuff! :)
-  filename: autoreminder.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: Auto Reminder
-  version: 0.01
-- authors: Jan 'fissie' Sembera
-  contact: fis@ji.cz
-  description: Configurable badword kickbanning script
-  filename: badword.pl
-  license: GPL v2 and any later
-  modified: 2008-05-17 17:39:09
-  name: badword
-  url: http://fis.bofh.cz/devel/irssi/
-  version: 0.0.3
-- authors: Simon 'corecode' Schubert
-  contact: corecode@corecode.ath.cx
-  description: Only beep when you are away
-  filename: beepaway.pl
-  license: BSD
-  modified: 2008-05-17 17:39:11
-  name: beepaway
-  version: 2003011501
 - authors: Stefan 'tommie' Tomanek
   commands: bestoiber
   contact: stefan@pico.ruhr.de
@@ -221,6 +157,18 @@
   name: BeStoiber
   url: ''
   version: 2003020801
+- authors: Simon 'corecode' Schubert
+  comments:
+    - 2018-12-23
+    - '@corecode'
+    - 'pull #567'
+  contact: corecode@corecode.ath.cx
+  description: Only beep when you are away
+  filename: beepaway.pl
+  license: BSD
+  modified: 2008-05-17 17:39:11
+  name: beepaway
+  version: 2003011501
 - authors: Carl Fischer
   commands: binary unbinary
   contact: carl.fischer@netcourrier.com
@@ -1483,6 +1431,7 @@
   commands: keepnick listnick unkeepnick
   comments:
     - 'issue #431'
+    - new version https://ninja.no/irssi/keepnick.pl
   contact: peder@ninja.no
   description: Try to get your nick back when it becomes available.
   filename: keepnick.pl
@@ -3214,6 +3163,9 @@
   name: signal_hilight
   version: 1.0
 - authors: Peder Stray
+  comments:
+    - 2018-12-16
+    - new version https://ninja.no/irssi/query.pl
   contact: peder@ninja.no
   description: Give you more control over when to jump to query windows and when to just tell you one has been created. Enhanced autoclose.
   filename: query.pl
@@ -5224,15 +5176,6 @@
   name: server_time
   url: https://github.com/itsjohncs/irssi-server-time
   version: 1.0
-- authors: Nei
-  contact: Nei @ anti@conference.jabber.teamidiot.de
-  description: Indicator for input prompt if you are inputting a command or text
-  filename: cmdind.pl
-  license: GNU GPLv2 or later
-  modified: 2018-11-25 17:13:30
-  name: cmdind
-  url: http://anti.teamidiot.de/
-  version: 1.0
 - authors: ferret
   commands: logtail logview
   comments:
@@ -5244,3 +5187,80 @@
   name: logresume
   url: http://explodingferret.com/linux/irssi/logresume.pl
   version: 0.6
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Indicator for input prompt if you are inputting a command or text
+  filename: cmdind.pl
+  license: GNU GPLv2 or later
+  modified: 2018-12-18 17:40:02
+  name: cmdind
+  url: http://anti.teamidiot.de/
+  version: 1.1
+- authors: ak
+  commands: akftp
+  comments:
+    - check 2018-12-23
+  contact: ocb23@freenet.removethis.de
+  description: Full configurable FTP advertiser for Irssi
+  filename: akftp.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:09
+  name: ak FTP-Ad
+  url: http://members.tripod.com.br/archiv/
+  version: 1.4
+- authors: Christian 'mordeth' Weber
+  commands: alamer
+  comments:
+    - check 2018-12-23
+  contact: mordeth\@mac.com
+  description: Converts towards lame speech
+  filename: alame.pl
+  license: GPL v2
+  modified: 2008-05-17 17:39:09
+  name: alame
+  url: http://
+  version: 0.0.1
+- authors: Stefan 'tommie' Tomanek
+  comments:
+    - check 2018-12-23
+  contact: stefan@pico.ruhr.de
+  description: Another auto away script
+  filename: anotherway.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: anotherway
+  version: 2003010201
+- authors: Terry Lewis
+  commands: start stop
+  comments:
+    - check 2018-12-23
+  contact: terry@kryogenic.co.uk
+  description: This script Reminds people to do stuff! :)
+  filename: autoreminder.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: Auto Reminder
+  version: 0.01
+- authors: Jan 'fissie' Sembera
+  comments:
+    - check 2018-12-23
+  contact: fis@ji.cz
+  description: Configurable badword kickbanning script
+  filename: badword.pl
+  license: GPL v2 and any later
+  modified: 2008-05-17 17:39:09
+  name: badword
+  url: http://fis.bofh.cz/devel/irssi/
+  version: 0.0.3
+- authors: Stefan Jakobs
+  commands: fcountry
+  comments:
+    - check 2018-12-23
+  contact: stefan.jakobs@rus.uni-stuttgart.de
+  description: Print the country name in /WHOIS replies
+  filename: fcountry.pl
+  license: GPLv2
+  modified: 2008-05-11 20:20:00
+  modules: Geography::Countries IP::Country::Fast
+  name: fast_country
+  version: 1.0.0
