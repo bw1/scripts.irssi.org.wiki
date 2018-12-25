@@ -1,6 +1,6 @@
 ## Statistic
   * Scripts: 524
-  * older as 2008 and not checket: 11
+  * older as 2010 and not checket: 76
   * problem with travis: 16
   * comments: 121
 ## Liste
@@ -89,4 +89,359 @@
     * Irssi::XMMSInfo -> debian pkg
     * libinfopipe-1.3.so -> www
     * run -> ok
+
+### accountname.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Instead of displaying semi-raw data, a /whois now gives a tidy accountname on Asuka/lain servers (if applicable).
+  * version: 1.0
+
+### bestoiber.pl
+  * modified: 2008-05-17 17:39:09
+  * description: stoibers your messages
+  * version: 2003020801
+
+### beepaway.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Only beep when you are away
+  * version: 2003011501
+  * **comments:**
+    * 2018-12-23
+    * @corecode
+    * pull #567
+
+### binary.pl
+  * modified: 2008-05-17 17:39:11
+  * description: adds /binary command that converts what you type into 2-base string representation, also decodes other peoples binary automatically
+  * version: 1.2
+
+### bmi.pl
+  * modified: 2008-05-17 17:39:09
+  * description: a simple body mass index calculator for depression ;)
+  * version: 2002121801
+
+### callerid.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Reformats CallerID (+g) Messages
+               (Also known as Server-Side Ignore)
+               on Hybrid & Ratbox IRCDs (EFnet)
+               to be Easier on the Eyes
+  * version: 1.0
+
+### chanfull.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Notifies the user when some channel limit is reached
+  * version: 2003011700
+
+### chansearch.pl
+  * modified: 2008-05-17 17:39:11
+  * description: searches for specific channels
+  * version: 20021019
+  * **comments:**
+    * web connect broken  2018-04-20
+
+### chansort.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Sort all channel and query windows
+  * version: 1.4
+
+### chops.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Simulates BitchX's /CHOPS and /NOPS commands.
+  * version: 20020223
+
+### crapbuster.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Removes CRAP or CLIENTCRAP messages from your buffer
+  * version: 2003020801
+
+### defaultchanmode.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Allows your client to automatically set desired chanmode upon a join to an empty channel.
+  * version: 1.1
+
+### dice.pl
+  * modified: 2008-05-17 17:39:09
+  * description: A Dice Simulator for Roleplaying in Channels or just for fun.
+  * version: 0.00.04
+
+### foreach_user.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Extends the /foreach command to have /foreach user 
+        (users in a channel).
+        Syntax: /foreach user [hostmask] command.
+  * version: 1.0
+
+### forward.pl
+  * modified: 2008-05-17 17:39:09
+  * description: forward incoming messages to another nick
+  * version: 2003071904
+
+### google.pl
+  * modified: 2008-05-17 17:39:09
+  * description: This script queries google.com and returns the results.
+  * version: 1.00
+  * **comments:**
+    * 2018-09-18
+    * broken
+
+### gpgvalidator.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Have gpg-based trusting features in your irssi client!
+  * version: 0.1.2
+
+### idletime.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Retrieves the idletime of any nick
+  * version: 20030208
+
+### idonkey.pl
+  * modified: 2008-05-17 17:39:11
+  * description: equips Irssi with an interface to mldonkey
+  * version: 2004051601
+  * **travisfail: LOAD**
+  * **comments:**
+    * interface to mldonkey broken
+
+### irssiq.pl
+  * modified: 2008-05-17 17:39:11
+  * description: integrates ICQ instant-messaging into irssi
+  * version: 2003231101
+  * **travisfail: LOAD,CRIT**
+  * **comments:**
+    * Net::vICQ.pm
+
+### leodict.pl
+  * modified: 2008-05-17 17:39:11
+  * description: translates via dict.leo.org
+  * version: 20040515
+
+### mood.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Keeps track of the channel mood
+  * version: 20031207
+
+### morse.pl
+  * modified: 2008-05-17 17:39:11
+  * description: turns your messages into morse or spelling code
+  * version: 2004021901
+
+### multipaste.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Helps pasting multiple lines to a channel
+  * version: 2003120617
+
+### nickmix_pasky.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Perturbates given nick (or just a word) in certain way.
+  * version: 1.2
+
+### noteserve.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Utilizes NoteServ to implement a buddylist
+  * version: 2002123101
+
+### ontv.pl
+  * modified: 2008-05-17 17:39:11
+  * description: turns irssi into a tv program guide
+  * version: 20050226
+  * **comments:**
+    * the site make other things 2018-04-21
+
+### openurl.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Stores URLs in a list and launches mail, web or ftp software
+  * version: 20030208
+
+### operit.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Perform certain action (invite/op/...) on request authenticated by the IRC operator status.
+  * version: 1.14
+
+### pelix.pl
+  * modified: 2008-05-17 17:39:11
+  * description: This script allows you flood shit.
+  * version: 0.3
+
+### poison.pl
+  * modified: 2008-05-17 17:39:09
+  * description: equips Irssi with an interface to giFT
+  * version: 2003020801
+
+### ppl.pl
+  * modified: 2008-05-17 17:39:09
+  * description: port of asmodean's /ppl command from skuld3
+  * version: 20020128
+
+### resize_split.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Resizes a split window when it is made active (see comments in script for details)
+  * version: 1
+
+### romaji.pl
+  * modified: 2008-05-17 17:39:11
+  * description: translates romaji to hiragana or katakana in text enclosed in ^R
+  * version: 1.0b3
+
+### rot13.pl
+  * modified: 2008-05-17 17:39:09
+  * description: ROT13 encoding and reverse :)
+  * version: 2003121202
+
+### schwaebisch.pl
+  * modified: 2008-05-17 17:39:09
+  * description: /schwäbisch - translates your messages from german to swabian
+  * version: 1.0.0
+
+### scrmable.pl
+  * modified: 2008-05-17 17:39:11
+  * description: wtires lkie tihs
+  * version: 1.01
+
+### seen.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Tell people when other people were online
+  * version: 1.8
+
+### smiley.pl
+  * modified: 2008-05-17 17:39:11
+  * description: Very useful smiley-flooder
+  * version: 0.69
+
+### spambot.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Oper script to kill Spam Bots.
+  * version: 1.2
+
+### tab_stop.pl
+  * modified: 2008-05-17 17:39:11
+  * description: This script replaces the evil inverted 'I' with a configurable number of whitespaces 
+  * version: 2002123102
+
+### target.pl
+  * modified: 2008-05-17 17:39:09
+  * description: advances IRC warfare to the next level ;)
+  * version: 2003020801
+
+### whos.pl
+  * modified: 2008-05-17 17:39:09
+  * description: This script allows you to view all users on a specific server.
+  * version: 1.00
+
+### xcmd.pl
+  * modified: 2008-05-17 17:39:11
+  * description: makes Undernet's X commands easier and faster to use
+  * version: 0.2
+
+### xlist.pl
+  * modified: 2008-05-17 17:39:09
+  * description: Better readable listing of channel names
+  * version: 1.00
+
+### autovoice.pl
+  * modified: 2008-05-22 01:47:56
+  * description: autovoice
+  * version: 0.05
+
+### thankop.pl
+  * modified: 2008-05-22 09:10:50
+  * description: Remembers the last person oping you on a channel
+  * version: 0.1.7
+
+### log2ansi.pl
+  * modified: 2008-05-22 13:14:17
+  * description: convert mirc color and irssi interal formatting to ansi colors, useful for log filtering
+  * version: 1.9
+  * **travisfail: LOAD,HDR**
+  * **comments:**
+    * run stand alone
+
+### ircsec.pl
+  * modified: 2008-05-25 13:44:01
+  * description: secures your conversation
+  * version: 2008051101
+  * **comments:**
+    * ? 2018-07-15
+
+### oops.pl
+  * modified: 2008-05-25 14:29:31
+  * description: turns 'ls' in the beginning of a sent line into the names or whois commands
+  * version: 20071209
+
+### elist.pl
+  * modified: 2008-05-25 14:42:28
+  * description: This script allow advanced parametrization of the /list command. Accepted parameters are -minusers <#users> and -maxusers <#users>. 
+  * version: 1.0
+
+### autowrap.pl
+  * modified: 2008-05-25 14:51:58
+  * description: Automatically wraps long sent messages into multiple shorter sent messages
+  * version: 2007031900
+
+### efnetorg.pl
+  * modified: 2008-05-25 14:59:13
+  * description: Print the real IP address of efnet.org clients when they join/part channels, and whois.
+  * version: 1.2
+
+### iraident.pl
+  * modified: 2008-05-25 15:05:46
+  * description: IrcNet.ru Auto Identify - changes nick and send identify command, then sets codepage
+  * version: 0.6.1
+
+### tordetect.pl
+  * modified: 2008-06-16 10:12:13
+  * description: This script will automatically detect people using the Tor anonymity network and append ".TOR" to their hostname, to make things like /ignore -time 3600 *!*@*.TOR possible (e.g. when your favourite channel gets flooded).
+  * version: 0.0.1
+
+### ircops.pl
+  * modified: 2008-06-16 10:46:07
+  * description: /IRCOPS - Display IrcOps in current channel
+  * version: 0.1
+
+### nickmix-c0ffee.pl
+  * modified: 2008-06-18 00:09:21
+  * description: Perturbates your nick, use /nickmix nick/len where len is the number of chars you want to keep from your orig nick. use /stopmix to stop. Always issue the commands in a window of the server you want to mix in.
+  * version: v0.1
+
+### l33tmusic.pl
+  * modified: 2008-09-04 21:12:26
+  * description: A script to show playing xmms song in channel or in a statusbar, and also control xmms. Be sure to read through the script to see all features.
+  * version: 2.01
+  * **travisfail: LOAD**
+  * **comments:**
+    * Can't locate Xmms.pm <- xmms <- x ubuntu ✔
+
+### complete_lastspoke.pl
+  * modified: 2008-12-07 19:07:31
+  * description: When using tab completion on an empty input buffer, complete to the nick of the person who spoke most recently.
+  * version: 2.1
+
+### mouse.pl
+  * modified: 2009-05-16 00:00:00
+  * description: control irssi using mouse clicks and gestures
+  * version: 1.0.0
+
+### rhythmbox.pl
+  * modified: 2009-06-16 23:11:03
+  * description: Rhythmbox now playing script
+  * version: 1.30
+
+### ignorsula.pl
+  * modified: 2009-07-26 16:00:03
+  * description: script to show ignored message in censored form
+  * version: 1.999999999543675475473856-FDIV-final
+
+### bitlbee_tab_completion.pl
+  * modified: 2009-08-11 00:00:00
+  * description: Intelligent Tab-completion for BitlBee commands.
+  * version: 1.3
+
+### mg.pl
+  * modified: 2009-08-13 21:43:12
+  * description: DCC MultiGet, for fetching from XDCC bots
+  * version: 20090813
+
+### Cirssi.pl
+  * modified: 2009-08-14 22:56:45
+  * description: Controls Audacious2 and MOCP from Irssi
+  * version: 2.0.0
 
