@@ -147,16 +147,15 @@
   modified: 2008-05-17 17:39:09
   name: accountname
   version: 1.0
-- authors: Stefan 'tommie' Tomanek
-  commands: bestoiber
-  contact: stefan@pico.ruhr.de
-  description: stoibers your messages
-  filename: bestoiber.pl
-  license: GPLv2
+- authors: Marcel Kossin
+  contact: mkossin@enumerator.org
+  description: A Dice Simulator for Roleplaying in Channels or just for fun.
+  filename: dice.pl
+  license: GNU GPL Version 2 or later
   modified: 2008-05-17 17:39:09
-  name: BeStoiber
-  url: ''
-  version: 2003020801
+  name: dice
+  url: 'http://www.enumerator.org/component/option,com_docman/task,view_category/Itemid,34/subcat,7/'
+  version: 0.00.04
 - authors: Simon 'corecode' Schubert
   comments:
     - 2018-12-23
@@ -169,25 +168,6 @@
   modified: 2008-05-17 17:39:11
   name: beepaway
   version: 2003011501
-- authors: Carl Fischer
-  commands: binary unbinary
-  contact: carl.fischer@netcourrier.com
-  description: 'adds /binary command that converts what you type into 2-base string representation, also decodes other peoples binary automatically'
-  filename: binary.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: binary
-  version: 1.2
-- authors: 'Daniel K. Gebhart, Marcus Rückert'
-  commands: bmi
-  contact: 'dkg@con-fuse.org, darix@irssi.org'
-  description: a simple body mass index calculator for depression ;)
-  filename: bmi.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:09
-  name: BMI Calculator
-  url: http://dkg.con-fuse.org/irssi/scripts/
-  version: 2002121801
 - authors: Daniel "dubkat" Reidy
   contact: dubkat@dubkat.org (www.dubkat.org)
   description: |-
@@ -201,15 +181,6 @@
   name: callerid
   url: http://scripts.irssi.org/
   version: 1.0
-- authors: Joern 'Wulf' Heissler
-  contact: wulf@wulf.eu.org
-  description: Notifies the user when some channel limit is reached
-  filename: chanfull.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:09
-  name: chanfull
-  url: ''
-  version: 2003011700
 - authors: Stefan 'tommie' Tomanek
   commands: chansearch
   comments:
@@ -225,35 +196,6 @@
   version: 20021019
   www:
     - http://www.ludd.luth.se/irc/bin/csearch.cgi
-- authors: Peder Stray
-  commands: chansort
-  contact: peder@ninja.no
-  description: Sort all channel and query windows
-  filename: chansort.pl
-  license: GPL
-  modified: 2008-05-17 17:39:09
-  name: chansort
-  url: http://ninja.no/irssi/chansort.pl
-  version: 1.4
-- authors: Jakub Jankowski
-  commands: chops nops
-  contact: shasta@atn.pl
-  description: Simulates BitchX's /CHOPS and /NOPS commands.
-  filename: chops.pl
-  license: GNU GPLv2 or later
-  modified: 2008-05-17 17:39:11
-  name: chops
-  url: http://irssi.atn.pl/
-  version: 20020223
-- authors: Stefan 'tommie' Tomanek
-  commands: crapbuster
-  contact: stefan@pico.ruhr.de
-  description: Removes CRAP or CLIENTCRAP messages from your buffer
-  filename: crapbuster.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:09
-  name: CRAPbuster
-  version: 2003020801
 - authors: Jakub Jankowski
   contact: shasta@atn.pl
   description: Allows your client to automatically set desired chanmode upon a join to an empty channel.
@@ -263,15 +205,6 @@
   name: Default Chanmode
   url: http://irssi.atn.pl/
   version: 1.1
-- authors: Marcel Kossin
-  contact: mkossin@enumerator.org
-  description: A Dice Simulator for Roleplaying in Channels or just for fun.
-  filename: dice.pl
-  license: GNU GPL Version 2 or later
-  modified: 2008-05-17 17:39:09
-  name: dice
-  url: 'http://www.enumerator.org/component/option,com_docman/task,view_category/Itemid,34/subcat,7/'
-  version: 0.00.04
 - authors: David Leadbeater
   contact: dgl@dgl.cx
   description: |-
@@ -5264,3 +5197,84 @@
   modules: Geography::Countries IP::Country::Fast
   name: fast_country
   version: 1.0.0
+- authors: Stefan 'tommie' Tomanek
+  commands: bestoiber
+  comments:
+    - check 2018-12-26
+  contact: stefan@pico.ruhr.de
+  description: stoibers your messages
+  filename: bestoiber.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:09
+  name: BeStoiber
+  url: ''
+  version: 2003020801
+- authors: Carl Fischer
+  commands: binary unbinary
+  comments:
+    - check 2018-12-26
+  contact: carl.fischer@netcourrier.com
+  description: 'adds /binary command that converts what you type into 2-base string representation, also decodes other peoples binary automatically'
+  filename: binary.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: binary
+  version: 1.2
+- authors: 'Daniel K. Gebhart, Marcus Rückert'
+  commands: bmi
+  comments:
+    - check 2018-12-26
+  contact: 'dkg@con-fuse.org, darix@irssi.org'
+  description: a simple body mass index calculator for depression ;)
+  filename: bmi.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:09
+  name: BMI Calculator
+  url: http://dkg.con-fuse.org/irssi/scripts/
+  version: 2002121801
+- authors: Joern 'Wulf' Heissler
+  comments:
+    - check 2018-12-26
+  contact: wulf@wulf.eu.org
+  description: Notifies the user when some channel limit is reached
+  filename: chanfull.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:09
+  name: chanfull
+  url: ''
+  version: 2003011700
+- authors: Peder Stray
+  commands: chansort
+  comments:
+    - check 2018-12-26
+  contact: peder@ninja.no
+  description: Sort all channel and query windows
+  filename: chansort.pl
+  license: GPL
+  modified: 2008-05-17 17:39:09
+  name: chansort
+  url: http://ninja.no/irssi/chansort.pl
+  version: 1.4
+- authors: Jakub Jankowski
+  commands: chops nops
+  comments:
+    - check 2018-12-26
+  contact: shasta@atn.pl
+  description: Simulates BitchX's /CHOPS and /NOPS commands.
+  filename: chops.pl
+  license: GNU GPLv2 or later
+  modified: 2008-05-17 17:39:11
+  name: chops
+  url: http://irssi.atn.pl/
+  version: 20020223
+- authors: Stefan 'tommie' Tomanek
+  commands: crapbuster
+  comments:
+    - check 2018-12-26
+  contact: stefan@pico.ruhr.de
+  description: Removes CRAP or CLIENTCRAP messages from your buffer
+  filename: crapbuster.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:09
+  name: CRAPbuster
+  version: 2003020801

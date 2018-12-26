@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2010 and not checket: 76
+  * older as 2010 and not checket: 69
   * problem with travis: 16
-  * comments: 121
+  * comments: 128
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -95,10 +95,10 @@
   * description: Instead of displaying semi-raw data, a /whois now gives a tidy accountname on Asuka/lain servers (if applicable).
   * version: 1.0
 
-### bestoiber.pl
+### dice.pl
   * modified: 2008-05-17 17:39:09
-  * description: stoibers your messages
-  * version: 2003020801
+  * description: A Dice Simulator for Roleplaying in Channels or just for fun.
+  * version: 0.00.04
 
 ### beepaway.pl
   * modified: 2008-05-17 17:39:11
@@ -109,16 +109,6 @@
     * @corecode
     * pull #567
 
-### binary.pl
-  * modified: 2008-05-17 17:39:11
-  * description: adds /binary command that converts what you type into 2-base string representation, also decodes other peoples binary automatically
-  * version: 1.2
-
-### bmi.pl
-  * modified: 2008-05-17 17:39:09
-  * description: a simple body mass index calculator for depression ;)
-  * version: 2002121801
-
 ### callerid.pl
   * modified: 2008-05-17 17:39:11
   * description: Reformats CallerID (+g) Messages
@@ -127,11 +117,6 @@
                to be Easier on the Eyes
   * version: 1.0
 
-### chanfull.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Notifies the user when some channel limit is reached
-  * version: 2003011700
-
 ### chansearch.pl
   * modified: 2008-05-17 17:39:11
   * description: searches for specific channels
@@ -139,30 +124,10 @@
   * **comments:**
     * web connect broken  2018-04-20
 
-### chansort.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Sort all channel and query windows
-  * version: 1.4
-
-### chops.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Simulates BitchX's /CHOPS and /NOPS commands.
-  * version: 20020223
-
-### crapbuster.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Removes CRAP or CLIENTCRAP messages from your buffer
-  * version: 2003020801
-
 ### defaultchanmode.pl
   * modified: 2008-05-17 17:39:11
   * description: Allows your client to automatically set desired chanmode upon a join to an empty channel.
   * version: 1.1
-
-### dice.pl
-  * modified: 2008-05-17 17:39:09
-  * description: A Dice Simulator for Roleplaying in Channels or just for fun.
-  * version: 0.00.04
 
 ### foreach_user.pl
   * modified: 2008-05-17 17:39:11
