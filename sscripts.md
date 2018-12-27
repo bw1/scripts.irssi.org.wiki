@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2010 and not checket: 69
+  * older as 2010 and not checket: 66
   * problem with travis: 16
-  * comments: 128
+  * comments: 132
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -94,11 +94,13 @@
   * modified: 2008-05-17 17:39:09
   * description: Instead of displaying semi-raw data, a /whois now gives a tidy accountname on Asuka/lain servers (if applicable).
   * version: 1.0
+  * **comments:**
+    * ? 2018-12-26
 
-### dice.pl
+### forward.pl
   * modified: 2008-05-17 17:39:09
-  * description: A Dice Simulator for Roleplaying in Channels or just for fun.
-  * version: 0.00.04
+  * description: forward incoming messages to another nick
+  * version: 2003071904
 
 ### beepaway.pl
   * modified: 2008-05-17 17:39:11
@@ -123,23 +125,6 @@
   * version: 20021019
   * **comments:**
     * web connect broken  2018-04-20
-
-### defaultchanmode.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Allows your client to automatically set desired chanmode upon a join to an empty channel.
-  * version: 1.1
-
-### foreach_user.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Extends the /foreach command to have /foreach user 
-        (users in a channel).
-        Syntax: /foreach user [hostmask] command.
-  * version: 1.0
-
-### forward.pl
-  * modified: 2008-05-17 17:39:09
-  * description: forward incoming messages to another nick
-  * version: 2003071904
 
 ### google.pl
   * modified: 2008-05-17 17:39:09

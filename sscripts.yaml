@@ -140,6 +140,8 @@
   url: http://shakti.tky.hut.fi/stuff.xml#irssi
   version: 1.01
 - authors: Chris 'raz' Hoogenboezem
+  comments:
+    - '? 2018-12-26'
   contact: chrish@carrier6.com
   description: 'Instead of displaying semi-raw data, a /whois now gives a tidy accountname on Asuka/lain servers (if applicable).'
   filename: accountname.pl
@@ -147,15 +149,16 @@
   modified: 2008-05-17 17:39:09
   name: accountname
   version: 1.0
-- authors: Marcel Kossin
-  contact: mkossin@enumerator.org
-  description: A Dice Simulator for Roleplaying in Channels or just for fun.
-  filename: dice.pl
-  license: GNU GPL Version 2 or later
+- authors: Stefan 'tommie' Tomanek
+  commands: forward
+  contact: stefan@pico.ruhr.de
+  description: forward incoming messages to another nick
+  filename: forward.pl
+  license: GPLv2
   modified: 2008-05-17 17:39:09
-  name: dice
-  url: 'http://www.enumerator.org/component/option,com_docman/task,view_category/Itemid,34/subcat,7/'
-  version: 0.00.04
+  name: Forward
+  url: http://irssi.org/scripts/
+  version: 2003071904
 - authors: Simon 'corecode' Schubert
   comments:
     - 2018-12-23
@@ -196,37 +199,6 @@
   version: 20021019
   www:
     - http://www.ludd.luth.se/irc/bin/csearch.cgi
-- authors: Jakub Jankowski
-  contact: shasta@atn.pl
-  description: Allows your client to automatically set desired chanmode upon a join to an empty channel.
-  filename: defaultchanmode.pl
-  license: GNU GPLv2 or later
-  modified: 2008-05-17 17:39:11
-  name: Default Chanmode
-  url: http://irssi.atn.pl/
-  version: 1.1
-- authors: David Leadbeater
-  contact: dgl@dgl.cx
-  description: |-
-    Extends the /foreach command to have /foreach user 
-            (users in a channel).
-            Syntax: /foreach user [hostmask] command.
-  filename: foreach_user.pl
-  license: GNU GPLv2 or later
-  modified: 2008-05-17 17:39:11
-  name: foreach user
-  url: http://irssi.dgl.cx/
-  version: 1.0
-- authors: Stefan 'tommie' Tomanek
-  commands: forward
-  contact: stefan@pico.ruhr.de
-  description: forward incoming messages to another nick
-  filename: forward.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:09
-  name: Forward
-  url: http://irssi.org/scripts/
-  version: 2003071904
 - authors: Oddbjørn Kvalsund
   commands: google
   comments:
@@ -5278,3 +5250,39 @@
   modified: 2008-05-17 17:39:09
   name: CRAPbuster
   version: 2003020801
+- authors: Jakub Jankowski
+  comments:
+    - check 2018-12-26
+  contact: shasta@atn.pl
+  description: Allows your client to automatically set desired chanmode upon a join to an empty channel.
+  filename: defaultchanmode.pl
+  license: GNU GPLv2 or later
+  modified: 2008-05-17 17:39:11
+  name: Default Chanmode
+  url: http://irssi.atn.pl/
+  version: 1.1
+- authors: Marcel Kossin
+  comments:
+    - check 2018-12-26
+  contact: mkossin@enumerator.org
+  description: A Dice Simulator for Roleplaying in Channels or just for fun.
+  filename: dice.pl
+  license: GNU GPL Version 2 or later
+  modified: 2008-05-17 17:39:09
+  name: dice
+  url: 'http://www.enumerator.org/component/option,com_docman/task,view_category/Itemid,34/subcat,7/'
+  version: 0.00.04
+- authors: David Leadbeater
+  comments:
+    - check 2018-12-26
+  contact: dgl@dgl.cx
+  description: |-
+    Extends the /foreach command to have /foreach user 
+            (users in a channel).
+            Syntax: /foreach user [hostmask] command.
+  filename: foreach_user.pl
+  license: GNU GPLv2 or later
+  modified: 2008-05-17 17:39:11
+  name: foreach user
+  url: http://irssi.dgl.cx/
+  version: 1.0
