@@ -1,9 +1,18 @@
 ## Statistic
   * Scripts: 524
-  * older as 2010 and not checket: 66
+  * older as 2010 and not checket: 65
   * problem with travis: 16
-  * comments: 132
+  * comments: 135
 ## Liste
+### dns.pl
+  * modified: 2002-03-04 22:47:00
+  * description: /DNS <nick>|<host>|<ip> ...
+  * version: 2.1.1
+  * **comments:**
+    * bug no ipv6
+    * by wMw freenode#irssi
+    * 2018-12-31
+
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
   * description: /sana command, translates english-finnish-english.
@@ -97,10 +106,13 @@
   * **comments:**
     * ? 2018-12-26
 
-### forward.pl
+### google.pl
   * modified: 2008-05-17 17:39:09
-  * description: forward incoming messages to another nick
-  * version: 2003071904
+  * description: This script queries google.com and returns the results.
+  * version: 1.00
+  * **comments:**
+    * 2018-09-18
+    * broken
 
 ### beepaway.pl
   * modified: 2008-05-17 17:39:11
@@ -126,18 +138,13 @@
   * **comments:**
     * web connect broken  2018-04-20
 
-### google.pl
-  * modified: 2008-05-17 17:39:09
-  * description: This script queries google.com and returns the results.
-  * version: 1.00
-  * **comments:**
-    * 2018-09-18
-    * broken
-
 ### gpgvalidator.pl
   * modified: 2008-05-17 17:39:11
   * description: Have gpg-based trusting features in your irssi client!
   * version: 0.1.2
+  * **comments:**
+    * 2018-12-31
+    * pull #568
 
 ### idletime.pl
   * modified: 2008-05-17 17:39:11
@@ -169,11 +176,6 @@
   * modified: 2008-05-17 17:39:11
   * description: Keeps track of the channel mood
   * version: 20031207
-
-### morse.pl
-  * modified: 2008-05-17 17:39:11
-  * description: turns your messages into morse or spelling code
-  * version: 2004021901
 
 ### multipaste.pl
   * modified: 2008-05-17 17:39:11
