@@ -232,16 +232,6 @@
   url: http://www.freaknet.org/~pallotron
   version: 0.1.2
 - authors: Stefan 'tommie' Tomanek
-  commands: idle
-  contact: stefan@pico.ruhr.de
-  description: Retrieves the idletime of any nick
-  filename: idletime.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: idletime
-  url: ''
-  version: 20030208
-- authors: Stefan 'tommie' Tomanek
   comments:
     - interface to mldonkey broken
   contact: stefan@pico.ruhr.de
@@ -260,6 +250,7 @@
 - authors: Stefan 'tommie' Tomanek
   comments:
     - Net::vICQ.pm
+    - https://github.com/gonzoua/vicq
   contact: stefan@pico.ruhr.de
   description: integrates ICQ instant-messaging into irssi
   filename: irssiq.pl
@@ -271,6 +262,9 @@
   version: 2003231101
 - authors: Stefan 'tommie' Tomanek
   commands: leodict
+  comments:
+    - 2018-12-31
+    - BUG
   contact: stefan@pico.ruhr.de
   description: translates via dict.leo.org
   filename: leodict.pl
@@ -283,6 +277,9 @@
   www:
     - http://dict.leo.org/?search=hallo&relink=off
 - authors: Stefan 'tommie' Tomanek
+  comments:
+    - 2019-01-05
+    - 'pull #570'
   contact: stefan@pico.ruhr.de
   description: Keeps track of the channel mood
   filename: mood.pl
@@ -291,26 +288,9 @@
   name: Mood
   version: 20031207
 - authors: Stefan 'tommie' Tomanek
-  commands: multipaste
-  contact: stefan@pico.ruhr.de
-  description: Helps pasting multiple lines to a channel
-  filename: multipaste.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: multipaste
-  url: ''
-  version: 2003120617
-- authors: Petr Baudis
-  commands: nickmix
-  contact: pasky@ji.cz
-  description: Perturbates given nick (or just a word) in certain way.
-  filename: nickmix_pasky.pl
-  license: 'GPLv2, not later'
-  modified: 2008-05-17 17:39:09
-  name: nickmix
-  url: http://pasky.ji.cz/~pasky/dev/irssi/
-  version: 1.2
-- authors: Stefan 'tommie' Tomanek
+  comments:
+    - 2019-01-05
+    - ircd und service!?
   contact: stefan@pico.ruhr.de
   description: Utilizes NoteServ to implement a buddylist
   filename: noteserve.pl
@@ -334,18 +314,11 @@
     - http://www.tvmovie.de/tv-programm/jetzt.html?nocache=true
     - http://www.tvmovie.de/tv-programm/gleich.html?nocache=true
     - http://www.tvmovie.de/tv-programm/2015.html
-- authors: Stefan 'tommie' Tomanek
-  commands: openurl
-  contact: stefan@pico.ruhr.de
-  description: 'Stores URLs in a list and launches mail, web or ftp software'
-  filename: openurl.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: OpenURL
-  url: http://scripts.irssi.org
-  version: 20030208
 - authors: Petr Baudis
   commands: operit
+  comments:
+    - 2019-01-06
+    - row 198 nick*
   contact: pasky@ucw.cz
   description: Perform certain action (invite/op/...) on request authenticated by the IRC operator status.
   filename: operit.pl
@@ -5295,3 +5268,52 @@
   modified: 2008-05-17 17:39:11
   name: morse
   version: 2004021901
+- authors: Stefan 'tommie' Tomanek
+  commands: idle
+  comments:
+    - check 2018-12-31
+  contact: stefan@pico.ruhr.de
+  description: Retrieves the idletime of any nick
+  filename: idletime.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: idletime
+  url: ''
+  version: 20030208
+- authors: Stefan 'tommie' Tomanek
+  commands: multipaste
+  comments:
+    - check 2019-01-05
+  contact: stefan@pico.ruhr.de
+  description: Helps pasting multiple lines to a channel
+  filename: multipaste.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: multipaste
+  url: ''
+  version: 2003120617
+- authors: Petr Baudis
+  commands: nickmix
+  comments:
+    - '@pasky'
+    - check 2019-01-05
+  contact: pasky@ji.cz
+  description: Perturbates given nick (or just a word) in certain way.
+  filename: nickmix_pasky.pl
+  license: 'GPLv2, not later'
+  modified: 2008-05-17 17:39:09
+  name: nickmix
+  url: http://pasky.ji.cz/~pasky/dev/irssi/
+  version: 1.2
+- authors: Stefan 'tommie' Tomanek
+  commands: openurl
+  comments:
+    - check 2019-01-06
+  contact: stefan@pico.ruhr.de
+  description: 'Stores URLs in a list and launches mail, web or ftp software'
+  filename: openurl.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: OpenURL
+  url: http://scripts.irssi.org
+  version: 20030208

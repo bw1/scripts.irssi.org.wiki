@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2010 and not checket: 65
+  * older as 2010 and not checket: 61
   * problem with travis: 16
-  * comments: 135
+  * comments: 143
 ## Liste
 ### dns.pl
   * modified: 2002-03-04 22:47:00
@@ -146,11 +146,6 @@
     * 2018-12-31
     * pull #568
 
-### idletime.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Retrieves the idletime of any nick
-  * version: 20030208
-
 ### idonkey.pl
   * modified: 2008-05-17 17:39:11
   * description: equips Irssi with an interface to mldonkey
@@ -166,31 +161,31 @@
   * **travisfail: LOAD,CRIT**
   * **comments:**
     * Net::vICQ.pm
+    * https://github.com/gonzoua/vicq
 
 ### leodict.pl
   * modified: 2008-05-17 17:39:11
   * description: translates via dict.leo.org
   * version: 20040515
+  * **comments:**
+    * 2018-12-31
+    * BUG
 
 ### mood.pl
   * modified: 2008-05-17 17:39:11
   * description: Keeps track of the channel mood
   * version: 20031207
-
-### multipaste.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Helps pasting multiple lines to a channel
-  * version: 2003120617
-
-### nickmix_pasky.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Perturbates given nick (or just a word) in certain way.
-  * version: 1.2
+  * **comments:**
+    * 2019-01-05
+    * pull #570
 
 ### noteserve.pl
   * modified: 2008-05-17 17:39:11
   * description: Utilizes NoteServ to implement a buddylist
   * version: 2002123101
+  * **comments:**
+    * 2019-01-05
+    * ircd und service!?
 
 ### ontv.pl
   * modified: 2008-05-17 17:39:11
@@ -199,15 +194,13 @@
   * **comments:**
     * the site make other things 2018-04-21
 
-### openurl.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Stores URLs in a list and launches mail, web or ftp software
-  * version: 20030208
-
 ### operit.pl
   * modified: 2008-05-17 17:39:09
   * description: Perform certain action (invite/op/...) on request authenticated by the IRC operator status.
   * version: 1.14
+  * **comments:**
+    * 2019-01-06
+    * row 198 nick*
 
 ### pelix.pl
   * modified: 2008-05-17 17:39:11
