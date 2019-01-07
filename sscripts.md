@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2010 and not checket: 61
+  * older as 2010 and not checket: 55
   * problem with travis: 16
-  * comments: 143
+  * comments: 147
 ## Liste
 ### dns.pl
   * modified: 2002-03-04 22:47:00
@@ -114,15 +114,6 @@
     * 2018-09-18
     * broken
 
-### beepaway.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Only beep when you are away
-  * version: 2003011501
-  * **comments:**
-    * 2018-12-23
-    * @corecode
-    * pull #567
-
 ### callerid.pl
   * modified: 2008-05-17 17:39:11
   * description: Reformats CallerID (+g) Messages
@@ -137,14 +128,6 @@
   * version: 20021019
   * **comments:**
     * web connect broken  2018-04-20
-
-### gpgvalidator.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Have gpg-based trusting features in your irssi client!
-  * version: 0.1.2
-  * **comments:**
-    * 2018-12-31
-    * pull #568
 
 ### idonkey.pl
   * modified: 2008-05-17 17:39:11
@@ -202,25 +185,13 @@
     * 2019-01-06
     * row 198 nick*
 
-### pelix.pl
-  * modified: 2008-05-17 17:39:11
-  * description: This script allows you flood shit.
-  * version: 0.3
-
 ### poison.pl
   * modified: 2008-05-17 17:39:09
   * description: equips Irssi with an interface to giFT
   * version: 2003020801
-
-### ppl.pl
-  * modified: 2008-05-17 17:39:09
-  * description: port of asmodean's /ppl command from skuld3
-  * version: 20020128
-
-### resize_split.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Resizes a split window when it is made active (see comments in script for details)
-  * version: 1
+  * **comments:**
+    * 2019-01-06
+    * old website http://gift.sourceforge.net/ is offline
 
 ### romaji.pl
   * modified: 2008-05-17 17:39:11
@@ -291,14 +262,6 @@
   * modified: 2008-05-22 09:10:50
   * description: Remembers the last person oping you on a channel
   * version: 0.1.7
-
-### log2ansi.pl
-  * modified: 2008-05-22 13:14:17
-  * description: convert mirc color and irssi interal formatting to ansi colors, useful for log filtering
-  * version: 1.9
-  * **travisfail: LOAD,HDR**
-  * **comments:**
-    * run stand alone
 
 ### ircsec.pl
   * modified: 2008-05-25 13:44:01

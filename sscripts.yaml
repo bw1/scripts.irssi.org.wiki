@@ -178,18 +178,6 @@
   version: 1.00
   www:
     - http://www.google.com/search?hl=en&q=test
-- authors: Simon 'corecode' Schubert
-  comments:
-    - 2018-12-23
-    - '@corecode'
-    - 'pull #567'
-  contact: corecode@corecode.ath.cx
-  description: Only beep when you are away
-  filename: beepaway.pl
-  license: BSD
-  modified: 2008-05-17 17:39:11
-  name: beepaway
-  version: 2003011501
 - authors: Daniel "dubkat" Reidy
   contact: dubkat@dubkat.org (www.dubkat.org)
   description: |-
@@ -218,19 +206,6 @@
   version: 20021019
   www:
     - http://www.ludd.luth.se/irc/bin/csearch.cgi
-- authors: 'original idea by valvoline, irssi porting by pallotron'
-  commands: about erasepass greets manual setpass validate verify
-  comments:
-    - 2018-12-31
-    - 'pull #568'
-  contact: pallotron@freaknet.org
-  description: Have gpg-based trusting features in your irssi client!
-  filename: gpgvalidator.pl
-  license: GPL v2
-  modified: 2008-05-17 17:39:11
-  name: gpgvalidator v. 0.1.2
-  url: http://www.freaknet.org/~pallotron
-  version: 0.1.2
 - authors: Stefan 'tommie' Tomanek
   comments:
     - interface to mldonkey broken
@@ -327,17 +302,11 @@
   name: operit
   url: http://pasky.ji.cz/~pasky/dev/irssi/
   version: 1.14
-- authors: Mankeli
-  commands: pelix
-  contact: mankeli@einari.org
-  description: This script allows you flood shit.
-  filename: pelix.pl
-  license: GNU/GPL
-  modified: 2008-05-17 17:39:11
-  name: '#pelix Helpers'
-  version: 0.3
 - authors: Stefan 'tommie' Tomanek
   commands: poison
+  comments:
+    - 2019-01-06
+    - old website http://gift.sourceforge.net/ is offline
   contact: stefan@pico.ruhr.de
   description: equips Irssi with an interface to giFT
   filename: poison.pl
@@ -345,25 +314,6 @@
   modified: 2008-05-17 17:39:09
   name: Poison
   version: 2003020801
-- authors: "Maciek Freudenheim, Marco d'Itri"
-  commands: ppl
-  contact: 'fahren@bochnia.pl, md@linux.it'
-  description: port of asmodean's /ppl command from skuld3
-  filename: ppl.pl
-  license: GPL v2
-  modified: 2008-05-17 17:39:09
-  name: ppl
-  url: http://www.linux.it/~md/irssi/
-  version: 20020128
-- authors: David Leadbeater
-  contact: dgl@dgl.cx
-  description: Resizes a split window when it is made active (see comments in script for details)
-  filename: resize_split.pl
-  license: GNU GPLv2 or later
-  modified: 2008-05-17 17:39:11
-  name: resize_split
-  url: http://irssi.dgl.cx/
-  version: 1
 - authors: Victor Ivanov
   commands: romaji
   contact: v0rbiz@yahoo.com
@@ -491,18 +441,6 @@
   name: thankop
   url: https://bc-bd.org/svn/repos/irssi/trunk/
   version: 0.1.7
-- authors: Peder Stray
-  comments:
-    - run stand alone
-  contact: peder@ninja.no
-  description: 'convert mirc color and irssi interal formatting to ansi colors, useful for log filtering'
-  filename: log2ansi.pl
-  license: GPL
-  modified: 2008-05-22 13:14:17
-  name: log2ansi
-  travisfail: 'LOAD,HDR'
-  url: http://ninja.no/irssi/log2ansi
-  version: 1.9
 - authors: Stefan 'tommie' Tomanek
   commands: ircsec
   comments:
@@ -665,6 +603,18 @@
   name: Consolidate Irssi Player
   url: http://bazaar.launchpad.net/~compengi/%2Bjunk/Cirssi/annotate/head%3A/Cirssi.pl
   version: 2.0.0
+- authors: Peder Stray
+  comments:
+    - run stand alone
+  contact: peder@ninja.no
+  description: 'convert mirc color and irssi interal formatting to ansi colors, useful for log filtering'
+  filename: log2ansi.pl
+  license: GPL
+  modified: 2010-02-13 13:59:47
+  name: log2ansi
+  travisfail: 'LOAD,HDR'
+  url: http://ninja.no/irssi/log2ansi
+  version: 1.9
 - authors: Tijmen "timing" Ruizendaal
   contact: tijmen.ruizendaal@gmail.com
   description: Replace Irssi's timestamps with those sent by BitlBee
@@ -2628,16 +2578,6 @@
   name: hilightcmd
   url: https://github.com/ramnes/hilightcmd
   version: 0.1
-- authors: Larry "Vizzie" Daffner
-  commands: autoaway
-  contact: vizzie@airmail.net
-  description: Automatically goes  away after defined inactivity
-  filename: autoaway.pl
-  license: BSD
-  modified: 2016-04-26 17:34:00
-  name: Automagic away setting
-  url: http://www.flamingpackets.net/~vizzie/irssi/
-  version: 0.4
 - authors: Matthew Sytsma
   contact: spiderpigy@yahoo.com
   description: Filters quit/part/join/nick notices based on time since last message. (Similar to weechat's smartfilter).
@@ -5040,6 +4980,16 @@
   name: server_time
   url: https://github.com/itsjohncs/irssi-server-time
   version: 1.0
+- authors: Larry "Vizzie" Daffner
+  commands: autoaway
+  contact: vizzie@airmail.net
+  description: Automatically goes  away after defined inactivity
+  filename: autoaway.pl
+  license: BSD
+  modified: 2018-12-02 10:47:21
+  name: Automagic away setting
+  url: http://www.flamingpackets.net/~vizzie/irssi/
+  version: 0.5
 - authors: ferret
   commands: logtail logview
   comments:
@@ -5128,6 +5078,18 @@
   modules: Geography::Countries IP::Country::Fast
   name: fast_country
   version: 1.0.0
+- authors: Simon 'corecode' Schubert
+  comments:
+    - 2018-12-23
+    - '@corecode'
+    - 'pull #567'
+  contact: corecode@corecode.ath.cx
+  description: Only beep when you are away
+  filename: beepaway.pl
+  license: BSD
+  modified: 2018-12-23 22:07:33
+  name: beepaway
+  version: 2018122301
 - authors: Stefan 'tommie' Tomanek
   commands: bestoiber
   comments:
@@ -5280,6 +5242,19 @@
   name: idletime
   url: ''
   version: 20030208
+- authors: 'original idea by valvoline, irssi porting by pallotron'
+  commands: about erasepass greets manual setpass validate verify
+  comments:
+    - 2018-12-31
+    - 'pull #568'
+  contact: pallotron@freaknet.org
+  description: Have gpg-based trusting features in your irssi client!
+  filename: gpgvalidator.pl
+  license: GPL v2
+  modified: 2018-12-31 13:43:04
+  name: gpgvalidator v. 0.1.3
+  url: http://www.freaknet.org/~pallotron
+  version: 0.1.3
 - authors: Stefan 'tommie' Tomanek
   commands: multipaste
   comments:
@@ -5317,3 +5292,37 @@
   name: OpenURL
   url: http://scripts.irssi.org
   version: 20030208
+- authors: Mankeli
+  commands: pelix
+  comments:
+    - check 2019-01-06
+  contact: mankeli@einari.org
+  description: This script allows you flood shit.
+  filename: pelix.pl
+  license: GNU/GPL
+  modified: 2008-05-17 17:39:11
+  name: '#pelix Helpers'
+  version: 0.3
+- authors: "Maciek Freudenheim, Marco d'Itri"
+  commands: ppl
+  comments:
+    - check 2019-01-06
+  contact: 'fahren@bochnia.pl, md@linux.it'
+  description: port of asmodean's /ppl command from skuld3
+  filename: ppl.pl
+  license: GPL v2
+  modified: 2008-05-17 17:39:09
+  name: ppl
+  url: http://www.linux.it/~md/irssi/
+  version: 20020128
+- authors: David Leadbeater
+  comments:
+    - check 2019-01-06
+  contact: dgl@dgl.cx
+  description: Resizes a split window when it is made active (see comments in script for details)
+  filename: resize_split.pl
+  license: GNU GPLv2 or later
+  modified: 2008-05-17 17:39:11
+  name: resize_split
+  url: http://irssi.dgl.cx/
+  version: 1
