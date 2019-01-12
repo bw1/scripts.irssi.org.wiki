@@ -314,27 +314,11 @@
   modified: 2008-05-17 17:39:09
   name: Poison
   version: 2003020801
-- authors: Victor Ivanov
-  commands: romaji
-  contact: v0rbiz@yahoo.com
-  description: translates romaji to hiragana or katakana in text enclosed in ^R
-  filename: romaji.pl
-  license: BSD 2-clause
-  modified: 2008-05-17 17:39:11
-  name: romaji
-  url: http://irssi.org/scripts/
-  version: 1.0b3
-- authors: Mariusz 'Craig' Ciesla
-  commands: rot13 unrot13
-  contact: craig@fish.mac.edu.pl
-  description: ROT13 encoding and reverse :)
-  filename: rot13.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:09
-  name: rot13
-  version: 2003121202
 - authors: Robert Scheck
   commands: schwäbisch
+  comments:
+    - 2019-01-07
+    - 'pull #571'
   contact: irssi@robert-scheck.de
   description: '/schwäbisch - translates your messages from german to swabian'
   filename: schwaebisch.pl
@@ -343,61 +327,11 @@
   name: Schwaebisch
   url: http://ftp.robert-scheck.de/linux/irssi/scripts/
   version: 1.0.0
-- authors: 'jwz, irssified by Mikachu'
-  commands: scrmable
-  contact: Mikachu @ freenode
-  description: wtires lkie tihs
-  filename: scrmable.pl
-  license: as is
-  modified: 2008-05-17 17:39:11
-  name: scrmable
-  version: 1.01
-- authors: Marcin 'Qrczak' Kowalczyk
-  commands: forget listen say_seen seen
-  contact: qrczak@knm.org.pl
-  description: Tell people when other people were online
-  filename: seen.pl
-  license: GPL
-  modified: 2008-05-17 17:39:11
-  name: Seen
-  url: http://qrnik.knm.org.pl/~qrczak/irssi/seen.pl
-  version: 1.8
-- authors: Jonne Piittinen
-  commands: smiley
-  contact: jip@loota.org
-  description: Very useful smiley-flooder
-  filename: smiley.pl
-  license: Public Domain
-  modified: 2008-05-17 17:39:11
-  name: Smiley
-  version: 0.69
-- authors: Daemon @ ircd.foxchat.net
-  description: Oper script to kill Spam Bots.
-  filename: spambot.pl
-  license: Public Domain
-  modified: 2008-05-17 17:39:09
-  name: Spam Bot Killer
-  version: 1.2
-- authors: Stefan 'tommie' Tomanek
-  contact: stefan@pico.ruhr.de
-  description: "This script replaces the evil inverted 'I' with a configurable number of whitespaces "
-  filename: tab_stop.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: tab_stop
-  version: 2002123102
-- authors: Stefan 'tommie' Tomanek
-  commands: target
-  contact: stefan@pico.ruhr.de
-  description: advances IRC warfare to the next level ;)
-  filename: target.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:09
-  name: Target
-  url: http://scripts.irssi.org
-  version: 2003020801
 - authors: Erik Fears
   commands: whos
+  comments:
+    - 2019-01-09
+    - m/$parameter/
   contact: strtok@softhome.net
   description: This script allows you to view all users on a specific server.
   filename: whos.pl
@@ -5326,3 +5260,91 @@
   name: resize_split
   url: http://irssi.dgl.cx/
   version: 1
+- authors: Victor Ivanov
+  commands: romaji
+  comments:
+    - check 2019-01-07
+  contact: v0rbiz@yahoo.com
+  description: translates romaji to hiragana or katakana in text enclosed in ^R
+  filename: romaji.pl
+  license: BSD 2-clause
+  modified: 2008-05-17 17:39:11
+  name: romaji
+  url: http://irssi.org/scripts/
+  version: 1.0b3
+- authors: Mariusz 'Craig' Ciesla
+  commands: rot13 unrot13
+  comments:
+    - check 2019-01-07
+  contact: craig@fish.mac.edu.pl
+  description: ROT13 encoding and reverse :)
+  filename: rot13.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:09
+  name: rot13
+  version: 2003121202
+- authors: 'jwz, irssified by Mikachu'
+  commands: scrmable
+  comments:
+    - check 2019-01-07
+  contact: Mikachu @ freenode
+  description: wtires lkie tihs
+  filename: scrmable.pl
+  license: as is
+  modified: 2008-05-17 17:39:11
+  name: scrmable
+  version: 1.01
+- authors: Marcin 'Qrczak' Kowalczyk
+  commands: forget listen say_seen seen
+  comments:
+    - check 2019-01-08
+  contact: qrczak@knm.org.pl
+  description: Tell people when other people were online
+  filename: seen.pl
+  license: GPL
+  modified: 2008-05-17 17:39:11
+  name: Seen
+  url: http://qrnik.knm.org.pl/~qrczak/irssi/seen.pl
+  version: 1.8
+- authors: Jonne Piittinen
+  commands: smiley
+  comments:
+    - check 2019-01-08
+  contact: jip@loota.org
+  description: Very useful smiley-flooder
+  filename: smiley.pl
+  license: Public Domain
+  modified: 2008-05-17 17:39:11
+  name: Smiley
+  version: 0.69
+- authors: Daemon @ ircd.foxchat.net
+  comments:
+    - check 2019-01-08
+  description: Oper script to kill Spam Bots.
+  filename: spambot.pl
+  license: Public Domain
+  modified: 2008-05-17 17:39:09
+  name: Spam Bot Killer
+  version: 1.2
+- authors: Stefan 'tommie' Tomanek
+  comments:
+    - check 2019-01-08
+  contact: stefan@pico.ruhr.de
+  description: "This script replaces the evil inverted 'I' with a configurable number of whitespaces "
+  filename: tab_stop.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: tab_stop
+  version: 2002123102
+- authors: Stefan 'tommie' Tomanek
+  commands: target
+  comments:
+    - check 2019-01-08
+  contact: stefan@pico.ruhr.de
+  description: advances IRC warfare to the next level ;)
+  filename: target.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:09
+  name: Target
+  url: http://scripts.irssi.org
+  version: 2003020801

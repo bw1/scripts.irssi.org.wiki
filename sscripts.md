@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2010 and not checket: 55
+  * older as 2010 and not checket: 47
   * problem with travis: 16
-  * comments: 147
+  * comments: 157
 ## Liste
 ### dns.pl
   * modified: 2002-03-04 22:47:00
@@ -193,55 +193,21 @@
     * 2019-01-06
     * old website http://gift.sourceforge.net/ is offline
 
-### romaji.pl
-  * modified: 2008-05-17 17:39:11
-  * description: translates romaji to hiragana or katakana in text enclosed in ^R
-  * version: 1.0b3
-
-### rot13.pl
-  * modified: 2008-05-17 17:39:09
-  * description: ROT13 encoding and reverse :)
-  * version: 2003121202
-
 ### schwaebisch.pl
   * modified: 2008-05-17 17:39:09
   * description: /schwäbisch - translates your messages from german to swabian
   * version: 1.0.0
-
-### scrmable.pl
-  * modified: 2008-05-17 17:39:11
-  * description: wtires lkie tihs
-  * version: 1.01
-
-### seen.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Tell people when other people were online
-  * version: 1.8
-
-### smiley.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Very useful smiley-flooder
-  * version: 0.69
-
-### spambot.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Oper script to kill Spam Bots.
-  * version: 1.2
-
-### tab_stop.pl
-  * modified: 2008-05-17 17:39:11
-  * description: This script replaces the evil inverted 'I' with a configurable number of whitespaces 
-  * version: 2002123102
-
-### target.pl
-  * modified: 2008-05-17 17:39:09
-  * description: advances IRC warfare to the next level ;)
-  * version: 2003020801
+  * **comments:**
+    * 2019-01-07
+    * pull #571
 
 ### whos.pl
   * modified: 2008-05-17 17:39:09
   * description: This script allows you to view all users on a specific server.
   * version: 1.00
+  * **comments:**
+    * 2019-01-09
+    * m/$parameter/
 
 ### xcmd.pl
   * modified: 2008-05-17 17:39:11
