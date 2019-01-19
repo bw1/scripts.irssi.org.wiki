@@ -178,19 +178,6 @@
   version: 1.00
   www:
     - http://www.google.com/search?hl=en&q=test
-- authors: Daniel "dubkat" Reidy
-  contact: dubkat@dubkat.org (www.dubkat.org)
-  description: |-
-    Reformats CallerID (+g) Messages
-                   (Also known as Server-Side Ignore)
-                   on Hybrid & Ratbox IRCDs (EFnet)
-                   to be Easier on the Eyes
-  filename: callerid.pl
-  license: GPL
-  modified: 2008-05-17 17:39:11
-  name: callerid
-  url: http://scripts.irssi.org/
-  version: 1.0
 - authors: Stefan 'tommie' Tomanek
   commands: chansearch
   comments:
@@ -332,6 +319,7 @@
   comments:
     - 2019-01-09
     - m/$parameter/
+    - 'pull #573'
   contact: strtok@softhome.net
   description: This script allows you to view all users on a specific server.
   filename: whos.pl
@@ -339,46 +327,22 @@
   modified: 2008-05-17 17:39:09
   name: whos
   version: 1.00
-- authors: Clément "nodens" Hermann
-  commands: xcmd
-  contact: clement.hermann@free.fr
-  description: makes Undernet's X commands easier and faster to use
-  filename: xcmd.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: Xcmd
-  version: 0.2
-- authors: Matthäus 'JonnyBG' Wander
-  contact: jbg@swznet.de
-  description: Better readable listing of channel names
-  filename: xlist.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:09
-  name: xlist
-  url: http://jbg.swznet.de/xlist/
-  version: 1.00
 - authors: aluser
   commands: autovoice
+  comments:
+    - 2019-01-14
+    - 'pull #574'
   description: autovoice
   filename: autovoice.pl
   license: GPL
   modified: 2008-05-22 01:47:56
   name: autovoice
   version: 0.05
-- authors: BC-bd
-  commands: thankop
-  contact: bd@bc-bd.org
-  description: Remembers the last person oping you on a channel
-  filename: thankop.pl
-  license: GPL v2
-  modified: 2008-05-22 09:10:50
-  name: thankop
-  url: https://bc-bd.org/svn/repos/irssi/trunk/
-  version: 0.1.7
 - authors: Stefan 'tommie' Tomanek
   commands: ircsec
   comments:
-    - '? 2018-07-15'
+    - 2018-07-15
+    - 'pull #575'
   contact: stefan@pico.ruhr.de
   description: secures your conversation
   filename: ircsec.pl
@@ -388,6 +352,9 @@
   name: IRCSec
   version: 2008051101
 - authors: ''
+  comments:
+    - 'see pull #516'
+    - 'mineo/scripts.irssi.org #1'
   contact: ''
   description: turns 'ls' in the beginning of a sent line into the names or whois commands
   filename: oops.pl
@@ -395,25 +362,11 @@
   modified: 2008-05-25 14:29:31
   name: oops
   version: 20071209
-- authors: Ilya Cassina
-  commands: elist
-  contact: icassina@gmail.com
-  description: 'This script allow advanced parametrization of the /list command. Accepted parameters are -minusers <#users> and -maxusers <#users>. '
-  filename: elist.pl
-  license: GPLv2
-  modified: 2008-05-25 14:42:28
-  name: Enanched LIST
-  version: 1.0
-- authors: Bitt Faulk
-  contact: lxsfx3h02@sneakemail.com
-  description: Automatically wraps long sent messages into multiple shorter sent messages
-  filename: autowrap.pl
-  license: BSD
-  modified: 2008-05-25 14:51:58
-  name: autowrap
-  url: none
-  version: 2007031900
 - authors: Espen Holm Nilsen
+  comments:
+    - '?'
+    - '@holmie'
+    - 2019-01-16
   contact: holm@blackedge.org
   description: 'Print the real IP address of efnet.org clients when they join/part channels, and whois.'
   filename: efnetorg.pl
@@ -423,6 +376,9 @@
   url: http://www.holmnilsen.com/
   version: 1.2
 - authors: DonRumata
+  comments:
+    - 2019-01-19
+    - config in script
   contact: rumata@dragons.ru
   description: 'IrcNet.ru Auto Identify - changes nick and send identify command, then sets codepage'
   filename: iraident.pl
@@ -432,6 +388,8 @@
   url: http://rumata.dragons.ru
   version: 0.6.1
 - authors: Sebastian 'yath' Schmidt
+  comments:
+    - '@yath'
   contact: yath+irssiscripts@yath.de
   description: 'This script will automatically detect people using the Tor anonymity network and append ".TOR" to their hostname, to make things like /ignore -time 3600 *!*@*.TOR possible (e.g. when your favourite channel gets flooded).'
   filename: tordetect.pl
@@ -440,26 +398,6 @@
   modules: Net::DNS
   name: Tor autodetection for Irssi
   version: 0.0.1
-- authors: BC-bd
-  commands: ircops
-  contact: bd@bc-bd.org
-  description: '/IRCOPS - Display IrcOps in current channel'
-  filename: ircops.pl
-  license: GPL v2
-  modified: 2008-06-16 10:46:07
-  name: ircops
-  url: https://bc-bd.org/svn/repos/irssi/trunk/
-  version: 0.1
-- authors: c0ffee
-  commands: nickmix stopmix
-  contact: c0ffee@penguin-breeder.org
-  description: 'Perturbates your nick, use /nickmix nick/len where len is the number of chars you want to keep from your orig nick. use /stopmix to stop. Always issue the commands in a window of the server you want to mix in.'
-  filename: nickmix-c0ffee.pl
-  license: 'GPLv2, not later'
-  modified: 2008-06-18 00:09:21
-  name: nickmix-c0ffee
-  url: http://www.penguin-breeder.org/irssi/
-  version: v0.1
 - authors: Mikachu
   comments:
     - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
@@ -472,24 +410,6 @@
   name: l33t xmms music showing script
   travisfail: LOAD
   version: 2.01
-- authors: Daenyth
-  contact: Daenyth /at/ gmail /dot/ com
-  description: 'When using tab completion on an empty input buffer, complete to the nick of the person who spoke most recently.'
-  filename: complete_lastspoke.pl
-  license: GPL2
-  modified: 2008-12-07 19:07:31
-  name: Complete Last-Spoke
-  version: 2.1
-- authors: Wouter Coekaerts
-  commands: mouse mouse_xterm
-  contact: wouter@coekaerts.be
-  description: control irssi using mouse clicks and gestures
-  filename: mouse.pl
-  license: GPLv2 or later
-  modified: 2009-05-16 00:00:00
-  name: mouse
-  url: http://wouter.coekaerts.be/irssi/
-  version: 1.0.0
 - authors: Fogel
   commands: mute next np pause play prev rhythmbox_help unmute vdown vol vup
   contact: fogel@fogel.netmark.pl
@@ -500,15 +420,6 @@
   name: rhythmbox
   url: www.fogel.com.pl
   version: 1.30
-- authors: apic
-  contact: apic@IRCnet
-  description: script to show ignored message in censored form
-  filename: ignorsula.pl
-  license: public domina
-  modified: 2009-07-26 16:00:03
-  name: ignorsula
-  url: http://irssi.apic.name/ignorsula.pl
-  version: 1.999999999543675475473856-FDIV-final
 - authors: Tijmen "timing" Ruizendaal & Wilmer van der Gaast
   contact: tijmen.ruizendaal@gmail.com
   description: Intelligent Tab-completion for BitlBee commands.
@@ -5348,3 +5259,134 @@
   name: Target
   url: http://scripts.irssi.org
   version: 2003020801
+- authors: Clément "nodens" Hermann
+  commands: xcmd
+  comments:
+    - '@nodens'
+    - http://clement.hermann.free.fr/#Scripts
+    - check 2019-01-13
+  contact: clement.hermann@free.fr
+  description: makes Undernet's X commands easier and faster to use
+  filename: xcmd.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:11
+  name: Xcmd
+  version: 0.2
+- authors: Matthäus 'JonnyBG' Wander
+  comments:
+    - check 2019-01-13
+  contact: jbg@swznet.de
+  description: Better readable listing of channel names
+  filename: xlist.pl
+  license: GPLv2
+  modified: 2008-05-17 17:39:09
+  name: xlist
+  url: http://jbg.swznet.de/xlist/
+  version: 1.00
+- authors: BC-bd
+  commands: thankop
+  comments:
+    - check 2019-01-14
+  contact: bd@bc-bd.org
+  description: Remembers the last person oping you on a channel
+  filename: thankop.pl
+  license: GPL v2
+  modified: 2008-05-22 09:10:50
+  name: thankop
+  url: https://bc-bd.org/svn/repos/irssi/trunk/
+  version: 0.1.7
+- authors: Ilya Cassina
+  commands: elist
+  comments:
+    - check 2019-01-15
+  contact: icassina@gmail.com
+  description: 'This script allow advanced parametrization of the /list command. Accepted parameters are -minusers <#users> and -maxusers <#users>. '
+  filename: elist.pl
+  license: GPLv2
+  modified: 2008-05-25 14:42:28
+  name: Enanched LIST
+  version: 1.0
+- authors: Bitt Faulk
+  comments:
+    - für irssi v0.8.15
+    - check 2019-01-16
+  contact: lxsfx3h02@sneakemail.com
+  description: Automatically wraps long sent messages into multiple shorter sent messages
+  filename: autowrap.pl
+  license: BSD
+  modified: 2008-05-25 14:51:58
+  name: autowrap
+  url: none
+  version: 2007031900
+- authors: Daniel "dubkat" Reidy
+  comments:
+    - check 2019-01-19
+  contact: dubkat@dubkat.org (www.dubkat.org)
+  description: |-
+    Reformats CallerID (+g) Messages
+                   (Also known as Server-Side Ignore)
+                   on Hybrid & Ratbox IRCDs (EFnet)
+                   to be Easier on the Eyes
+  filename: callerid.pl
+  license: GPL
+  modified: 2008-05-17 17:39:11
+  name: callerid
+  url: http://scripts.irssi.org/
+  version: 1.0
+- authors: Daenyth
+  comments:
+    - check 2019-01-19
+  contact: Daenyth /at/ gmail /dot/ com
+  description: 'When using tab completion on an empty input buffer, complete to the nick of the person who spoke most recently.'
+  filename: complete_lastspoke.pl
+  license: GPL2
+  modified: 2008-12-07 19:07:31
+  name: Complete Last-Spoke
+  version: 2.1
+- authors: apic
+  comments:
+    - check 2019-01-19
+  contact: apic@IRCnet
+  description: script to show ignored message in censored form
+  filename: ignorsula.pl
+  license: public domina
+  modified: 2009-07-26 16:00:03
+  name: ignorsula
+  url: http://irssi.apic.name/ignorsula.pl
+  version: 1.999999999543675475473856-FDIV-final
+- authors: BC-bd
+  commands: ircops
+  comments:
+    - check 2019-01-19
+  contact: bd@bc-bd.org
+  description: '/IRCOPS - Display IrcOps in current channel'
+  filename: ircops.pl
+  license: GPL v2
+  modified: 2008-06-16 10:46:07
+  name: ircops
+  url: https://bc-bd.org/svn/repos/irssi/trunk/
+  version: 0.1
+- authors: Wouter Coekaerts
+  commands: mouse mouse_xterm
+  comments:
+    - check 2019-01-19
+  contact: wouter@coekaerts.be
+  description: control irssi using mouse clicks and gestures
+  filename: mouse.pl
+  license: GPLv2 or later
+  modified: 2019-01-14 15:16:45
+  name: mouse
+  url: http://wouter.coekaerts.be/irssi/
+  version: 1.1.0
+- authors: c0ffee
+  commands: nickmix stopmix
+  comments:
+    - check 2019-01-19
+  contact: c0ffee@penguin-breeder.org
+  description: 'Perturbates your nick, use /nickmix nick/len where len is the number of chars you want to keep from your orig nick. use /stopmix to stop. Always issue the commands in a window of the server you want to mix in.'
+  filename: nickmix-c0ffee.pl
+  license: 'GPLv2, not later'
+  modified: 2008-06-18 00:09:21
+  name: nickmix-c0ffee
+  url: http://www.penguin-breeder.org/irssi/
+  version: v0.1

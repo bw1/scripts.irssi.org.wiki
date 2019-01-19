@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2010 and not checket: 47
+  * older as 2010 and not checket: 36
   * problem with travis: 16
-  * comments: 157
+  * comments: 173
 ## Liste
 ### dns.pl
   * modified: 2002-03-04 22:47:00
@@ -114,14 +114,6 @@
     * 2018-09-18
     * broken
 
-### callerid.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Reformats CallerID (+g) Messages
-               (Also known as Server-Side Ignore)
-               on Hybrid & Ratbox IRCDs (EFnet)
-               to be Easier on the Eyes
-  * version: 1.0
-
 ### chansearch.pl
   * modified: 2008-05-17 17:39:11
   * description: searches for specific channels
@@ -208,73 +200,55 @@
   * **comments:**
     * 2019-01-09
     * m/$parameter/
-
-### xcmd.pl
-  * modified: 2008-05-17 17:39:11
-  * description: makes Undernet's X commands easier and faster to use
-  * version: 0.2
-
-### xlist.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Better readable listing of channel names
-  * version: 1.00
+    * pull #573
 
 ### autovoice.pl
   * modified: 2008-05-22 01:47:56
   * description: autovoice
   * version: 0.05
-
-### thankop.pl
-  * modified: 2008-05-22 09:10:50
-  * description: Remembers the last person oping you on a channel
-  * version: 0.1.7
+  * **comments:**
+    * 2019-01-14
+    * pull #574
 
 ### ircsec.pl
   * modified: 2008-05-25 13:44:01
   * description: secures your conversation
   * version: 2008051101
   * **comments:**
-    * ? 2018-07-15
+    * 2018-07-15
+    * pull #575
 
 ### oops.pl
   * modified: 2008-05-25 14:29:31
   * description: turns 'ls' in the beginning of a sent line into the names or whois commands
   * version: 20071209
-
-### elist.pl
-  * modified: 2008-05-25 14:42:28
-  * description: This script allow advanced parametrization of the /list command. Accepted parameters are -minusers <#users> and -maxusers <#users>. 
-  * version: 1.0
-
-### autowrap.pl
-  * modified: 2008-05-25 14:51:58
-  * description: Automatically wraps long sent messages into multiple shorter sent messages
-  * version: 2007031900
+  * **comments:**
+    * see pull #516
+    * mineo/scripts.irssi.org #1
 
 ### efnetorg.pl
   * modified: 2008-05-25 14:59:13
   * description: Print the real IP address of efnet.org clients when they join/part channels, and whois.
   * version: 1.2
+  * **comments:**
+    * ?
+    * @holmie
+    * 2019-01-16
 
 ### iraident.pl
   * modified: 2008-05-25 15:05:46
   * description: IrcNet.ru Auto Identify - changes nick and send identify command, then sets codepage
   * version: 0.6.1
+  * **comments:**
+    * 2019-01-19
+    * config in script
 
 ### tordetect.pl
   * modified: 2008-06-16 10:12:13
   * description: This script will automatically detect people using the Tor anonymity network and append ".TOR" to their hostname, to make things like /ignore -time 3600 *!*@*.TOR possible (e.g. when your favourite channel gets flooded).
   * version: 0.0.1
-
-### ircops.pl
-  * modified: 2008-06-16 10:46:07
-  * description: /IRCOPS - Display IrcOps in current channel
-  * version: 0.1
-
-### nickmix-c0ffee.pl
-  * modified: 2008-06-18 00:09:21
-  * description: Perturbates your nick, use /nickmix nick/len where len is the number of chars you want to keep from your orig nick. use /stopmix to stop. Always issue the commands in a window of the server you want to mix in.
-  * version: v0.1
+  * **comments:**
+    * @yath
 
 ### l33tmusic.pl
   * modified: 2008-09-04 21:12:26
@@ -284,25 +258,10 @@
   * **comments:**
     * Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 
-### complete_lastspoke.pl
-  * modified: 2008-12-07 19:07:31
-  * description: When using tab completion on an empty input buffer, complete to the nick of the person who spoke most recently.
-  * version: 2.1
-
-### mouse.pl
-  * modified: 2009-05-16 00:00:00
-  * description: control irssi using mouse clicks and gestures
-  * version: 1.0.0
-
 ### rhythmbox.pl
   * modified: 2009-06-16 23:11:03
   * description: Rhythmbox now playing script
   * version: 1.30
-
-### ignorsula.pl
-  * modified: 2009-07-26 16:00:03
-  * description: script to show ignored message in censored form
-  * version: 1.999999999543675475473856-FDIV-final
 
 ### bitlbee_tab_completion.pl
   * modified: 2009-08-11 00:00:00
