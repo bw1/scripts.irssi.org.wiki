@@ -2,7 +2,7 @@
   * Scripts: 524
   * older as 2010 and not checket: 36
   * problem with travis: 16
-  * comments: 173
+  * comments: 175
 ## Liste
 ### dns.pl
   * modified: 2002-03-04 22:47:00
@@ -277,4 +277,7 @@
   * modified: 2009-08-14 22:56:45
   * description: Controls Audacious2 and MOCP from Irssi
   * version: 2.0.0
+  * **comments:**
+    * @compengi
+    * pull #576
 
