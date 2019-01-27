@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 524
-  * older as 2010 and not checket: 36
+  * Scripts: 525
+  * older as 2010 and not checket: 35
   * problem with travis: 16
-  * comments: 175
+  * comments: 177
 ## Liste
 ### dns.pl
   * modified: 2002-03-04 22:47:00
@@ -12,6 +12,7 @@
     * bug no ipv6
     * by wMw freenode#irssi
     * 2018-12-31
+    * pull #578
 
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -267,11 +268,6 @@
   * modified: 2009-08-11 00:00:00
   * description: Intelligent Tab-completion for BitlBee commands.
   * version: 1.3
-
-### mg.pl
-  * modified: 2009-08-13 21:43:12
-  * description: DCC MultiGet, for fetching from XDCC bots
-  * version: 20090813
 
 ### Cirssi.pl
   * modified: 2009-08-14 22:56:45
