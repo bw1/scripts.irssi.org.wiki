@@ -474,16 +474,6 @@
   name: BitlBee_nick_change
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 1.3
-- authors: Rocco Caputo
-  commands: ack ack_add ack_del ack_sorts ack_spoke
-  contact: rcaputo@cpan.org
-  description: 'Jump to the next active window, with tiebreakers.'
-  filename: ack.pl
-  license: Perl
-  modified: 2012-03-07 13:20:23
-  name: ack
-  url: (none yet)
-  version: 0.0000
 - authors: BC-bd
   contact: bd@bc-bd.org
   description: Hide duplicate lines
@@ -5409,3 +5399,15 @@
   modified: 2009-08-13 21:43:12
   name: mg
   version: 20090813
+- authors: Rocco Caputo
+  commands: ack ack_add ack_del ack_sorts ack_spoke
+  comments:
+    - check 2019-01-29
+  contact: rcaputo@cpan.org
+  description: 'Jump to the next active window, with tiebreakers.'
+  filename: ack.pl
+  license: Perl
+  modified: 2012-03-07 13:20:23
+  name: ack
+  url: (none yet)
+  version: 0.0000
