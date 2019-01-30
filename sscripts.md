@@ -1,19 +1,9 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 162
+  * older as 2015 and not checket: 157
   * problem with travis: 16
-  * comments: 178
+  * comments: 180
 ## Liste
-### dns.pl
-  * modified: 2002-03-04 22:47:00
-  * description: /DNS <nick>|<host>|<ip> ...
-  * version: 2.1.1
-  * **comments:**
-    * bug no ipv6
-    * by wMw freenode#irssi
-    * 2018-12-31
-    * pull #578
-
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
   * description: /sana command, translates english-finnish-english.
@@ -147,14 +137,6 @@
     * 2018-12-31
     * BUG
 
-### mood.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Keeps track of the channel mood
-  * version: 20031207
-  * **comments:**
-    * 2019-01-05
-    * pull #570
-
 ### noteserve.pl
   * modified: 2008-05-17 17:39:11
   * description: Utilizes NoteServ to implement a buddylist
@@ -202,14 +184,9 @@
     * 2019-01-09
     * m/$parameter/
     * pull #573
-
-### autovoice.pl
-  * modified: 2008-05-22 01:47:56
-  * description: autovoice
-  * version: 0.05
-  * **comments:**
-    * 2019-01-14
-    * pull #574
+    * close
+    * search by input server
+    * single /whos filter not by input server but by network name in irssi
 
 ### ircsec.pl
   * modified: 2008-05-25 13:44:01
@@ -295,11 +272,6 @@
   * description: Shows an IM nickchange in an Irssi way. (in a query and in the bitlbee channel). (For bitlbee 3.0+)
   * version: 1.3
 
-### repeat.pl
-  * modified: 2012-08-30 11:52:40
-  * description: Hide duplicate lines
-  * version: 0.2.0
-
 ### banaffects.pl
   * modified: 2012-10-27 01:57:13
   * description: Shows affected nicks by a ban on a new ban and defends yourself because IRC is serious.
@@ -309,6 +281,10 @@
   * modified: 2012-11-08 23:16:14
   * description: Plugin to place text upsidedown
   * version: 0.2
+  * **comments:**
+    * 2019-01-30
+    * ein problem mit umlauten
+    * pull #579
 
 ### netswitch.pl
   * modified: 2013-02-19 22:46:58
@@ -512,14 +488,6 @@
   * modified: 2014-10-17 22:54:13
   * description: Extended Away & Back programm
   * version: 1.0
-
-### fakectcp.pl
-  * modified: 2014-10-17 22:54:13
-  * description: This script sends fake ctcp replies to a client using a fake ctcp list.
-  * version: 1.03
-  * **comments:**
-    * 2018-09-17
-    * bug ?
 
 ### file.pl
   * modified: 2014-10-17 22:54:13

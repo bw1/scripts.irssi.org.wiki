@@ -1,20 +1,5 @@
 # vim:set ts=2 sw=2 expandtab:
 ---
-- authors: Timo 'cras' Sirainen
-  commands: dns
-  comments:
-    - bug no ipv6
-    - by wMw freenode#irssi
-    - 2018-12-31
-    - 'pull #578'
-  contact: tss@iki.fi
-  description: /DNS <nick>|<host>|<ip> ...
-  filename: dns.pl
-  license: Public Domain
-  modified: 2002-03-04 22:47:00
-  name: dns
-  url: http://irssi.org/
-  version: 2.1.1
 - authors: "Johan \"Ion\" Kiviniemi, idea taken from Riku Voipio's sana.pl"
   commands: sana
   comments:
@@ -242,17 +227,6 @@
 - authors: Stefan 'tommie' Tomanek
   comments:
     - 2019-01-05
-    - 'pull #570'
-  contact: stefan@pico.ruhr.de
-  description: Keeps track of the channel mood
-  filename: mood.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: Mood
-  version: 20031207
-- authors: Stefan 'tommie' Tomanek
-  comments:
-    - 2019-01-05
     - ircd und service!?
   contact: stefan@pico.ruhr.de
   description: Utilizes NoteServ to implement a buddylist
@@ -321,6 +295,9 @@
     - 2019-01-09
     - m/$parameter/
     - 'pull #573'
+    - close
+    - search by input server
+    - single /whos filter not by input server but by network name in irssi
   contact: strtok@softhome.net
   description: This script allows you to view all users on a specific server.
   filename: whos.pl
@@ -328,17 +305,6 @@
   modified: 2008-05-17 17:39:09
   name: whos
   version: 1.00
-- authors: aluser
-  commands: autovoice
-  comments:
-    - 2019-01-14
-    - 'pull #574'
-  description: autovoice
-  filename: autovoice.pl
-  license: GPL
-  modified: 2008-05-22 01:47:56
-  name: autovoice
-  version: 0.05
 - authors: Stefan 'tommie' Tomanek
   commands: ircsec
   comments:
@@ -474,15 +440,6 @@
   name: BitlBee_nick_change
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 1.3
-- authors: BC-bd
-  contact: bd@bc-bd.org
-  description: Hide duplicate lines
-  filename: repeat.pl
-  license: GPL v2
-  modified: 2012-08-30 11:52:40
-  name: repeat
-  url: http://bc-bd.org/blog/irssi/
-  version: 0.2.0
 - authors: 'Valentin Batz, Nico R. Wohlgemuth'
   commands: banaffects
   contact: 'senneth@irssi.org, nico@lifeisabug.com'
@@ -494,6 +451,10 @@
   version: 1.2
 - authors: Ivo Schooneman
   commands: ume usay
+  comments:
+    - 2019-01-30
+    - ein problem mit umlauten
+    - 'pull #579'
   contact: ivo@schooneman.net
   description: Plugin to place text upsidedown
   filename: upsidedown.pl
@@ -881,19 +842,6 @@
   modified: 2014-10-17 22:54:13
   name: ExtAway
   version: 1.0
-- authors: Geert Hauwaerts
-  commands: fctcp
-  comments:
-    - 2018-09-17
-    - bug ?
-  contact: geert@irssi.org
-  description: This script sends fake ctcp replies to a client using a fake ctcp list.
-  filename: fakectcp.pl
-  license: GNU General Public License
-  modified: 2014-10-17 22:54:13
-  name: fakectcp.pl
-  url: http://irssi.hauwaerts.be/default.pl
-  version: 1.03
 - authors: David Leadbeater
   commands: file
   description: A command to output content of files in various ways
@@ -4706,6 +4654,19 @@
   name: urlwindow
   url: http://irssi.org/
   version: 1.1
+- authors: Geert Hauwaerts
+  commands: fctcp
+  comments:
+    - 2018-09-17
+    - bug ?
+  contact: geert@irssi.org
+  description: This script sends fake ctcp replies to a client using a fake ctcp list.
+  filename: fakectcp.pl
+  license: GNU General Public License
+  modified: 2018-09-17 14:39:59
+  name: fakectcp.pl
+  url: http://irssi.hauwaerts.be/default.pl
+  version: 1.04
 - authors: bw1
   commands: ddg
   contact: bw1@aol.at
@@ -5104,6 +5065,17 @@
   url: http://pasky.ji.cz/~pasky/dev/irssi/
   version: 1.2
 - authors: Stefan 'tommie' Tomanek
+  comments:
+    - 2019-01-05
+    - 'pull #570'
+  contact: stefan@pico.ruhr.de
+  description: Keeps track of the channel mood
+  filename: mood.pl
+  license: GPLv2
+  modified: 2019-01-05 10:14:23
+  name: Mood
+  version: 20190105
+- authors: Stefan 'tommie' Tomanek
   commands: openurl
   comments:
     - check 2019-01-06
@@ -5273,6 +5245,17 @@
   name: thankop
   url: https://bc-bd.org/svn/repos/irssi/trunk/
   version: 0.1.7
+- authors: aluser
+  commands: autovoice
+  comments:
+    - 2019-01-14
+    - 'pull #574'
+  description: autovoice
+  filename: autovoice.pl
+  license: GPL
+  modified: 2019-01-14 16:25:50
+  name: autovoice
+  version: 0.06
 - authors: Ilya Cassina
   commands: elist
   comments:
@@ -5388,6 +5371,21 @@
   modified: 2019-01-24 09:01:46
   name: ignore_join_blob
   version: 0.02
+- authors: Timo 'cras' Sirainen
+  commands: dns
+  comments:
+    - bug no ipv6
+    - by wMw freenode#irssi
+    - 2018-12-31
+    - 'pull #578'
+  contact: tss@iki.fi
+  description: /DNS <nick>|<host>|<ip> ...
+  filename: dns.pl
+  license: Public Domain
+  modified: 2019-01-24 16:31:43
+  name: dns
+  url: http://irssi.org/
+  version: 2.2
 - authors: Kaveh Moini
   commands: mg mg_cancel mg_reset
   comments:
@@ -5411,3 +5409,14 @@
   name: ack
   url: (none yet)
   version: 0.0000
+- authors: BC-bd
+  comments:
+    - check 2019-01-29
+  contact: bd@bc-bd.org
+  description: Hide duplicate lines
+  filename: repeat.pl
+  license: GPL v2
+  modified: 2012-08-30 11:52:40
+  name: repeat
+  url: http://bc-bd.org/blog/irssi/
+  version: 0.2.0
