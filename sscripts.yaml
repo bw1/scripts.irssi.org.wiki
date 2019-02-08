@@ -412,6 +412,7 @@
 - authors: Peder Stray
   comments:
     - run stand alone
+    - 256color by vague
   contact: peder@ninja.no
   description: 'convert mirc color and irssi interal formatting to ansi colors, useful for log filtering'
   filename: log2ansi.pl
@@ -497,6 +498,8 @@
   commands: on
   comments:
     - BUG
+    - '@dgl'
+    - 'pull #581'
   contact: dgl@dgl.cx
   description: "/on command - this is very simple and not really designed to be the same as ircII - it tries to fit into Irssi's usage style more than emulating ircII."
   filename: on.pl
@@ -4182,14 +4185,6 @@
   name: word_scramble
   url: http://vipie.studentenweb.org/dev/irssi/wordscramble
   version: 0.0.3
-- authors: Thiago de Arruda
-  contact: tpadilha84@gmail.com
-  description: displays a list of nicks in a separate tmux pane
-  filename: tmux-nicklist-portable.pl
-  license: WTFPL
-  modified: 2018-05-25 22:18:13
-  name: tmux-nicklist
-  version: 0.1.7
 - authors: Julius Michaelis
   commands: feed feed_test
   comments:
@@ -5420,3 +5415,11 @@
   name: repeat
   url: http://bc-bd.org/blog/irssi/
   version: 0.2.0
+- authors: Thiago de Arruda
+  contact: tpadilha84@gmail.com
+  description: displays a list of nicks in a separate tmux pane
+  filename: tmux-nicklist-portable.pl
+  license: WTFPL
+  modified: 2019-02-07 00:08:18
+  name: tmux-nicklist
+  version: 0.1.8

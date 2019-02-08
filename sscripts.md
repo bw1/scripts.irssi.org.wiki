@@ -261,6 +261,7 @@
   * **travisfail: LOAD,HDR**
   * **comments:**
     * run stand alone
+    * 256color by vague
 
 ### bitlbee_timestamp.pl
   * modified: 2010-05-01 00:00:00
@@ -308,6 +309,8 @@
   * **travisfail: CRIT**
   * **comments:**
     * BUG
+    * @dgl
+    * pull #581
 
 ### sping.pl
   * modified: 2014-06-15 19:18:39
