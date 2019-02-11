@@ -278,19 +278,6 @@
   modified: 2008-05-17 17:39:09
   name: Poison
   version: 2003020801
-- authors: Robert Scheck
-  commands: schwäbisch
-  comments:
-    - 2019-01-07
-    - 'pull #571'
-  contact: irssi@robert-scheck.de
-  description: '/schwäbisch - translates your messages from german to swabian'
-  filename: schwaebisch.pl
-  license: GNU GPL v2
-  modified: 2008-05-17 17:39:09
-  name: Schwaebisch
-  url: http://ftp.robert-scheck.de/linux/irssi/scripts/
-  version: 1.0.0
 - authors: Erik Fears
   commands: whos
   comments:
@@ -434,21 +421,6 @@
   name: BitlBee_nick_change
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 1.3
-- authors: Ivo Schooneman
-  commands: ume usay
-  comments:
-    - 2019-01-30
-    - ein problem mit umlauten
-    - 'pull #579'
-  contact: ivo@schooneman.net
-  description: Plugin to place text upsidedown
-  filename: upsidedown.pl
-  license: GNU GPLv2
-  modified: 2012-11-08 23:16:14
-  modules: Text::UpsideDown
-  name: upsidedown
-  url: https://github.com/Ivo-tje/Irssi-plugin-upsidedown
-  version: 0.2
 - authors: Roeland Nieuwenhuis
   commands: netswitch
   contact: irc@trancer.nl
@@ -488,6 +460,8 @@
   comments:
     - 2019-02-10
     - Undefined subroutine &Irssi::gui_input_set
+    - '@tslocum'
+    - 'pull #584'
   contact: tslocum@gmail.com
   description: Automatically clears pending input when you are away.
   filename: autoclearinput.pl
@@ -496,24 +470,10 @@
   name: AutoClearInput
   url: https://github.com/tslocum/irssi-scripts
   version: 1.0.1
-- authors: Bjoern 'fuchs' Krombholz
-  contact: bjkro@gmx.de
-  description: Split overlong PRIVMSGs to msgs with length allowed by ircd
-  filename: splitlong.pl
-  license: Public Domain
-  modified: 2014-08-07 02:00:52
-  name: splitlong
-  version: 0.20
-- authors: "David O'Rourke, Karl Siegemund"
-  commands: whitelist
-  contact: 'phyber [at] #irssi, q [at] spuk.de'
-  description: Whitelist specific nicks or hosts and ignore messages from anyone else.
-  filename: whitelist.pl
-  license: GPLv2
-  modified: 2014-08-07 02:00:52
-  name: whitelist
-  version: 1.0
 - authors: David Leadbeater
+  comments:
+    - 2019-02-11
+    - 'pull #585'
   contact: dgl@dgl.cx
   description: 'Stops those silly mistakes being sent (spaces at start of line, /1/1 for window changes, etc).'
   filename: oopsie.pl
@@ -530,16 +490,6 @@
   modified: 2014-08-23 12:23:44
   name: qchallengeauth.pl
   version: 1.0
-- authors: David Leadbeater
-  commands: charblocks unicode
-  contact: dgl@dgl.cx
-  description: Get infomation about unicode characters
-  filename: unicode.pl
-  license: 'WTFPL <http://dgl.cx/licence>'
-  modified: 2014-10-13 14:00:00
-  name: unicode
-  url: http://dgl.cx/irssi
-  version: 2
 - authors: Örjan Persson
   commands: spotify
   contact: o@42mm.org
@@ -5378,6 +5328,34 @@
   name: repeat
   url: http://bc-bd.org/blog/irssi/
   version: 0.2.0
+- authors: Ivo Schooneman
+  commands: ume usay
+  comments:
+    - 2019-01-30
+    - ein problem mit umlauten
+    - 'pull #579'
+  contact: ivo@schooneman.net
+  description: Plugin to place text upsidedown
+  filename: upsidedown.pl
+  license: GNU GPLv2
+  modified: 2019-01-30 18:12:38
+  modules: Text::UpsideDown
+  name: upsidedown
+  url: https://github.com/Ivo-tje/Irssi-plugin-upsidedown
+  version: 0.3
+- authors: Robert Scheck
+  commands: schwäbisch
+  comments:
+    - 2019-01-07
+    - 'pull #571'
+  contact: irssi@robert-scheck.de
+  description: '/schwäbisch - translates your messages from german to swabian'
+  filename: schwaebisch.pl
+  license: GNU GPL v2
+  modified: 2019-01-30 22:52:13
+  name: Schwaebisch
+  url: http://ftp.robert-scheck.de/linux/irssi/scripts/
+  version: 1.0.1
 - authors: Thiago de Arruda
   contact: tpadilha84@gmail.com
   description: displays a list of nicks in a separate tmux pane
@@ -5468,3 +5446,36 @@
   name: WinNum
   url: https://github.com/tslocum/irssi-scripts
   version: 1.0.0
+- authors: Bjoern 'fuchs' Krombholz
+  comments:
+    - check 2019-02-11
+  contact: bjkro@gmx.de
+  description: Split overlong PRIVMSGs to msgs with length allowed by ircd
+  filename: splitlong.pl
+  license: Public Domain
+  modified: 2014-08-07 02:00:52
+  name: splitlong
+  version: 0.20
+- authors: David Leadbeater
+  commands: charblocks unicode
+  comments:
+    - check 2019-02-11
+  contact: dgl@dgl.cx
+  description: Get infomation about unicode characters
+  filename: unicode.pl
+  license: 'WTFPL <http://dgl.cx/licence>'
+  modified: 2014-10-13 14:00:00
+  name: unicode
+  url: http://dgl.cx/irssi
+  version: 2
+- authors: "David O'Rourke, Karl Siegemund"
+  commands: whitelist
+  comments:
+    - check 2019-02-11
+  contact: 'phyber [at] #irssi, q [at] spuk.de'
+  description: Whitelist specific nicks or hosts and ignore messages from anyone else.
+  filename: whitelist.pl
+  license: GPLv2
+  modified: 2014-08-07 02:00:52
+  name: whitelist
+  version: 1.0

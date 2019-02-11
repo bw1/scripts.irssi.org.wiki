@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 150
+  * older as 2015 and not checket: 145
   * problem with travis: 16
-  * comments: 196
+  * comments: 200
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -170,14 +170,6 @@
     * https://en.wikipedia.org/wiki/GiFT
     * https://sourceforge.net/projects/gift/files/
 
-### schwaebisch.pl
-  * modified: 2008-05-17 17:39:09
-  * description: /schwäbisch - translates your messages from german to swabian
-  * version: 1.0.0
-  * **comments:**
-    * 2019-01-07
-    * pull #571
-
 ### whos.pl
   * modified: 2008-05-17 17:39:09
   * description: This script allows you to view all users on a specific server.
@@ -271,15 +263,6 @@
   * description: Shows an IM nickchange in an Irssi way. (in a query and in the bitlbee channel). (For bitlbee 3.0+)
   * version: 1.3
 
-### upsidedown.pl
-  * modified: 2012-11-08 23:16:14
-  * description: Plugin to place text upsidedown
-  * version: 0.2
-  * **comments:**
-    * 2019-01-30
-    * ein problem mit umlauten
-    * pull #579
-
 ### netswitch.pl
   * modified: 2013-02-19 22:46:58
   * description: Set all windows not bound to a network to a specified network.
@@ -307,31 +290,21 @@
   * **comments:**
     * 2019-02-10
     * Undefined subroutine &Irssi::gui_input_set
-
-### splitlong.pl
-  * modified: 2014-08-07 02:00:52
-  * description: Split overlong PRIVMSGs to msgs with length allowed by ircd
-  * version: 0.20
-
-### whitelist.pl
-  * modified: 2014-08-07 02:00:52
-  * description: Whitelist specific nicks or hosts and ignore messages from anyone else.
-  * version: 1.0
+    * @tslocum
+    * pull #584
 
 ### oopsie.pl
   * modified: 2014-08-13 20:54:58
   * description: Stops those silly mistakes being sent (spaces at start of line, /1/1 for window changes, etc).
   * version: 1.0
+  * **comments:**
+    * 2019-02-11
+    * pull #585
 
 ### qchallengeauth.pl
   * modified: 2014-08-23 12:23:44
   * description: Authenticates you to QuakeNet's Q immediately on connect using CHALLENGEAUTH
   * version: 1.0
-
-### unicode.pl
-  * modified: 2014-10-13 14:00:00
-  * description: Get infomation about unicode characters
-  * version: 2
 
 ### spotify.pl
   * modified: 2014-10-13 15:24:27
