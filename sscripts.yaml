@@ -269,6 +269,8 @@
   comments:
     - 2019-01-06
     - old website http://gift.sourceforge.net/ is offline
+    - https://en.wikipedia.org/wiki/GiFT
+    - https://sourceforge.net/projects/gift/files/
   contact: stefan@pico.ruhr.de
   description: equips Irssi with an interface to giFT
   filename: poison.pl
@@ -298,6 +300,7 @@
     - close
     - search by input server
     - single /whos filter not by input server but by network name in irssi
+    - 'pull #583'
   contact: strtok@softhome.net
   description: This script allows you to view all users on a specific server.
   filename: whos.pl
@@ -377,16 +380,6 @@
   name: l33t xmms music showing script
   travisfail: LOAD
   version: 2.01
-- authors: Fogel
-  commands: mute next np pause play prev rhythmbox_help unmute vdown vol vup
-  contact: fogel@fogel.netmark.pl
-  description: Rhythmbox now playing script
-  filename: rhythmbox.pl
-  license: BSD
-  modified: 2009-06-16 23:11:03
-  name: rhythmbox
-  url: www.fogel.com.pl
-  version: 1.30
 - authors: Tijmen "timing" Ruizendaal & Wilmer van der Gaast
   contact: tijmen.ruizendaal@gmail.com
   description: Intelligent Tab-completion for BitlBee commands.
@@ -441,15 +434,6 @@
   name: BitlBee_nick_change
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 1.3
-- authors: 'Valentin Batz, Nico R. Wohlgemuth'
-  commands: banaffects
-  contact: 'senneth@irssi.org, nico@lifeisabug.com'
-  description: Shows affected nicks by a ban on a new ban and defends yourself because IRC is serious.
-  filename: banaffects.pl
-  modified: 2012-10-27 01:57:13
-  name: banaffects_sd
-  url: http://nico.lifeisabug.com/irssi/scripts/
-  version: 1.2
 - authors: Ivo Schooneman
   commands: ume usay
   comments:
@@ -484,16 +468,6 @@
   name: format_identify
   url: http://ben.reser.org/irssi/
   version: 1.5-dev-coekie
-- authors: Nico R. Wohlgemuth
-  commands: levelclear
-  contact: nico@lifeisabug.com
-  description: Similar to crapbuster.pl but uses irssis internal scrollback levelclear functionality and is able to clear the previous window automatically after having switched to a new one when levelclear_autoclear is set to true.
-  filename: levelclear.pl
-  license: WTFPL
-  modified: 2014-06-15 17:10:05
-  name: levelclear
-  url: http://scripts.irssi.org/
-  version: 1.1
 - authors: David Leadbeater
   commands: on
   comments:
@@ -509,37 +483,11 @@
   travisfail: CRIT
   url: http://irssi.dgl.cx/
   version: 1.12
-- authors: "Maciek 'fahren' Freudenheim, David Leadbeater"
-  commands: sping
-  contact: fahren@bochnia.pl
-  description: '/SPING [server] - checks latency between current server and [server]'
-  filename: sping.pl
-  license: GNU GPLv2 or later
-  modified: 2014-06-15 19:18:39
-  name: Server Ping
-  version: 1.0
-- authors: Cyprien Debu
-  commands: procmaillog
-  contact: frey@notk.org
-  description: Gets new mails from procmail.log file
-  filename: procmaillog.pl
-  license: Public Domain
-  modified: 2014-06-21 08:47:21
-  modules: Log::Procmail MIME::Words
-  name: procmaillog
-  url: ''
-  version: 2.02
-- authors: 'Ben Klein, based on noticemove by Timo Sirainen'
-  contact: shacklein@gmail.com
-  description: Print private notices in query/channel where you're talking to them. Prefers active window if they're there with you.
-  filename: noticelogic.pl
-  license: Public Domain
-  modified: 2014-07-10 09:21:39
-  name: notice logic
-  url: http://irssi.org/
-  version: 2.0
 - authors: Trevor "tee" Slocum
   commands: autocleared cleared
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: tslocum@gmail.com
   description: Automatically clears pending input when you are away.
   filename: autoclearinput.pl
@@ -548,15 +496,6 @@
   name: AutoClearInput
   url: https://github.com/tslocum/irssi-scripts
   version: 1.0.1
-- authors: Trevor "tee" Slocum
-  contact: tslocum@gmail.com
-  description: Goto a window by its reference number with /##
-  filename: winnum.pl
-  license: GPLv3
-  modified: 2014-08-01 15:27:47
-  name: WinNum
-  url: https://github.com/tslocum/irssi-scripts
-  version: 1.0.0
 - authors: Bjoern 'fuchs' Krombholz
   contact: bjkro@gmx.de
   description: Split overlong PRIVMSGs to msgs with length allowed by ircd
@@ -2106,6 +2045,9 @@
   url: http://gplus.to/vague
   version: 0.3
 - authors: vague
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: vague!#irssi@freenode on irc
   description: 'tabcomplete, on an empty input buffer, over /set completion_keep_publics nicks in channel, parts for any reason(kick, part, quit) are removed from the tabcomplete list'
   filename: tabcompletenick.pl
@@ -2159,6 +2101,9 @@
   version: 1.11
 - authors: Wouter Coekaerts
   commands: history_search
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: coekie@irssi.org
   description: Search within your typed history as you type (like ctrl-R in bash)
   filename: history_search.pl
@@ -2169,6 +2114,9 @@
   version: 2.1
 - authors: 'Tom Feist, Wouter Coekaerts'
   commands: ido_switch_start
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: 'shabble+irssi@metavore.org, shabble@#irssi/freenode'
   description: 'Select window[-items] using an ido-mode like search interface'
   filename: ido_switcher.pl
@@ -2178,6 +2126,9 @@
   url: http://github.com/shabble/irssi-scripts/tree/master/ido-mode/
   version: 2.4
 - authors: Wouter Coekaerts
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: coekie@irssi.org
   description: Keeps a prompt per window
   filename: per_window_prompt.pl
@@ -2226,6 +2177,9 @@
   url: http://team.gcu-squad.org/~odemah/
   version: 0.0.4
 - authors: Juerd
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: '#####@juerd.nl'
   description: "Change 'nick: ' prefix if the nick is changed while you're still editing."
   filename: autonickprefix.pl
@@ -2381,6 +2335,9 @@
   version: 0.1
 - authors: Nei
   commands: key_insert_before_space
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: Nei @ anti@conference.jabber.teamidiot.de
   description: Rebind certain keys so that they are inserted before the space
   filename: beforespace.pl
@@ -2498,6 +2455,9 @@
   version: 1.0.0
 - authors: 'Isaac Good (yitz_), Tom Feist (shabble)'
   commands: spellcheck
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: 'irssi@isaacgood.com, shabble+irssi@metavore.org'
   description: ASpell spellchecking system for Irssi
   filename: aspell.pl
@@ -3228,6 +3188,9 @@
   url: http://scripts.irssi.org / https://github.com/mh-source/irssi-scripts
   version: 1.08
 - authors: cxreg
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
   contact: cxreg@pobox.com
   description: Switch to the window with the given name or item
   filename: go2.pl
@@ -5423,3 +5386,85 @@
   modified: 2019-02-07 00:08:18
   name: tmux-nicklist
   version: 0.1.8
+- authors: 'Valentin Batz, Nico R. Wohlgemuth'
+  commands: banaffects
+  comments:
+    - check 2019-02-09
+    - '@vb-linetco'
+  contact: 'senneth@irssi.org, nico@lifeisabug.com'
+  description: Shows affected nicks by a ban on a new ban and defends yourself because IRC is serious.
+  filename: banaffects.pl
+  modified: 2012-10-27 01:57:13
+  name: banaffects_sd
+  url: http://nico.lifeisabug.com/irssi/scripts/
+  version: 1.2
+- authors: Fogel
+  commands: mute next np pause play prev rhythmbox_help unmute vdown vol vup
+  comments:
+    - check 2019-02-09
+  contact: fogel@fogel.netmark.pl
+  description: Rhythmbox now playing script
+  filename: rhythmbox.pl
+  license: BSD
+  modified: 2009-06-16 23:11:03
+  name: rhythmbox
+  url: www.fogel.com.pl
+  version: 1.30
+- authors: Nico R. Wohlgemuth
+  commands: levelclear
+  comments:
+    - check 2019-02-10
+  contact: nico@lifeisabug.com
+  description: Similar to crapbuster.pl but uses irssis internal scrollback levelclear functionality and is able to clear the previous window automatically after having switched to a new one when levelclear_autoclear is set to true.
+  filename: levelclear.pl
+  license: WTFPL
+  modified: 2014-06-15 17:10:05
+  name: levelclear
+  url: http://scripts.irssi.org/
+  version: 1.1
+- authors: 'Ben Klein, based on noticemove by Timo Sirainen'
+  comments:
+    - check 2019-02-10
+  contact: shacklein@gmail.com
+  description: Print private notices in query/channel where you're talking to them. Prefers active window if they're there with you.
+  filename: noticelogic.pl
+  license: Public Domain
+  modified: 2014-07-10 09:21:39
+  name: notice logic
+  url: http://irssi.org/
+  version: 2.0
+- authors: Cyprien Debu
+  commands: procmaillog
+  comments:
+    - check 2019-02-10
+  contact: frey@notk.org
+  description: Gets new mails from procmail.log file
+  filename: procmaillog.pl
+  license: Public Domain
+  modified: 2014-06-21 08:47:21
+  modules: Log::Procmail MIME::Words
+  name: procmaillog
+  url: ''
+  version: 2.02
+- authors: "Maciek 'fahren' Freudenheim, David Leadbeater"
+  commands: sping
+  comments:
+    - check 2019-02-10
+  contact: fahren@bochnia.pl
+  description: '/SPING [server] - checks latency between current server and [server]'
+  filename: sping.pl
+  license: GNU GPLv2 or later
+  modified: 2014-06-15 19:18:39
+  name: Server Ping
+  version: 1.0
+- authors: Trevor "tee" Slocum
+  comments:
+    - check 2019-02-10
+  contact: tslocum@gmail.com
+  description: Goto a window by its reference number with /##
+  filename: winnum.pl
+  license: GPLv3
+  modified: 2014-08-01 15:27:47
+  name: WinNum
+  url: https://github.com/tslocum/irssi-scripts
+  version: 1.0.0

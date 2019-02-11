@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 157
+  * older as 2015 and not checket: 150
   * problem with travis: 16
-  * comments: 180
+  * comments: 196
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -167,6 +167,8 @@
   * **comments:**
     * 2019-01-06
     * old website http://gift.sourceforge.net/ is offline
+    * https://en.wikipedia.org/wiki/GiFT
+    * https://sourceforge.net/projects/gift/files/
 
 ### schwaebisch.pl
   * modified: 2008-05-17 17:39:09
@@ -187,6 +189,7 @@
     * close
     * search by input server
     * single /whos filter not by input server but by network name in irssi
+    * pull #583
 
 ### ircsec.pl
   * modified: 2008-05-25 13:44:01
@@ -236,11 +239,6 @@
   * **comments:**
     * Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 
-### rhythmbox.pl
-  * modified: 2009-06-16 23:11:03
-  * description: Rhythmbox now playing script
-  * version: 1.30
-
 ### bitlbee_tab_completion.pl
   * modified: 2009-08-11 00:00:00
   * description: Intelligent Tab-completion for BitlBee commands.
@@ -273,11 +271,6 @@
   * description: Shows an IM nickchange in an Irssi way. (in a query and in the bitlbee channel). (For bitlbee 3.0+)
   * version: 1.3
 
-### banaffects.pl
-  * modified: 2012-10-27 01:57:13
-  * description: Shows affected nicks by a ban on a new ban and defends yourself because IRC is serious.
-  * version: 1.2
-
 ### upsidedown.pl
   * modified: 2012-11-08 23:16:14
   * description: Plugin to place text upsidedown
@@ -297,11 +290,6 @@
   * description: Formats msgs and notices when the identify-msg and/or identify-ctcp capability is available.
   * version: 1.5-dev-coekie
 
-### levelclear.pl
-  * modified: 2014-06-15 17:10:05
-  * description: Similar to crapbuster.pl but uses irssis internal scrollback levelclear functionality and is able to clear the previous window automatically after having switched to a new one when levelclear_autoclear is set to true.
-  * version: 1.1
-
 ### on.pl
   * modified: 2014-06-15 18:53:08
   * description: /on command - this is very simple and not really designed to be the same as ircII - it tries to fit into Irssi's usage style more than emulating ircII.
@@ -312,30 +300,13 @@
     * @dgl
     * pull #581
 
-### sping.pl
-  * modified: 2014-06-15 19:18:39
-  * description: /SPING [server] - checks latency between current server and [server]
-  * version: 1.0
-
-### procmaillog.pl
-  * modified: 2014-06-21 08:47:21
-  * description: Gets new mails from procmail.log file
-  * version: 2.02
-
-### noticelogic.pl
-  * modified: 2014-07-10 09:21:39
-  * description: Print private notices in query/channel where you're talking to them. Prefers active window if they're there with you.
-  * version: 2.0
-
 ### autoclearinput.pl
   * modified: 2014-08-01 15:27:47
   * description: Automatically clears pending input when you are away.
   * version: 1.0.1
-
-### winnum.pl
-  * modified: 2014-08-01 15:27:47
-  * description: Goto a window by its reference number with /##
-  * version: 1.0.0
+  * **comments:**
+    * 2019-02-10
+    * Undefined subroutine &Irssi::gui_input_set
 
 ### splitlong.pl
   * modified: 2014-08-07 02:00:52
