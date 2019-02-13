@@ -455,21 +455,6 @@
   travisfail: CRIT
   url: http://irssi.dgl.cx/
   version: 1.12
-- authors: Trevor "tee" Slocum
-  commands: autocleared cleared
-  comments:
-    - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
-    - '@tslocum'
-    - 'pull #584'
-  contact: tslocum@gmail.com
-  description: Automatically clears pending input when you are away.
-  filename: autoclearinput.pl
-  license: GPLv3
-  modified: 2014-08-01 15:27:47
-  name: AutoClearInput
-  url: https://github.com/tslocum/irssi-scripts
-  version: 1.0.1
 - authors: David Leadbeater
   comments:
     - 2019-02-11
@@ -512,32 +497,6 @@
   modified: 2014-10-16 14:47:21
   name: xdccget
   version: 20141016
-- authors: Daniel Kalør (Xnybre)
-  contact: irssi@kalor.dk
-  description: Print window activity to a fifo
-  filename: act_fifo.pl
-  license: GPLv2
-  modified: 2014-10-17 18:30:46
-  name: act_fifo
-  version: 1.1
-- authors: BC-bd
-  commands: ai
-  contact: bd@bc-bd.org
-  description: Puts people on ignore if they do a public away. See source for options.
-  filename: ai.pl
-  license: GPL v2
-  modified: 2014-10-17 18:30:46
-  name: ai
-  url: https://bc-bd.org/svn/repos/irssi/trunk/
-  version: 0.3
-- authors: Maciek 'fahren' Freudenheim
-  contact: fahren@bochnia.pl
-  description: Antyidler with random time
-  filename: aidle.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 18:30:46
-  name: Antyidler
-  version: 1.1b
 - authors: Tobias 'camel69' Wulff
   commands: amarok
   contact: camel69(at)codeeye.de
@@ -548,26 +507,10 @@
   name: amaroK (via ssh)
   url: http://www.codeeye.de/irssi/
   version: 1.0
-- authors: Erkki Seppälä
-  commands: armeija
-  contact: flux@inside.org
-  description: 'Ignores people bringin up boring/repeated subjects, plus replies.'
-  filename: armeija.pl
-  license: Public Domain
-  modified: 2014-10-17 18:30:46
-  name: Armeija Ignore
-  url: http://xulfad.inside.org/~flux/software/irssi/
-  version: 0.4
-- authors: Andreas 'ads' Scherbaum
-  contact: ads@ufp.de
-  description: /WHOIS all the users who send you a private message.
-  filename: auto_whois.pl
-  license: GPL
-  modified: 2014-10-17 18:30:46
-  name: auto_whois
-  url: http://irssi.org/
-  version: 0.9
 - authors: David Leadbeater
+  comments:
+    - 2019-02-12
+    - 'pull #586'
   contact: dgl@dgl.cx
   description: 'does an autolimit for a channel, set variables in the script'
   filename: autolimit.pl
@@ -586,32 +529,6 @@
   name: autoopper
   url: http://vinku.dyndns.org/irssi_scripts/
   version: 3.7
-- authors: Timo 'cras' Sirainen
-  contact: tss@iki.fi
-  description: /WHOIS all the users who send you a private message.
-  filename: autowhois.pl
-  license: Public Domain
-  modified: 2014-10-17 18:30:46
-  name: autowhois
-  url: http://irssi.org/
-  version: 1.1
-- authors: Janne Mikola
-  contact: janne@mikola.info
-  description: /WHOIS anyone querying you automatically.
-  filename: autowhois_simple.pl
-  license: GPL
-  modified: 2014-10-17 18:30:46
-  name: autowhois_simple
-  url: http://www.mikola.info
-  version: 0.1
-- authors: 'Jean-Yves Lefort, Larry "Vizzie" Daffner, Kees Cook'
-  contact: 'jylefort@brutele.be, vizzie@airmail.net, kc@outflux.net'
-  description: 'Away with reason, unaway, and autoaway'
-  filename: away.pl
-  license: BSD
-  modified: 2014-10-17 18:30:46
-  name: away
-  version: 0.23
 - authors: Oskari 'Okko' Ojala
   contact: sorter.irssi-scripts@okko.net
   description: Write /away information to a file to be used on web pages
@@ -620,15 +537,6 @@
   modified: 2014-10-17 18:30:46
   name: away2web
   version: 2003100201
-- authors: Jean-Yves Lefort
-  contact: 'jylefort\@brutele.be, decadix on IRCNet'
-  description: Replaces your terminal bell by a command specified via /set; adds a beep_when_not_away setting
-  filename: beep.pl
-  license: BSD
-  modified: 2014-10-17 20:34:00
-  name: beep
-  url: http://void.adminz.be/irssi.shtml
-  version: 1.01
 - authors: Georg Lukas
   contact: georg@op-co.de
   description: 'runs arbitrary command instead of system beep, includes flood protection'
@@ -5479,3 +5387,119 @@
   modified: 2014-08-07 02:00:52
   name: whitelist
   version: 1.0
+- authors: Trevor "tee" Slocum
+  commands: autocleared cleared
+  comments:
+    - 2019-02-10
+    - Undefined subroutine &Irssi::gui_input_set
+    - '@tslocum'
+    - 'pull #584'
+  contact: tslocum@gmail.com
+  description: Automatically clears pending input when you are away.
+  filename: autoclearinput.pl
+  license: GPLv3
+  modified: 2019-02-11 10:29:06
+  name: AutoClearInput
+  url: https://github.com/tslocum/irssi-scripts
+  version: 1.0.2
+- authors: Daniel Kalør (Xnybre)
+  comments:
+    - check 2019-02-12
+  contact: irssi@kalor.dk
+  description: Print window activity to a fifo
+  filename: act_fifo.pl
+  license: GPLv2
+  modified: 2014-10-17 18:30:46
+  name: act_fifo
+  version: 1.1
+- authors: BC-bd
+  commands: ai
+  comments:
+    - check 2019-02-12
+  contact: bd@bc-bd.org
+  description: Puts people on ignore if they do a public away. See source for options.
+  filename: ai.pl
+  license: GPL v2
+  modified: 2014-10-17 18:30:46
+  name: ai
+  url: https://bc-bd.org/svn/repos/irssi/trunk/
+  version: 0.3
+- authors: Maciek 'fahren' Freudenheim
+  comments:
+    - check 2019-02-12
+  contact: fahren@bochnia.pl
+  description: Antyidler with random time
+  filename: aidle.pl
+  license: GNU GPLv2 or later
+  modified: 2014-10-17 18:30:46
+  name: Antyidler
+  version: 1.1b
+- authors: Erkki Seppälä
+  commands: armeija
+  comments:
+    - check 2019-02-12
+  contact: flux@inside.org
+  description: 'Ignores people bringin up boring/repeated subjects, plus replies.'
+  filename: armeija.pl
+  license: Public Domain
+  modified: 2014-10-17 18:30:46
+  name: Armeija Ignore
+  url: http://xulfad.inside.org/~flux/software/irssi/
+  version: 0.4
+- authors: Andreas 'ads' Scherbaum
+  comments:
+    - double
+    - check 2019-02-12
+  contact: ads@ufp.de
+  description: /WHOIS all the users who send you a private message.
+  filename: auto_whois.pl
+  license: GPL
+  modified: 2014-10-17 18:30:46
+  name: auto_whois
+  url: http://irssi.org/
+  version: 0.9
+- authors: Timo 'cras' Sirainen
+  comments:
+    - double
+    - check 2019-02-12
+  contact: tss@iki.fi
+  description: /WHOIS all the users who send you a private message.
+  filename: autowhois.pl
+  license: Public Domain
+  modified: 2014-10-17 18:30:46
+  name: autowhois
+  url: http://irssi.org/
+  version: 1.1
+- authors: Janne Mikola
+  comments:
+    - double
+    - check 2019-02-12
+  contact: janne@mikola.info
+  description: /WHOIS anyone querying you automatically.
+  filename: autowhois_simple.pl
+  license: GPL
+  modified: 2014-10-17 18:30:46
+  name: autowhois_simple
+  url: http://www.mikola.info
+  version: 0.1
+- authors: 'Jean-Yves Lefort, Larry "Vizzie" Daffner, Kees Cook'
+  comments:
+    - check 2019-02-13
+  contact: 'jylefort@brutele.be, vizzie@airmail.net, kc@outflux.net'
+  description: 'Away with reason, unaway, and autoaway'
+  filename: away.pl
+  license: BSD
+  modified: 2014-10-17 18:30:46
+  name: away
+  version: 0.23
+- authors: Jean-Yves Lefort
+  comments:
+    - check 2019-02-13
+  contact: 'jylefort\@brutele.be, decadix on IRCNet'
+  description: Replaces your terminal bell by a command specified via /set; adds a beep_when_not_away setting
+  filename: beep.pl
+  license: BSD
+  modified: 2014-10-17 20:34:00
+  name: beep
+  url: http://void.adminz.be/irssi.shtml
+  version: 1.01

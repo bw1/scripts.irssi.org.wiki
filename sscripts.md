@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 145
+  * older as 2015 and not checket: 135
   * problem with travis: 16
-  * comments: 200
+  * comments: 210
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -283,16 +283,6 @@
     * @dgl
     * pull #581
 
-### autoclearinput.pl
-  * modified: 2014-08-01 15:27:47
-  * description: Automatically clears pending input when you are away.
-  * version: 1.0.1
-  * **comments:**
-    * 2019-02-10
-    * Undefined subroutine &Irssi::gui_input_set
-    * @tslocum
-    * pull #584
-
 ### oopsie.pl
   * modified: 2014-08-13 20:54:58
   * description: Stops those silly mistakes being sent (spaces at start of line, /1/1 for window changes, etc).
@@ -316,70 +306,28 @@
   * description: enhanced downloading, queing, searching from XDCC bots
   * version: 20141016
 
-### act_fifo.pl
-  * modified: 2014-10-17 18:30:46
-  * description: Print window activity to a fifo
-  * version: 1.1
-
-### ai.pl
-  * modified: 2014-10-17 18:30:46
-  * description: Puts people on ignore if they do a public away. See source for options.
-  * version: 0.3
-
-### aidle.pl
-  * modified: 2014-10-17 18:30:46
-  * description: Antyidler with random time
-  * version: 1.1b
-
 ### amarok_ssh.pl
   * modified: 2014-10-17 18:30:46
   * description: Retrievs song infos and controls amaroK via dcop, optionally running on another computer via ssh
   * version: 1.0
 
-### armeija.pl
-  * modified: 2014-10-17 18:30:46
-  * description: Ignores people bringin up boring/repeated subjects, plus replies.
-  * version: 0.4
-
-### auto_whois.pl
-  * modified: 2014-10-17 18:30:46
-  * description: /WHOIS all the users who send you a private message.
-  * version: 0.9
-
 ### autolimit.pl
   * modified: 2014-10-17 18:30:46
   * description: does an autolimit for a channel, set variables in the script
   * version: 1.00
+  * **comments:**
+    * 2019-02-12
+    * pull #586
 
 ### autoopper.pl
   * modified: 2014-10-17 18:30:46
   * description: Auto-op script with dynamic address support and random delay
   * version: 3.7
 
-### autowhois.pl
-  * modified: 2014-10-17 18:30:46
-  * description: /WHOIS all the users who send you a private message.
-  * version: 1.1
-
-### autowhois_simple.pl
-  * modified: 2014-10-17 18:30:46
-  * description: /WHOIS anyone querying you automatically.
-  * version: 0.1
-
-### away.pl
-  * modified: 2014-10-17 18:30:46
-  * description: Away with reason, unaway, and autoaway
-  * version: 0.23
-
 ### away2web.pl
   * modified: 2014-10-17 18:30:46
   * description: Write /away information to a file to be used on web pages
   * version: 2003100201
-
-### beep.pl
-  * modified: 2014-10-17 20:34:00
-  * description: Replaces your terminal bell by a command specified via /set; adds a beep_when_not_away setting
-  * version: 1.01
 
 ### beep_beep.pl
   * modified: 2014-10-17 20:34:00
