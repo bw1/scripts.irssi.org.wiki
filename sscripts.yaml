@@ -519,35 +519,11 @@
   name: autolimit
   url: http://irssi.dgl.cx/
   version: 1.00
-- authors: Toni Salomäki
-  commands: autoop_add autoop_check autoop_del autoop_dynamic autoop_load autoop_save autoop_show
-  contact: Toni@IRCNet
-  description: Auto-op script with dynamic address support and random delay
-  filename: autoopper.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 18:30:46
-  name: autoopper
-  url: http://vinku.dyndns.org/irssi_scripts/
-  version: 3.7
-- authors: Oskari 'Okko' Ojala
-  contact: sorter.irssi-scripts@okko.net
-  description: Write /away information to a file to be used on web pages
-  filename: away2web.pl
-  license: BSD
-  modified: 2014-10-17 18:30:46
-  name: away2web
-  version: 2003100201
-- authors: Georg Lukas
-  contact: georg@op-co.de
-  description: 'runs arbitrary command instead of system beep, includes flood protection'
-  filename: beep_beep.pl
-  license: Public Domain
-  modified: 2014-10-17 20:34:00
-  name: beep_beep
-  url: http://op-co.de/irssi/
-  version: 0.10
 - authors: Timo 'cras' Sirainen
   commands: chanshare
+  comments:
+    - 2019-02-13
+    - 'pull #587'
   contact: tss@iki.fi
   description: '/CHANSHARE - display people who are in more than one channel with you'
   filename: chanshare.pl
@@ -556,16 +532,10 @@
   name: chan share
   url: http://irssi.org/
   version: 0.3
-- authors: 'From irssi source, modified by David Leadbeater (dg)'
-  commands: clones
-  description: '/CLONES - Display clones in the active channel (with added options)'
-  filename: clones.pl
-  license: Same as Irssi
-  modified: 2014-10-17 20:34:00
-  name: clones
-  url: http://irssi.dgl.cx/
-  version: 2.01
 - authors: ak5
+  comments:
+    - 2019-02-17
+    - 'pull #589'
   contact: meister@hq.kroenk.remove-this-because-of-spam.de
   description: 'This script sets dcc_own_ip when starting a DCC send or chat.set dcc_ip_interface to your external interface, f.e. ppp0.If you are connecting though a router, set it to "router"'
   filename: dcc_ip.pl
@@ -583,16 +553,6 @@
   name: dccmove
   url: http://ninja.no/irssi/dccmove.pl
   version: 1.4
-- authors: Matti 'qvr' Hiljanen
-  commands: dccstat
-  contact: matti\@hiljanen.com
-  description: 'Shows verbose or short information of dcc send/gets on statusbar (speed, size, eta etc.)'
-  filename: dccstat.pl
-  license: 'GPL, Version 2'
-  modified: 2014-10-17 20:34:00
-  name: dccstat
-  url: http://matin.maapallo.org/softa/irssi
-  version: 1.52
 - authors: Benjamin Reed
   contact: ranger@befunk.com
   description: Logs URLs and posts them to del.icio.us
@@ -605,16 +565,10 @@
   version: 0.5
   www:
     - https://del.icio.us/
-- authors: 'Juerd (first version: Timo Sirainen)'
-  contact: juerd@juerd.nl
-  description: Caching dictionary based tab completion
-  filename: dictcomplete.pl
-  license: Public Domain
-  modified: 2014-10-17 20:34:00
-  name: Dictionary complete
-  url: http://juerd.nl/irssi/
-  version: 1.31
 - authors: PrincessLeia2
+  comments:
+    - '@pleia2'
+    - 'pull #590'
   contact: 'lyz\@princessleia.com '
   description: a script for accessing an email mysql database through irc
   filename: emaildb1.0.pl
@@ -5482,6 +5436,18 @@
   name: autowhois_simple
   url: http://www.mikola.info
   version: 0.1
+- authors: Toni Salomäki
+  commands: autoop_add autoop_check autoop_del autoop_dynamic autoop_load autoop_save autoop_show
+  comments:
+    - check 2019-02-13
+  contact: Toni@IRCNet
+  description: Auto-op script with dynamic address support and random delay
+  filename: autoopper.pl
+  license: GNU GPLv2 or later
+  modified: 2014-10-17 18:30:46
+  name: autoopper
+  url: http://vinku.dyndns.org/irssi_scripts/
+  version: 3.7
 - authors: 'Jean-Yves Lefort, Larry "Vizzie" Daffner, Kees Cook'
   comments:
     - check 2019-02-13
@@ -5492,6 +5458,16 @@
   modified: 2014-10-17 18:30:46
   name: away
   version: 0.23
+- authors: Oskari 'Okko' Ojala
+  comments:
+    - check 2019-02-13
+  contact: sorter.irssi-scripts@okko.net
+  description: Write /away information to a file to be used on web pages
+  filename: away2web.pl
+  license: BSD
+  modified: 2014-10-17 18:30:46
+  name: away2web
+  version: 2003100201
 - authors: Jean-Yves Lefort
   comments:
     - check 2019-02-13
@@ -5503,3 +5479,48 @@
   name: beep
   url: http://void.adminz.be/irssi.shtml
   version: 1.01
+- authors: Georg Lukas
+  comments:
+    - check 2019-02-13
+  contact: georg@op-co.de
+  description: 'runs arbitrary command instead of system beep, includes flood protection'
+  filename: beep_beep.pl
+  license: Public Domain
+  modified: 2014-10-17 20:34:00
+  name: beep_beep
+  url: http://op-co.de/irssi/
+  version: 0.10
+- authors: 'From irssi source, modified by David Leadbeater (dg)'
+  commands: clones
+  comments:
+    - check 2019-02-14
+  description: '/CLONES - Display clones in the active channel (with added options)'
+  filename: clones.pl
+  license: Same as Irssi
+  modified: 2014-10-17 20:34:00
+  name: clones
+  url: http://irssi.dgl.cx/
+  version: 2.01
+- authors: Matti 'qvr' Hiljanen
+  commands: dccstat
+  comments:
+    - check 2019-02-17
+  contact: matti\@hiljanen.com
+  description: 'Shows verbose or short information of dcc send/gets on statusbar (speed, size, eta etc.)'
+  filename: dccstat.pl
+  license: 'GPL, Version 2'
+  modified: 2014-10-17 20:34:00
+  name: dccstat
+  url: http://matin.maapallo.org/softa/irssi
+  version: 1.52
+- authors: 'Juerd (first version: Timo Sirainen)'
+  comments:
+    - check 2019-02-18
+  contact: juerd@juerd.nl
+  description: Caching dictionary based tab completion
+  filename: dictcomplete.pl
+  license: Public Domain
+  modified: 2014-10-17 20:34:00
+  name: Dictionary complete
+  url: http://juerd.nl/irssi/
+  version: 1.31

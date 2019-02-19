@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 135
+  * older as 2015 and not checket: 129
   * problem with travis: 16
-  * comments: 210
+  * comments: 219
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -319,60 +319,39 @@
     * 2019-02-12
     * pull #586
 
-### autoopper.pl
-  * modified: 2014-10-17 18:30:46
-  * description: Auto-op script with dynamic address support and random delay
-  * version: 3.7
-
-### away2web.pl
-  * modified: 2014-10-17 18:30:46
-  * description: Write /away information to a file to be used on web pages
-  * version: 2003100201
-
-### beep_beep.pl
-  * modified: 2014-10-17 20:34:00
-  * description: runs arbitrary command instead of system beep, includes flood protection
-  * version: 0.10
-
 ### chanshare.pl
   * modified: 2014-10-17 20:34:00
   * description: /CHANSHARE - display people who are in more than one channel with you
   * version: 0.3
-
-### clones.pl
-  * modified: 2014-10-17 20:34:00
-  * description: /CLONES - Display clones in the active channel (with added options)
-  * version: 2.01
+  * **comments:**
+    * 2019-02-13
+    * pull #587
 
 ### dcc_ip.pl
   * modified: 2014-10-17 20:34:00
   * description: This script sets dcc_own_ip when starting a DCC send or chat.set dcc_ip_interface to your external interface, f.e. ppp0.If you are connecting though a router, set it to "router"
   * version: 0.5
+  * **comments:**
+    * 2019-02-17
+    * pull #589
 
 ### dccmove.pl
   * modified: 2014-10-17 20:34:00
   * description: Move completed dcc gets to the subfolder done
   * version: 1.4
 
-### dccstat.pl
-  * modified: 2014-10-17 20:34:00
-  * description: Shows verbose or short information of dcc send/gets on statusbar (speed, size, eta etc.)
-  * version: 1.52
-
 ### deliciousurl.pl
   * modified: 2014-10-17 20:34:00
   * description: Logs URLs and posts them to del.icio.us
   * version: 0.5
 
-### dictcomplete.pl
-  * modified: 2014-10-17 20:34:00
-  * description: Caching dictionary based tab completion
-  * version: 1.31
-
 ### emaildb1.0.pl
   * modified: 2014-10-17 22:54:13
   * description: a script for accessing an email mysql database through irc
   * version: 1.0
+  * **comments:**
+    * @pleia2
+    * pull #590
 
 ### exec_clean.pl
   * modified: 2014-10-17 22:54:13
