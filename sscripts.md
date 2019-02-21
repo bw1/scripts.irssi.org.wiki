@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 129
+  * older as 2015 and not checket: 120
   * problem with travis: 16
-  * comments: 219
+  * comments: 228
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -183,14 +183,6 @@
     * single /whos filter not by input server but by network name in irssi
     * pull #583
 
-### ircsec.pl
-  * modified: 2008-05-25 13:44:01
-  * description: secures your conversation
-  * version: 2008051101
-  * **comments:**
-    * 2018-07-15
-    * pull #575
-
 ### oops.pl
   * modified: 2008-05-25 14:29:31
   * description: turns 'ls' in the beginning of a sent line into the names or whois commands
@@ -319,14 +311,6 @@
     * 2019-02-12
     * pull #586
 
-### chanshare.pl
-  * modified: 2014-10-17 20:34:00
-  * description: /CHANSHARE - display people who are in more than one channel with you
-  * version: 0.3
-  * **comments:**
-    * 2019-02-13
-    * pull #587
-
 ### dcc_ip.pl
   * modified: 2014-10-17 20:34:00
   * description: This script sets dcc_own_ip when starting a DCC send or chat.set dcc_ip_interface to your external interface, f.e. ppp0.If you are connecting though a router, set it to "router"
@@ -351,37 +335,34 @@
   * version: 1.0
   * **comments:**
     * @pleia2
-    * pull #590
+    * pull open, wait for #591
+    * pull #593
 
 ### exec_clean.pl
   * modified: 2014-10-17 22:54:13
   * description: Adds a setting to automatically terminate a process whose parent window has been closed
   * version: 1.01
-
-### extaway.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Extended Away & Back programm
-  * version: 1.0
+  * **comments:**
+    * 2019-02-19
+    * ?
+    * /win new hide; /exec -interactive sh -i
+    * ls
+    * /wc
+    * /exec
+    * /exec -close %0
 
 ### file.pl
   * modified: 2014-10-17 22:54:13
   * description: A command to output content of files in various ways
   * version: 1
-
-### find.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Finds a nick by real name, if he's on a channel with you.
-  * version: 0.2
+  * **comments:**
+    * 2019-02-19
+    * pull #592
 
 ### fleech.pl
   * modified: 2014-10-17 22:54:13
   * description: fserve leecher - helps you download files from file servers
   * version: 0.0.2i
-
-### friends_peder.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Basicly an autoop script with a nice interface and nick coloring ;)
-  * version: 1.34
 
 ### friends_shasta.pl
   * modified: 2014-10-17 22:54:13
@@ -398,30 +379,10 @@
   * description: Automatically request op from random opped person with specifed command from list after joining channel
   * version: 0.9b
 
-### gimmie.pl
-  * modified: 2014-10-17 22:54:13
-  * description: a bot script, using ! followed by anything the script will say (as an action): gets nickname anything
-  * version: 1.0
-
-### grep.pl
-  * modified: 2014-10-17 22:54:13
-  * description: /GREP [-i] [-w] [-v] [-F] <perl-regexp> <command to run>
-  * version: 2.1
-
 ### hl.pl
   * modified: 2014-10-17 22:54:13
   * description: responds to "!hl counterstrike.server " command on channels/msg's to query counter-strike servers
   * version: 1.2
-
-### hostname.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Adds a /HOSTNAME command; it will list all IP addresses on all interfaces found on your machine, resolve them, and allow you to choose one easily
-  * version: 1.01
-
-### ignore_log.pl
-  * modified: 2014-10-17 22:54:13
-  * description: script to log ignored messages
-  * version: 0.1
 
 ### ignoreoc.pl
   * modified: 2014-10-17 22:54:13
