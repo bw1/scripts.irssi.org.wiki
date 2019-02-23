@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 120
+  * older as 2015 and not checket: 116
   * problem with travis: 16
-  * comments: 228
+  * comments: 238
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -190,6 +190,7 @@
   * **comments:**
     * see pull #516
     * mineo/scripts.irssi.org #1
+    * pull #594
 
 ### efnetorg.pl
   * modified: 2008-05-25 14:59:13
@@ -447,56 +448,56 @@
   * modified: 2014-10-17 22:54:13
   * description: Remembers what people said last on what channels
   * version: 0.2
-
-### linkchan.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Link several channels on serveral networks
-  * version: 1.5
+  * **comments:**
+    * 2019-02-21
+    * pull #595
 
 ### listen.pl
   * modified: 2014-10-17 22:54:13
   * description: A simple mp3 display script that will display what mp3 you are playing in which software (mpg123, xmms, mp3blaster, etc) to your active channel or to a query window.
   * version: 0.2
-
-### logcompress.pl
-  * modified: 2014-10-17 22:54:13
-  * description: compress logfiles then they're rotated
-  * version: 0.01
-
-### lwho.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Displays users logged on system in current window, simple one
-  * version: 0.01a
+  * **comments:**
+    * 2019-02-22
+    * lsof mag kein latin umlaute im utf8 terminal
+    * pull #596
 
 ### mailcheck_mbox_flux.pl
   * modified: 2014-10-19 11:54:16
   * description: Polls your unix mailbox for new mail
   * version: 0.1
+  * **comments:**
+    * 2019-02-22
+    * settings in script
+    * pull #597
 
 ### mailcheck_pop3_kimmo.pl
   * modified: 2014-10-19 11:54:16
   * description: POP3 new mail notification and listing of mailbox contents. Use "/mail help" for instructions. Requires Net::POP3.
   * version: 0.5
+  * **comments:**
+    * 2019-02-23
+    * pull #598
 
 ### monitor.pl
   * modified: 2014-10-19 11:54:16
   * description: Interface to ratbox 2.1+ /monitor command
   * version: 1.0
 
-### mpg123.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Display current mpg123 track
-  * version: 0.01+1
-
 ### mysqlurllogger.pl
   * modified: 2014-10-19 11:54:16
   * description: logs url's to mysql database
   * version: 1.0
+  * **comments:**
+    * 2019-02-23
+    * pull #599
 
 ### nickban.pl
   * modified: 2014-10-19 11:54:16
   * description: A simple nick banner. If it encounters a nick it bans its host
   * version: 1.1
+  * **comments:**
+    * 2019-02-23
+    * pull #600
 
 ### nm.pl
   * modified: 2014-10-19 11:54:16

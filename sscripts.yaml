@@ -299,6 +299,7 @@
   comments:
     - 'see pull #516'
     - 'mineo/scripts.irssi.org #1'
+    - 'pull #594'
   contact: ''
   description: turns 'ls' in the beginning of a sent line into the names or whois commands
   filename: oops.pl
@@ -734,6 +735,9 @@
   www:
     - https://www.last.fm/user/darksoy
 - authors: Sander Smeenk
+  comments:
+    - 2019-02-21
+    - 'pull #595'
   contact: irssi@freshdot.net
   description: Remembers what people said last on what channels
   filename: lastspoke.pl
@@ -742,18 +746,12 @@
   name: lastspoke
   url: http://irssi.freshdot.net/
   version: 0.2
-- authors: Marcin 'Qrczak' Kowalczyk
-  commands: link
-  contact: qrczak@knm.org.pl
-  description: Link several channels on serveral networks
-  filename: linkchan.pl
-  license: GNU GPL
-  modified: 2014-10-17 22:54:13
-  name: LinkChan
-  url: http://qrnik.knm.org.pl/~qrczak/irssi/linkchan.pl
-  version: 1.5
 - authors: Csaba Nagy
   commands: listen
+  comments:
+    - 2019-02-22
+    - lsof mag kein latin umlaute im utf8 terminal
+    - 'pull #596'
   contact: lordpyre@negerno.hu
   description: 'A simple mp3 display script that will display what mp3 you are playing in which software (mpg123, xmms, mp3blaster, etc) to your active channel or to a query window.'
   filename: listen.pl
@@ -761,26 +759,11 @@
   modified: 2014-10-17 22:54:13
   name: listen
   version: 0.2
-- authors: Timo 'cras' Sirainen
-  contact: tss@iki.fi
-  description: compress logfiles then they're rotated
-  filename: logcompress.pl
-  license: Public Domain
-  modified: 2014-10-17 22:54:13
-  name: logcompress
-  url: http://irssi.org/
-  version: 0.01
-- authors: Mika
-  commands: lwho
-  contact: '[Mika] @ IRCnet'
-  description: 'Displays users logged on system in current window, simple one'
-  filename: lwho.pl
-  license: -
-  modified: 2014-10-17 22:54:13
-  name: Local who
-  url: -
-  version: 0.01a
 - authors: Erkki Seppälä
+  comments:
+    - 2019-02-22
+    - settings in script
+    - 'pull #597'
   contact: flux@inside.org
   description: Polls your unix mailbox for new mail
   filename: mailcheck_mbox_flux.pl
@@ -791,6 +774,9 @@
   version: 0.1
 - authors: Kimmo Lehto
   commands: mail
+  comments:
+    - 2019-02-23
+    - 'pull #598'
   contact: kimmo@a-men.org
   description: POP3 new mail notification and listing of mailbox contents. Use "/mail help" for instructions. Requires Net::POP3.
   filename: mailcheck_pop3_kimmo.pl
@@ -807,17 +793,10 @@
   modified: 2014-10-19 11:54:16
   name: monitor
   version: 1.0
-- authors: Ricardo Mesquita
-  commands: mpg123
-  contact: ricardomesquita@netcabo.pt
-  description: Display current mpg123 track
-  filename: mpg123.pl
-  license: GPLv2
-  modified: 2014-10-19 11:54:16
-  name: mpg123
-  url: http://pwp.netcabo.pt/ricardomesquita/irssi
-  version: 0.01+1
 - authors: 'Riku Voipio, lite'
+  comments:
+    - 2019-02-23
+    - 'pull #599'
   contact: riku.voipio@iki.fi
   description: logs url's to mysql database
   filename: mysqlurllogger.pl
@@ -828,6 +807,9 @@
   url: http://nchip.ukkosenjyly.mine.nu/irssiscripts/
   version: 1.0
 - authors: Roeland 'Trancer' Nieuwenhuis
+  comments:
+    - 2019-02-23
+    - 'pull #600'
   contact: irssi@trancer.nl
   description: A simple nick banner. If it encounters a nick it bans its host
   filename: nickban.pl
@@ -5551,3 +5533,50 @@
   name: ignore_log
   url: http://
   version: 0.1
+- authors: Marcin 'Qrczak' Kowalczyk
+  commands: link
+  comments:
+    - check 2019-02-22
+  contact: qrczak@knm.org.pl
+  description: Link several channels on serveral networks
+  filename: linkchan.pl
+  license: GNU GPL
+  modified: 2014-10-17 22:54:13
+  name: LinkChan
+  url: http://qrnik.knm.org.pl/~qrczak/irssi/linkchan.pl
+  version: 1.5
+- authors: Timo 'cras' Sirainen
+  comments:
+    - check 2019-02-22
+  contact: tss@iki.fi
+  description: compress logfiles then they're rotated
+  filename: logcompress.pl
+  license: Public Domain
+  modified: 2014-10-17 22:54:13
+  name: logcompress
+  url: http://irssi.org/
+  version: 0.01
+- authors: Mika
+  commands: lwho
+  comments:
+    - check 2019-02-22
+  contact: '[Mika] @ IRCnet'
+  description: 'Displays users logged on system in current window, simple one'
+  filename: lwho.pl
+  license: -
+  modified: 2014-10-17 22:54:13
+  name: Local who
+  url: -
+  version: 0.01a
+- authors: Ricardo Mesquita
+  commands: mpg123
+  comments:
+    - check 2019-02-23
+  contact: ricardomesquita@netcabo.pt
+  description: Display current mpg123 track
+  filename: mpg123.pl
+  license: GPLv2
+  modified: 2014-10-19 11:54:16
+  name: mpg123
+  url: http://pwp.netcabo.pt/ricardomesquita/irssi
+  version: 0.01+1
