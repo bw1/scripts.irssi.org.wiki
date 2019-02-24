@@ -817,45 +817,12 @@
   modified: 2014-10-19 11:54:16
   name: nickban
   version: 1.1
-- authors: BC-bd
-  commands: neatcolor
-  contact: bd@bc-bd.org
-  description: right aligned nicks depending on longest nick
-  filename: nm.pl
-  license: GPL v2
-  modified: 2014-10-19 11:54:16
-  name: nm
-  url: http://bc-bd.org/blog/irssi/
-  version: 0.3.10
-- authors: unknown
-  contact: bd@bc-bd.org
-  description: Prints an info about a newly started Query in your current window and runs a /whois on the nick.
-  filename: noisyquery.pl
-  license: GPL v2
-  modified: 2014-10-19 11:54:16
-  name: noisyquery
-  url: http://bc-bd.org/software.php3#irssi
-  version: 0.1.1
-- authors: Timo Sirainen
-  contact: tss@iki.fi
-  description: Prints private notices from people in the channel where they are joined with you. Useful when you get lots of private notices from some bots.
-  filename: noticemove.pl
-  license: Public Domain
-  modified: 2014-10-19 11:54:16
-  name: notice move
-  url: http://irssi.org/
-  version: 1.01
-- authors: Terje "xerath" Tjeldnes
-  commands: o
-  contact: terje@darkrealm.no
-  filename: opnotice.pl
-  license: GNU GPL v2
-  modified: 2014-10-19 11:54:16
-  name: Opnotice
-  url: http://palantir.darkrealm.no/opnotice.pl
-  version: 0.1
 - authors: Wohmatak
   commands: np npinfo
+  comments:
+    - 2019-02-24
+    - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=614854
+    - removed from debian on 2011
   contact: wohmatak@iglu.cz
   description: Displays the song played by orpheus
   filename: orphamp.pl
@@ -864,79 +831,6 @@
   name: orphamp
   url: http://irssi.org/
   version: 0.9
-- authors: Thomas Graf
-  commands: page
-  contact: irssi@reeler.org
-  description: display and send CTCP PAGE
-  filename: page_reeler.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-19 11:54:16
-  name: page
-  url: http://irssi.reeler.org/
-  version: 0.2
-- authors: 'Marcin Rozycki, Stanislaw Halik'
-  commands: paste
-  contact: derwan@irssi.pl
-  description: 'Usage: /paste [-all|-msgs|-public] [-c|-b] [-s|-l| where] [lines]'
-  filename: paste-derwan.pl
-  license: GNU GPL v2
-  modified: 2014-10-19 11:54:16
-  name: paste
-  url: http://derwan.irssi.pl
-  version: 0.9
-- authors: Kimmo Lehto
-  commands: play see start stop
-  contact: kimmo@a-men.org
-  description: 'Provides /start, /stop, /play <-nopack> <-nospace> paste mechanism - start and stop recording and then replay without linebreaks. Also /see to view what was recorded.'
-  filename: paste_kimmoke.pl
-  license: Public Domain
-  modified: 2014-10-19 11:54:16
-  name: Paste-KimmoKe
-  version: 0.1
-- authors: Adam Duck
-  commands: sound
-  contact: duck@cs.uni-frankfurt.de
-  description: does CTCP SOUNDs and other similar things.
-  filename: pggb_sound.pl
-  license: GPLv2
-  modified: 2014-10-19 11:54:16
-  modules: File::Listing
-  name: PGGB_sound
-  url: ''
-  version: 0.2.3.23b
-- authors: Stefan 'tommie' Tomanek
-  contact: stefan@pico.ruhr.de
-  description: restores the last lines of a query on re-creation
-  filename: queryresume.pl
-  license: GPLv2
-  modified: 2014-10-19 11:54:16
-  modules: Date::Format
-  name: QueryResume
-  version: 2003021201
-- authors: Timo Sirainen
-  description: Random quit messages
-  filename: quitmsg.pl
-  license: Public Domain
-  modified: 2014-10-19 11:54:16
-  name: quitmsg
-  version: 1.00
-- authors: Fernando J. Pereda
-  contact: ferdy@ferdyx.org
-  description: 'Random quit messages - based on quitmsg (Timo Sirainen)'
-  filename: quitrand.pl
-  license: GPLv2
-  modified: 2014-10-19 11:54:16
-  name: quitrand
-  version: 1.00
-- authors: legion
-  commands: randname
-  contact: a.lepore(at)email.it
-  description: Random "/set real_name" taken from a file.
-  filename: randname.pl
-  license: Public Domain
-  modified: 2014-10-19 11:54:16
-  name: RandName
-  version: 1.0
 - authors: Thomas Graf
   contact: irssi@reeler.org
   description: handle 005 and 010 server messages and reconnect to that server
@@ -3946,7 +3840,7 @@
   commands: paste
   comments:
     - 2018-07-14
-    - 'Issue #520'
+    - 'pull #520'
   contact: derwan@irssi.pl
   description: 'Pasting lines to specified targets, type "/paste -help" for help'
   filename: paste_derwan.pl
@@ -5580,3 +5474,139 @@
   name: mpg123
   url: http://pwp.netcabo.pt/ricardomesquita/irssi
   version: 0.01+1
+- authors: BC-bd
+  commands: neatcolor
+  comments:
+    - check 2019-02-24
+  contact: bd@bc-bd.org
+  description: right aligned nicks depending on longest nick
+  filename: nm.pl
+  license: GPL v2
+  modified: 2014-10-19 11:54:16
+  name: nm
+  url: http://bc-bd.org/blog/irssi/
+  version: 0.3.10
+- authors: unknown
+  comments:
+    - check 2019-02-24
+  contact: bd@bc-bd.org
+  description: Prints an info about a newly started Query in your current window and runs a /whois on the nick.
+  filename: noisyquery.pl
+  license: GPL v2
+  modified: 2014-10-19 11:54:16
+  name: noisyquery
+  url: http://bc-bd.org/software.php3#irssi
+  version: 0.1.1
+- authors: Timo Sirainen
+  comments:
+    - check 2019-02-24
+  contact: tss@iki.fi
+  description: Prints private notices from people in the channel where they are joined with you. Useful when you get lots of private notices from some bots.
+  filename: noticemove.pl
+  license: Public Domain
+  modified: 2014-10-19 11:54:16
+  name: notice move
+  url: http://irssi.org/
+  version: 1.01
+- authors: Terje "xerath" Tjeldnes
+  commands: o
+  comments:
+    - check 2019-02-24
+  contact: terje@darkrealm.no
+  filename: opnotice.pl
+  license: GNU GPL v2
+  modified: 2014-10-19 11:54:16
+  name: Opnotice
+  url: http://palantir.darkrealm.no/opnotice.pl
+  version: 0.1
+- authors: Thomas Graf
+  commands: page
+  comments:
+    - check 2019-02-24
+  contact: irssi@reeler.org
+  description: display and send CTCP PAGE
+  filename: page_reeler.pl
+  license: GNU GPLv2 or later
+  modified: 2014-10-19 11:54:16
+  name: page
+  url: http://irssi.reeler.org/
+  version: 0.2
+- authors: 'Marcin Rozycki, Stanislaw Halik'
+  commands: paste
+  comments:
+    - 2019-02-24
+    - see also paste_derwan.pl
+    - check 2019-02-24
+  contact: derwan@irssi.pl
+  description: 'Usage: /paste [-all|-msgs|-public] [-c|-b] [-s|-l| where] [lines]'
+  filename: paste-derwan.pl
+  license: GNU GPL v2
+  modified: 2014-10-19 11:54:16
+  name: paste
+  url: http://derwan.irssi.pl
+  version: 0.9
+- authors: Kimmo Lehto
+  commands: play see start stop
+  comments:
+    - check 2019-02-24
+  contact: kimmo@a-men.org
+  description: 'Provides /start, /stop, /play <-nopack> <-nospace> paste mechanism - start and stop recording and then replay without linebreaks. Also /see to view what was recorded.'
+  filename: paste_kimmoke.pl
+  license: Public Domain
+  modified: 2014-10-19 11:54:16
+  name: Paste-KimmoKe
+  version: 0.1
+- authors: Adam Duck
+  commands: sound
+  comments:
+    - check 2019-02-24
+  contact: duck@cs.uni-frankfurt.de
+  description: does CTCP SOUNDs and other similar things.
+  filename: pggb_sound.pl
+  license: GPLv2
+  modified: 2014-10-19 11:54:16
+  modules: File::Listing
+  name: PGGB_sound
+  url: ''
+  version: 0.2.3.23b
+- authors: Stefan 'tommie' Tomanek
+  comments:
+    - check 2019-02-24
+  contact: stefan@pico.ruhr.de
+  description: restores the last lines of a query on re-creation
+  filename: queryresume.pl
+  license: GPLv2
+  modified: 2014-10-19 11:54:16
+  modules: Date::Format
+  name: QueryResume
+  version: 2003021201
+- authors: Timo Sirainen
+  comments:
+    - check 2019-02-24
+  description: Random quit messages
+  filename: quitmsg.pl
+  license: Public Domain
+  modified: 2014-10-19 11:54:16
+  name: quitmsg
+  version: 1.00
+- authors: Fernando J. Pereda
+  comments:
+    - check 2019-02-24
+  contact: ferdy@ferdyx.org
+  description: 'Random quit messages - based on quitmsg (Timo Sirainen)'
+  filename: quitrand.pl
+  license: GPLv2
+  modified: 2014-10-19 11:54:16
+  name: quitrand
+  version: 1.00
+- authors: legion
+  commands: randname
+  comments:
+    - check 2019-02-24
+  contact: a.lepore(at)email.it
+  description: Random "/set real_name" taken from a file.
+  filename: randname.pl
+  license: Public Domain
+  modified: 2014-10-19 11:54:16
+  name: RandName
+  version: 1.0

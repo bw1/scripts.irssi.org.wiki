@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 116
+  * older as 2015 and not checket: 104
   * problem with travis: 16
-  * comments: 238
+  * comments: 251
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -499,70 +499,14 @@
     * 2019-02-23
     * pull #600
 
-### nm.pl
-  * modified: 2014-10-19 11:54:16
-  * description: right aligned nicks depending on longest nick
-  * version: 0.3.10
-
-### noisyquery.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Prints an info about a newly started Query in your current window and runs a /whois on the nick.
-  * version: 0.1.1
-
-### noticemove.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Prints private notices from people in the channel where they are joined with you. Useful when you get lots of private notices from some bots.
-  * version: 1.01
-
-### opnotice.pl
-  * modified: 2014-10-19 11:54:16
-  * description: 
-  * version: 0.1
-
 ### orphamp.pl
   * modified: 2014-10-19 11:54:16
   * description: Displays the song played by orpheus
   * version: 0.9
-
-### page_reeler.pl
-  * modified: 2014-10-19 11:54:16
-  * description: display and send CTCP PAGE
-  * version: 0.2
-
-### paste-derwan.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Usage: /paste [-all|-msgs|-public] [-c|-b] [-s|-l| where] [lines]
-  * version: 0.9
-
-### paste_kimmoke.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Provides /start, /stop, /play <-nopack> <-nospace> paste mechanism - start and stop recording and then replay without linebreaks. Also /see to view what was recorded.
-  * version: 0.1
-
-### pggb_sound.pl
-  * modified: 2014-10-19 11:54:16
-  * description: does CTCP SOUNDs and other similar things.
-  * version: 0.2.3.23b
-
-### queryresume.pl
-  * modified: 2014-10-19 11:54:16
-  * description: restores the last lines of a query on re-creation
-  * version: 2003021201
-
-### quitmsg.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Random quit messages
-  * version: 1.00
-
-### quitrand.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Random quit messages - based on quitmsg (Timo Sirainen)
-  * version: 1.00
-
-### randname.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Random "/set real_name" taken from a file.
-  * version: 1.0
+  * **comments:**
+    * 2019-02-24
+    * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=614854
+    * removed from debian on 2011
 
 ### redirect.pl
   * modified: 2014-10-19 11:54:16
