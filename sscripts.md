@@ -2,7 +2,7 @@
   * Scripts: 525
   * older as 2015 and not checket: 101
   * problem with travis: 16
-  * comments: 252
+  * comments: 253
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -500,6 +500,9 @@
   * modified: 2014-10-19 11:54:16
   * description: Lets you run commands remotely via /msg and a password
   * version: 1
+  * **comments:**
+    * 2019-02-25
+    * pull #602
 
 ### autoop.pl
   * modified: 2014-10-24 12:54:12

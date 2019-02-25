@@ -818,6 +818,9 @@
   version: 0.1
 - authors: David Leadbeater
   commands: remote
+  comments:
+    - 2019-02-25
+    - 'pull #602'
   contact: dgl@dgl.cx
   description: Lets you run commands remotely via /msg and a password
   filename: remote.pl
