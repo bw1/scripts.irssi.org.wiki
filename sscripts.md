@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 104
+  * older as 2015 and not checket: 101
   * problem with travis: 16
-  * comments: 251
+  * comments: 252
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -182,15 +182,6 @@
     * search by input server
     * single /whos filter not by input server but by network name in irssi
     * pull #583
-
-### oops.pl
-  * modified: 2008-05-25 14:29:31
-  * description: turns 'ls' in the beginning of a sent line into the names or whois commands
-  * version: 20071209
-  * **comments:**
-    * see pull #516
-    * mineo/scripts.irssi.org #1
-    * pull #594
 
 ### efnetorg.pl
   * modified: 2008-05-25 14:59:13
@@ -470,14 +461,6 @@
     * settings in script
     * pull #597
 
-### mailcheck_pop3_kimmo.pl
-  * modified: 2014-10-19 11:54:16
-  * description: POP3 new mail notification and listing of mailbox contents. Use "/mail help" for instructions. Requires Net::POP3.
-  * version: 0.5
-  * **comments:**
-    * 2019-02-23
-    * pull #598
-
 ### monitor.pl
   * modified: 2014-10-19 11:54:16
   * description: Interface to ratbox 2.1+ /monitor command
@@ -512,11 +495,6 @@
   * modified: 2014-10-19 11:54:16
   * description: handle 005 and 010 server messages and reconnect to that server
   * version: 0.1
-
-### relm.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Keeps last 15 messages in cache
-  * version: 1.0
 
 ### remote.pl
   * modified: 2014-10-19 11:54:16

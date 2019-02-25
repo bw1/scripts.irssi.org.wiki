@@ -295,18 +295,6 @@
   modified: 2008-05-17 17:39:09
   name: whos
   version: 1.00
-- authors: ''
-  comments:
-    - 'see pull #516'
-    - 'mineo/scripts.irssi.org #1'
-    - 'pull #594'
-  contact: ''
-  description: turns 'ls' in the beginning of a sent line into the names or whois commands
-  filename: oops.pl
-  license: Public Domain
-  modified: 2008-05-25 14:29:31
-  name: oops
-  version: 20071209
 - authors: Espen Holm Nilsen
   comments:
     - '?'
@@ -772,18 +760,6 @@
   name: Mail Check
   url: http://xulfad.inside.org/~flux/software/irssi/
   version: 0.1
-- authors: Kimmo Lehto
-  commands: mail
-  comments:
-    - 2019-02-23
-    - 'pull #598'
-  contact: kimmo@a-men.org
-  description: POP3 new mail notification and listing of mailbox contents. Use "/mail help" for instructions. Requires Net::POP3.
-  filename: mailcheck_pop3_kimmo.pl
-  license: Public Domain
-  modified: 2014-10-19 11:54:16
-  name: Mailcheck-POP3
-  version: 0.5
 - authors: Jilles Tjoelker
   commands: monitor
   contact: jilles@stack.nl
@@ -840,15 +816,6 @@
   name: redirect
   url: http://irssi.reeler.org/
   version: 0.1
-- authors: Maciek 'fahren' Freudenheim
-  commands: relm
-  contact: fahren@bochnia.pl
-  description: Keeps last 15 messages in cache
-  filename: relm.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-19 11:54:16
-  name: REdirect Last Message
-  version: 1.0
 - authors: David Leadbeater
   commands: remote
   contact: dgl@dgl.cx
@@ -4831,6 +4798,18 @@
   modified: 2008-05-25 14:42:28
   name: Enanched LIST
   version: 1.0
+- authors: bw1 and others
+  comments:
+    - 'see pull #516'
+    - 'mineo/scripts.irssi.org #1'
+    - 'pull #594'
+  contact: bw1@aol.at
+  description: turns 'll' and 'ls' in the beginning of a sent line into the names or whois commands
+  filename: oops.pl
+  license: Public Domain
+  modified: 2019-01-15 15:07:59
+  name: oops
+  version: 20180707
 - authors: Bitt Faulk
   comments:
     - für irssi v0.8.15
@@ -5474,6 +5453,18 @@
   name: mpg123
   url: http://pwp.netcabo.pt/ricardomesquita/irssi
   version: 0.01+1
+- authors: Kimmo Lehto
+  commands: mail
+  comments:
+    - 2019-02-23
+    - 'pull #598'
+  contact: kimmo@a-men.org
+  description: POP3 new mail notification and listing of mailbox contents. Use "/mail help" for instructions. Requires Net::POP3.
+  filename: mailcheck_pop3_kimmo.pl
+  license: Public Domain
+  modified: 2019-02-23 15:26:32
+  name: Mailcheck-POP3
+  version: 0.6
 - authors: BC-bd
   commands: neatcolor
   comments:
@@ -5610,3 +5601,15 @@
   modified: 2014-10-19 11:54:16
   name: RandName
   version: 1.0
+- authors: Maciek 'fahren' Freudenheim
+  commands: relm
+  comments:
+    - 2019-02-25
+    - 'pull #601'
+  contact: fahren@bochnia.pl
+  description: Keeps last 15 messages in cache
+  filename: relm.pl
+  license: GNU GPLv2 or later
+  modified: 2019-02-25 10:29:22
+  name: REdirect Last Message
+  version: 1.1
