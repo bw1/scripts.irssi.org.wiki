@@ -278,23 +278,6 @@
   modified: 2008-05-17 17:39:09
   name: Poison
   version: 2003020801
-- authors: Erik Fears
-  commands: whos
-  comments:
-    - 2019-01-09
-    - m/$parameter/
-    - 'pull #573'
-    - close
-    - search by input server
-    - single /whos filter not by input server but by network name in irssi
-    - 'pull #583'
-  contact: strtok@softhome.net
-  description: This script allows you to view all users on a specific server.
-  filename: whos.pl
-  license: GPL
-  modified: 2008-05-17 17:39:09
-  name: whos
-  version: 1.00
 - authors: Espen Holm Nilsen
   comments:
     - '?'
@@ -495,18 +478,6 @@
   name: autolimit
   url: http://irssi.dgl.cx/
   version: 1.00
-- authors: ak5
-  comments:
-    - 2019-02-17
-    - 'pull #589'
-  contact: meister@hq.kroenk.remove-this-because-of-spam.de
-  description: 'This script sets dcc_own_ip when starting a DCC send or chat.set dcc_ip_interface to your external interface, f.e. ppp0.If you are connecting though a router, set it to "router"'
-  filename: dcc_ip.pl
-  license: Public Domain
-  modified: 2014-10-17 20:34:00
-  name: dcc_ip
-  url: http://hq.kroenk.de/?gnu/irssi
-  version: 0.5
 - authors: Peder Stray
   contact: peder@ninja.no
   description: Move completed dcc gets to the subfolder done
@@ -722,18 +693,6 @@
   version: 5.8
   www:
     - https://www.last.fm/user/darksoy
-- authors: Sander Smeenk
-  comments:
-    - 2019-02-21
-    - 'pull #595'
-  contact: irssi@freshdot.net
-  description: Remembers what people said last on what channels
-  filename: lastspoke.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 22:54:13
-  name: lastspoke
-  url: http://irssi.freshdot.net/
-  version: 0.2
 - authors: Csaba Nagy
   commands: listen
   comments:
@@ -829,18 +788,12 @@
   name: remote
   url: http://irssi.dgl.cx/
   version: 1
-- authors: Timo Sirainen & Jostein Kjønigsen
-  commands: autoop
-  description: Simple auto-op script
-  filename: autoop.pl
-  license: Public Domain
-  modified: 2014-10-24 12:54:12
-  name: autoop
-  version: 1.10
 - authors: Maciek 'fahren' Freudenheim
   comments:
     - maybe a bug
     - maybe old and unneeded
+    - 2019-02-27
+    - 'pull #604'
   contact: fahren@bochnia.pl
   description: Provides access to script's help
   filename: scripthelp.pl
@@ -859,6 +812,9 @@
   version: 2
 - authors: optical
   commands: seti
+  comments:
+    - 2019-02-28
+    - boinc
   contact: optical@linux.nu
   description: Tell ppl how far you've gotten with you SETI\@home workunit.
   filename: seti.pl
@@ -897,16 +853,6 @@
     - http://boa.eragsm.com.pl/sms/sendsms.asp
     - http://sms.plusgsm.pl/sms/sendsms.php
     - http://sms.idea.pl/sendsms.asp
-- authors: David Rudie
-  commands: sysinfo
-  contact: david@inexistent.com
-  description: Cross-platform/architecture system information script.
-  filename: sysinfo270-irssi.pl
-  license: BSD
-  modified: 2014-10-24 23:01:30
-  name: SysInfo
-  url: http://www.inexistent.com/
-  version: 2.70
 - authors: Alexander Mieland
   contact: dma147\@mieland-programming.de
   description: This script talks to you *g*. It reads the chat-msgs for you.
@@ -915,17 +861,10 @@
   modified: 2014-10-24 23:01:30
   name: Talk
   version: 1.01
-- authors: Teemu Hjelt
-  commands: thistory tinfo topichistory topicinfo
-  contact: temex@iki.fi
-  description: Keeps information about the most recent topics of the channels you are on.
-  filename: thistory.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-24 23:01:30
-  name: topic history
-  url: http://www.iki.fi/temex/
-  version: 1.05
 - authors: 'Timo Sirainen, David Leadbeater'
+  comments:
+    - 2019-03-01
+    - break things maybe
   contact: 'tss@iki.fi, dgl@dgl.cx'
   description: Display configurable title as XTerm title
   filename: title.pl
@@ -967,25 +906,6 @@
   name: twsocials.pl
   url: http://irssi.darktalker.net/
   version: 1.02
-- authors: Michiel
-  commands: u
-  contact: michiel@dotgeek.org
-  description: BitchX /u clone. Use /u <regex> to show all nicks (including ident@host) matching regex in the current channel.
-  filename: u.pl
-  license: GNU GPL
-  modified: 2014-10-24 23:01:30
-  name: List nicks in channel
-  url: http://otoria.freecode.nl/~michiel/u.pl
-  version: 1.3
-- authors: Peder Stray
-  contact: peder@ninja.no
-  description: Try a little harder to figure out client uptime
-  filename: uptime.pl
-  license: GPL
-  modified: 2014-10-24 23:01:30
-  name: uptime
-  url: http://ninja.no/irssi/uptime.pl
-  version: 1.6
 - authors: Thomas Graf
   commands: head url
   contact: irssi@reeler.org
@@ -2114,15 +2034,6 @@
   modules: Glib::Object::Introspection HTML::Entities
   name: desktop-notify
   version: 1.0.1
-- authors: nohar
-  commands: go
-  contact: nohar@freenode
-  description: Implements /go command that activates a window given a name/partial name. It features a nice completion.
-  filename: go.pl
-  license: GPLv2 or later
-  modified: 2017-02-02 02:40:44
-  name: go to window
-  version: 1.1
 - authors: martin f. krafft
   contact: madduck@madduck.net
   description: hooks into every signal and writes the information provided to a file
@@ -5315,6 +5226,18 @@
   name: dccstat
   url: http://matin.maapallo.org/softa/irssi
   version: 1.52
+- authors: 'ak5, bw1'
+  comments:
+    - 2019-02-17
+    - 'pull #589'
+  contact: meister@hq.kroenk.remove-this-because-of-spam.de
+  description: 'This script sets dcc_own_ip when starting a DCC send or chat.set dcc_ip_interface to your external interface, f.e. ppp0.If you are connecting though a router, set it to "router"'
+  filename: dcc_ip.pl
+  license: Public Domain
+  modified: 2019-02-17 21:08:42
+  name: dcc_ip
+  url: http://hq.kroenk.de/?gnu/irssi
+  version: 0.6
 - authors: 'Juerd (first version: Timo Sirainen)'
   comments:
     - check 2019-02-18
@@ -5409,6 +5332,23 @@
   name: ignore_log
   url: http://
   version: 0.1
+- authors: Erik Fears
+  commands: whos whoss
+  comments:
+    - 2019-01-09
+    - m/$parameter/
+    - 'pull #573'
+    - close
+    - search by input server
+    - single /whos filter not by input server but by network name in irssi
+    - 'pull #583'
+  contact: strtok@softhome.net
+  description: This script allows you to view all users on a specific server.
+  filename: whos.pl
+  license: GPL
+  modified: 2019-02-21 18:32:39
+  name: whos
+  version: 1.01
 - authors: Marcin 'Qrczak' Kowalczyk
   commands: link
   comments:
@@ -5444,6 +5384,18 @@
   name: Local who
   url: -
   version: 0.01a
+- authors: Sander Smeenk
+  comments:
+    - 2019-02-21
+    - 'pull #595'
+  contact: irssi@freshdot.net
+  description: Remembers what people said last on what channels
+  filename: lastspoke.pl
+  license: GNU GPLv2 or later
+  modified: 2019-02-22 00:22:28
+  name: lastspoke
+  url: http://irssi.freshdot.net/
+  version: 0.3
 - authors: Ricardo Mesquita
   commands: mpg123
   comments:
@@ -5616,3 +5568,70 @@
   modified: 2019-02-25 10:29:22
   name: REdirect Last Message
   version: 1.1
+- authors: Timo Sirainen & Jostein Kjønigsen
+  commands: autoop
+  comments:
+    - check 2019-02-27
+  description: Simple auto-op script
+  filename: autoop.pl
+  license: Public Domain
+  modified: 2014-10-24 12:54:12
+  name: autoop
+  version: 1.10
+- authors: nohar
+  commands: go
+  contact: nohar@freenode
+  description: Implements /go command that activates a window given a name/partial name. It features a nice completion.
+  filename: go.pl
+  license: GPLv2 or later
+  modified: 2019-02-28 07:48:53
+  name: go to window
+  version: 1.1.1
+- authors: David Rudie
+  commands: sysinfo
+  comments:
+    - brocken with alpine
+    - check 2019-03-01
+  contact: david@inexistent.com
+  description: Cross-platform/architecture system information script.
+  filename: sysinfo270-irssi.pl
+  license: BSD
+  modified: 2014-10-24 23:01:30
+  name: SysInfo
+  url: http://www.inexistent.com/
+  version: 2.70
+- authors: Teemu Hjelt
+  commands: thistory tinfo topichistory topicinfo
+  comments:
+    - check 2019-03-01
+  contact: temex@iki.fi
+  description: Keeps information about the most recent topics of the channels you are on.
+  filename: thistory.pl
+  license: GNU GPLv2 or later
+  modified: 2014-10-24 23:01:30
+  name: topic history
+  url: http://www.iki.fi/temex/
+  version: 1.05
+- authors: Michiel
+  commands: u
+  comments:
+    - check 2019-03-01
+  contact: michiel@dotgeek.org
+  description: BitchX /u clone. Use /u <regex> to show all nicks (including ident@host) matching regex in the current channel.
+  filename: u.pl
+  license: GNU GPL
+  modified: 2014-10-24 23:01:30
+  name: List nicks in channel
+  url: http://otoria.freecode.nl/~michiel/u.pl
+  version: 1.3
+- authors: Peder Stray
+  comments:
+    - check 2019-03-01
+  contact: peder@ninja.no
+  description: Try a little harder to figure out client uptime
+  filename: uptime.pl
+  license: GPL
+  modified: 2014-10-24 23:01:30
+  name: uptime
+  url: http://ninja.no/irssi/uptime.pl
+  version: 1.6

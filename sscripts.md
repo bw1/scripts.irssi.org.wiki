@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 101
+  * older as 2015 and not checket: 93
   * problem with travis: 16
-  * comments: 253
+  * comments: 260
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -170,19 +170,6 @@
     * https://en.wikipedia.org/wiki/GiFT
     * https://sourceforge.net/projects/gift/files/
 
-### whos.pl
-  * modified: 2008-05-17 17:39:09
-  * description: This script allows you to view all users on a specific server.
-  * version: 1.00
-  * **comments:**
-    * 2019-01-09
-    * m/$parameter/
-    * pull #573
-    * close
-    * search by input server
-    * single /whos filter not by input server but by network name in irssi
-    * pull #583
-
 ### efnetorg.pl
   * modified: 2008-05-25 14:59:13
   * description: Print the real IP address of efnet.org clients when they join/part channels, and whois.
@@ -302,14 +289,6 @@
   * **comments:**
     * 2019-02-12
     * pull #586
-
-### dcc_ip.pl
-  * modified: 2014-10-17 20:34:00
-  * description: This script sets dcc_own_ip when starting a DCC send or chat.set dcc_ip_interface to your external interface, f.e. ppp0.If you are connecting though a router, set it to "router"
-  * version: 0.5
-  * **comments:**
-    * 2019-02-17
-    * pull #589
 
 ### dccmove.pl
   * modified: 2014-10-17 20:34:00
@@ -435,14 +414,6 @@
   * description: A now-playing-script which uses Last.fm
   * version: 5.8
 
-### lastspoke.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Remembers what people said last on what channels
-  * version: 0.2
-  * **comments:**
-    * 2019-02-21
-    * pull #595
-
 ### listen.pl
   * modified: 2014-10-17 22:54:13
   * description: A simple mp3 display script that will display what mp3 you are playing in which software (mpg123, xmms, mp3blaster, etc) to your active channel or to a query window.
@@ -504,11 +475,6 @@
     * 2019-02-25
     * pull #602
 
-### autoop.pl
-  * modified: 2014-10-24 12:54:12
-  * description: Simple auto-op script
-  * version: 1.10
-
 ### scripthelp.pl
   * modified: 2014-10-24 23:01:30
   * description: Provides access to script's help
@@ -516,6 +482,8 @@
   * **comments:**
     * maybe a bug
     * maybe old and unneeded
+    * 2019-02-27
+    * pull #604
 
 ### servercomplete.pl
   * modified: 2014-10-24 23:01:30
@@ -526,6 +494,9 @@
   * modified: 2014-10-24 23:01:30
   * description: Tell ppl how far you've gotten with you SETI\@home workunit.
   * version: 0.1
+  * **comments:**
+    * 2019-02-28
+    * boinc
 
 ### shorturl.pl
   * modified: 2014-10-24 23:01:30
@@ -540,25 +511,18 @@
   * description: /ADDSMS, /DELSMS, /LISTSMS and /SMS - phone address-book with smssender, for now supports only Polish operators
   * version: 1.5b
 
-### sysinfo270-irssi.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Cross-platform/architecture system information script.
-  * version: 2.70
-
 ### talk.pl
   * modified: 2014-10-24 23:01:30
   * description: This script talks to you *g*. It reads the chat-msgs for you.
   * version: 1.01
 
-### thistory.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Keeps information about the most recent topics of the channels you are on.
-  * version: 1.05
-
 ### title.pl
   * modified: 2014-10-24 23:01:30
   * description: Display configurable title as XTerm title
   * version: 3.2b
+  * **comments:**
+    * 2019-03-01
+    * break things maybe
 
 ### tracknick.pl
   * modified: 2014-10-24 23:01:30
@@ -577,16 +541,6 @@
   * modified: 2014-10-24 23:01:30
   * description: IRC version of Social Commands
   * version: 1.02
-
-### u.pl
-  * modified: 2014-10-24 23:01:30
-  * description: BitchX /u clone. Use /u <regex> to show all nicks (including ident@host) matching regex in the current channel.
-  * version: 1.3
-
-### uptime.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Try a little harder to figure out client uptime
-  * version: 1.6
 
 ### url_log.pl
   * modified: 2014-10-24 23:01:30
