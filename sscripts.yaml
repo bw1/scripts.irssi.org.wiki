@@ -896,18 +896,11 @@
   travisfail: HDR
   www:
     - http://www.port.hu/pls/tv/tv.prog?i_days=1&i_ch=1&i_ch_nr=1
-- authors: John Engelbrecht
-  contact: jengelbr@yahoo.com
-  description: IRC version of Social Commands
-  filename: twsocials.pl
-  license: Public Domain
-  modified: 2014-10-24 23:01:30
-  modules: DBI
-  name: twsocials.pl
-  url: http://irssi.darktalker.net/
-  version: 1.02
 - authors: Thomas Graf
   commands: head url
+  comments:
+    - 2019-03-02
+    - 'pull #605'
   contact: irssi@reeler.org
   description: 'logs urls to textfile or/and database, able to list, quote, open or `http head` saved urls.'
   filename: url_log.pl
@@ -918,6 +911,9 @@
   url: http://irssi.reeler.org/url/
   version: 0.2
 - authors: Jakub Jankowski
+  comments:
+    - 2019-03-02
+    - 'pull #606'
   contact: shasta@toxcorp.com
   description: Provides RSS feeds with URLs pasted on your channels.
   filename: urlfeed.pl
@@ -927,44 +923,6 @@
   name: URLfeed
   url: http://toxcorp.com/irc/irssi/urlfeed/
   version: 1.28
-- authors: bwolf
-  commands: url
-  contact: bwolf@geekmind.org
-  description: URL grabber with HTML generation and cmd execution
-  filename: urlplot.pl
-  license: BSD
-  modified: 2014-10-24 23:01:30
-  name: urlplot
-  url: http://www.geekmind.net
-  version: 1.2
-- authors: Jean-Yves Lefort
-  contact: 'jylefort\@brutele.be, decadix on IRCNet'
-  description: Adds a -cmd option to the /USERHOST builtin command
-  filename: userhost.pl
-  license: BSD
-  modified: 2014-10-24 23:01:30
-  name: userhost
-  url: http://void.adminz.be/irssi.shtml
-  version: 0.23
-- authors: Jean-Yves Lefort
-  commands: users
-  contact: 'jylefort\@brutele.be, decadix on IRCnet'
-  description: Implements /USERS
-  filename: users.pl
-  license: BSD
-  modified: 2014-10-24 23:01:30
-  name: users
-  version: 2.3
-- authors: c0ffee
-  commands: vstat
-  contact: c0ffee@penguin-breeder.org
-  description: 'shows top[0-9]+ irc client versions in a channel'
-  filename: version-stat.pl
-  license: Public Domain
-  modified: 2014-10-24 23:01:30
-  name: version-stats
-  url: http://www.penguin-breeder.org/?page=irssi
-  version: 0.1
 - authors: "Matti 'qvr' Hiljanen, Piotr 'Pieta' Szymanski"
   commands: vol wa
   contact: 'matti@hiljanen.com, pieta@osiedle.net.pl'
@@ -975,17 +933,11 @@
   name: wa
   url: http://matin.maapallo.org/softa/irssi
   version: 2.3.1
-- authors: ThEbUtChE
-  commands: watch
-  contact: thebutche@interec.org
-  description: Uso del comando watch para irssi.
-  filename: watch.pl
-  license: BSD
-  modified: 2014-10-24 23:01:30
-  name: Watch script
-  url: http://www.nebulosa.org
-  version: 1.0
 - authors: Matti 'qvr' Hiljanen
+  comments:
+    - 2019-03-02
+    - '@qvr'
+    - 'pull #607'
   contact: matti@hiljanen.com
   description: A simple word kickbanner
   filename: wkb.pl
@@ -1016,6 +968,9 @@
   url: none
   version: 0.14
 - authors: 'Marcel Kossin, Makaze'
+  comments:
+    - 2019-03-03
+    - 'pull #608'
   contact: izaya.orihara@gmail
   description: A concise dice simulator for channels.
   filename: dice_concise.pl
@@ -1023,14 +978,6 @@
   modified: 2014-10-30 17:21:08
   name: dice_concise
   version: 0.1.5
-- authors: Mikko 'Quidz' Salmi
-  contact: mikko@quidz.net
-  description: adds public channel command for counting down something
-  filename: countdown.pl
-  license: Public Domain
-  modified: 2014-11-06 21:34:32
-  name: countdown
-  version: 1.0
 - authors: Sam Stoller
   contact: snstoller@gmail.com
   description: Assign colors to tweet message components
@@ -1040,15 +987,6 @@
   name: Twitter Theme
   url: http://github.com/samstoller/irssi-twitter-theme
   version: 0.4
-- authors: Piotr Krukowiecki
-  contact: piotr \at/ krukowiecki /dot\ net
-  description: 'cron implementation, allows to execute commands at given interval/time'
-  filename: cron.pl
-  license: GNU GPLv2
-  modified: 2014-11-12 12:23:06
-  name: cron aka jobs
-  url: http://www.krukowiecki.net/code/irssi/
-  version: 0.12
 - authors: Mantas Mikulėnas
   contact: grawity@gmail.com
   description: Implements QuakeNet's CHALLENGE authentication
@@ -5635,3 +5573,97 @@
   name: uptime
   url: http://ninja.no/irssi/uptime.pl
   version: 1.6
+- authors: John Engelbrecht
+  comments:
+    - check 2019-03-02
+  contact: jengelbr@yahoo.com
+  description: IRC version of Social Commands
+  filename: twsocials.pl
+  license: Public Domain
+  modified: 2014-10-24 23:01:30
+  modules: DBI
+  name: twsocials.pl
+  url: http://irssi.darktalker.net/
+  version: 1.02
+- authors: bwolf
+  commands: url
+  comments:
+    - check 2019-03-02
+  contact: bwolf@geekmind.org
+  description: URL grabber with HTML generation and cmd execution
+  filename: urlplot.pl
+  license: BSD
+  modified: 2014-10-24 23:01:30
+  name: urlplot
+  url: http://www.geekmind.net
+  version: 1.2
+- authors: Jean-Yves Lefort
+  comments:
+    - check 2019-03-02
+  contact: 'jylefort\@brutele.be, decadix on IRCNet'
+  description: Adds a -cmd option to the /USERHOST builtin command
+  filename: userhost.pl
+  license: BSD
+  modified: 2014-10-24 23:01:30
+  name: userhost
+  url: http://void.adminz.be/irssi.shtml
+  version: 0.23
+- authors: Jean-Yves Lefort
+  commands: users
+  comments:
+    - check 2019-03-02
+  contact: 'jylefort\@brutele.be, decadix on IRCnet'
+  description: Implements /USERS
+  filename: users.pl
+  license: BSD
+  modified: 2014-10-24 23:01:30
+  name: users
+  version: 2.3
+- authors: c0ffee
+  commands: vstat
+  comments:
+    - check 2019-03-02
+  contact: c0ffee@penguin-breeder.org
+  description: 'shows top[0-9]+ irc client versions in a channel'
+  filename: version-stat.pl
+  license: Public Domain
+  modified: 2014-10-24 23:01:30
+  name: version-stats
+  url: http://www.penguin-breeder.org/?page=irssi
+  version: 0.1
+- authors: ThEbUtChE
+  commands: watch
+  comments:
+    - '/quote watch <- ircd?'
+    - 7ter-himmel-irc.net
+    - check 2019-03-02
+  contact: thebutche@interec.org
+  description: Uso del comando watch para irssi.
+  filename: watch.pl
+  license: BSD
+  modified: 2014-10-24 23:01:30
+  name: Watch script
+  url: http://www.nebulosa.org
+  version: 1.0
+- authors: Mikko 'Quidz' Salmi
+  comments:
+    - check 2019-03-03
+  contact: mikko@quidz.net
+  description: adds public channel command for counting down something
+  filename: countdown.pl
+  license: Public Domain
+  modified: 2014-11-06 21:34:32
+  name: countdown
+  version: 1.0
+- authors: Piotr Krukowiecki
+  comments:
+    - no output of echo in status window
+    - check 2019-03-03
+  contact: piotr \at/ krukowiecki /dot\ net
+  description: 'cron implementation, allows to execute commands at given interval/time'
+  filename: cron.pl
+  license: GNU GPLv2
+  modified: 2014-11-12 12:23:06
+  name: cron aka jobs
+  url: http://www.krukowiecki.net/code/irssi/
+  version: 0.12

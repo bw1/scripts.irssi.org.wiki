@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 93
+  * older as 2015 and not checket: 85
   * problem with travis: 16
-  * comments: 260
+  * comments: 272
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -537,55 +537,35 @@
   * **comments:**
     * connection to the webpage broken
 
-### twsocials.pl
-  * modified: 2014-10-24 23:01:30
-  * description: IRC version of Social Commands
-  * version: 1.02
-
 ### url_log.pl
   * modified: 2014-10-24 23:01:30
   * description: logs urls to textfile or/and database, able to list, quote, open or `http head` saved urls.
   * version: 0.2
+  * **comments:**
+    * 2019-03-02
+    * pull #605
 
 ### urlfeed.pl
   * modified: 2014-10-24 23:01:30
   * description: Provides RSS feeds with URLs pasted on your channels.
   * version: 1.28
-
-### urlplot.pl
-  * modified: 2014-10-24 23:01:30
-  * description: URL grabber with HTML generation and cmd execution
-  * version: 1.2
-
-### userhost.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Adds a -cmd option to the /USERHOST builtin command
-  * version: 0.23
-
-### users.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Implements /USERS
-  * version: 2.3
-
-### version-stat.pl
-  * modified: 2014-10-24 23:01:30
-  * description: shows top[0-9]+ irc client versions in a channel
-  * version: 0.1
+  * **comments:**
+    * 2019-03-02
+    * pull #606
 
 ### wa.pl
   * modified: 2014-10-24 23:01:30
   * description: shows what WinAmp is playing with /wa command
   * version: 2.3.1
 
-### watch.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Uso del comando watch para irssi.
-  * version: 1.0
-
 ### wkb.pl
   * modified: 2014-10-24 23:01:30
   * description: A simple word kickbanner
   * version: 1.1
+  * **comments:**
+    * 2019-03-02
+    * @qvr
+    * pull #607
 
 ### xmms2.pl
   * modified: 2014-10-24 23:01:30
@@ -601,21 +581,14 @@
   * modified: 2014-10-30 17:21:08
   * description: A concise dice simulator for channels.
   * version: 0.1.5
-
-### countdown.pl
-  * modified: 2014-11-06 21:34:32
-  * description: adds public channel command for counting down something
-  * version: 1.0
+  * **comments:**
+    * 2019-03-03
+    * pull #608
 
 ### twitter_theme.pl
   * modified: 2014-11-10 12:02:36
   * description: Assign colors to tweet message components
   * version: 0.4
-
-### cron.pl
-  * modified: 2014-11-12 12:23:06
-  * description: cron implementation, allows to execute commands at given interval/time
-  * version: 0.12
 
 ### auth_quakenet.pl
   * modified: 2014-12-18 08:54:54
