@@ -168,6 +168,7 @@
   commands: chansearch
   comments:
     - web connect broken  2018-04-20
+    - 'pull #611'
   contact: stefan@pico.ruhr.de
   description: searches for specific channels
   filename: chansearch.pl
@@ -326,15 +327,6 @@
   name: l33t xmms music showing script
   travisfail: LOAD
   version: 2.01
-- authors: Tijmen "timing" Ruizendaal & Wilmer van der Gaast
-  contact: tijmen.ruizendaal@gmail.com
-  description: Intelligent Tab-completion for BitlBee commands.
-  filename: bitlbee_tab_completion.pl
-  license: GPLv2
-  modified: 2009-08-11 00:00:00
-  name: BitlBee_tab_completion
-  url: http://the-timing.nl/stuff/irssi-bitlbee
-  version: 1.3
 - authors: Dani Soufi (compengi)
   commands: audacious mocp
   comments:
@@ -362,6 +354,9 @@
   url: http://ninja.no/irssi/log2ansi
   version: 1.9
 - authors: Tijmen "timing" Ruizendaal
+  comments:
+    - 2019-03-13
+    - 'pull #612'
   contact: tijmen.ruizendaal@gmail.com
   description: Replace Irssi's timestamps with those sent by BitlBee
   filename: bitlbee_timestamp.pl
@@ -414,18 +409,6 @@
   travisfail: CRIT
   url: http://irssi.dgl.cx/
   version: 1.12
-- authors: David Leadbeater
-  comments:
-    - 2019-02-11
-    - 'pull #585'
-  contact: dgl@dgl.cx
-  description: 'Stops those silly mistakes being sent (spaces at start of line, /1/1 for window changes, etc).'
-  filename: oopsie.pl
-  license: 'WTFPL <http://dgl.cx/licence>'
-  modified: 2014-08-13 20:54:58
-  name: oopsie
-  url: http://dgl.cx/irssi
-  version: 1.0
 - authors: Doug Freed
   contact: dwfreed!#irssi@freenode
   description: Authenticates you to QuakeNet's Q immediately on connect using CHALLENGEAUTH
@@ -693,19 +676,6 @@
   version: 5.8
   www:
     - https://www.last.fm/user/darksoy
-- authors: Csaba Nagy
-  commands: listen
-  comments:
-    - 2019-02-22
-    - lsof mag kein latin umlaute im utf8 terminal
-    - 'pull #596'
-  contact: lordpyre@negerno.hu
-  description: 'A simple mp3 display script that will display what mp3 you are playing in which software (mpg123, xmms, mp3blaster, etc) to your active channel or to a query window.'
-  filename: listen.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 22:54:13
-  name: listen
-  version: 0.2
 - authors: Erkki Seppälä
   comments:
     - 2019-02-22
@@ -5211,6 +5181,18 @@
   name: Find
   url: http://xulfad.inside.org/~flux/software/irssi/
   version: 0.2
+- authors: David Leadbeater
+  comments:
+    - 2019-02-11
+    - 'pull #585'
+  contact: dgl@dgl.cx
+  description: 'Stops those silly mistakes being sent (spaces at start of line, /1/1 for window changes, etc).'
+  filename: oopsie.pl
+  license: 'WTFPL <http://dgl.cx/licence>'
+  modified: 2019-02-19 16:46:39
+  name: oopsie
+  url: http://dgl.cx/irssi
+  version: 1.1
 - authors: Peder Stray
   commands: addfriend friends
   comments:
@@ -5333,6 +5315,19 @@
   modified: 2019-02-22 00:22:28
   name: lastspoke
   url: http://irssi.freshdot.net/
+  version: 0.3
+- authors: Csaba Nagy
+  commands: listen
+  comments:
+    - 2019-02-22
+    - lsof mag kein latin umlaute im utf8 terminal
+    - 'pull #596'
+  contact: lordpyre@negerno.hu
+  description: 'A simple mp3 display script that will display what mp3 you are playing in which software (mpg123, xmms, mp3blaster, etc) to your active channel or to a query window.'
+  filename: listen.pl
+  license: GNU GPLv2 or later
+  modified: 2019-02-22 12:10:58
+  name: listen
   version: 0.3
 - authors: Ricardo Mesquita
   commands: mpg123
@@ -5667,3 +5662,14 @@
   name: cron aka jobs
   url: http://www.krukowiecki.net/code/irssi/
   version: 0.12
+- authors: Tijmen "timing" Ruizendaal & Wilmer van der Gaast
+  comments:
+    - check 2019-03-13
+  contact: tijmen.ruizendaal@gmail.com
+  description: Intelligent Tab-completion for BitlBee commands.
+  filename: bitlbee_tab_completion.pl
+  license: GPLv2
+  modified: 2009-08-11 00:00:00
+  name: BitlBee_tab_completion
+  url: http://the-timing.nl/stuff/irssi-bitlbee
+  version: 1.3

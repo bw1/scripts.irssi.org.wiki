@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 85
+  * older as 2015 and not checket: 82
   * problem with travis: 16
-  * comments: 272
+  * comments: 274
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -111,6 +111,7 @@
   * version: 20021019
   * **comments:**
     * web connect broken  2018-04-20
+    * pull #611
 
 ### idonkey.pl
   * modified: 2008-05-17 17:39:11
@@ -202,11 +203,6 @@
   * **comments:**
     * Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 
-### bitlbee_tab_completion.pl
-  * modified: 2009-08-11 00:00:00
-  * description: Intelligent Tab-completion for BitlBee commands.
-  * version: 1.3
-
 ### Cirssi.pl
   * modified: 2009-08-14 22:56:45
   * description: Controls Audacious2 and MOCP from Irssi
@@ -228,6 +224,9 @@
   * modified: 2010-05-01 00:00:00
   * description: Replace Irssi's timestamps with those sent by BitlBee
   * version: 0.5
+  * **comments:**
+    * 2019-03-13
+    * pull #612
 
 ### bitlbee_nick_change.pl
   * modified: 2010-07-28 00:00:00
@@ -253,14 +252,6 @@
     * BUG
     * @dgl
     * pull #581
-
-### oopsie.pl
-  * modified: 2014-08-13 20:54:58
-  * description: Stops those silly mistakes being sent (spaces at start of line, /1/1 for window changes, etc).
-  * version: 1.0
-  * **comments:**
-    * 2019-02-11
-    * pull #585
 
 ### qchallengeauth.pl
   * modified: 2014-08-23 12:23:44
@@ -413,15 +404,6 @@
   * modified: 2014-10-17 22:54:13
   * description: A now-playing-script which uses Last.fm
   * version: 5.8
-
-### listen.pl
-  * modified: 2014-10-17 22:54:13
-  * description: A simple mp3 display script that will display what mp3 you are playing in which software (mpg123, xmms, mp3blaster, etc) to your active channel or to a query window.
-  * version: 0.2
-  * **comments:**
-    * 2019-02-22
-    * lsof mag kein latin umlaute im utf8 terminal
-    * pull #596
 
 ### mailcheck_mbox_flux.pl
   * modified: 2014-10-19 11:54:16
