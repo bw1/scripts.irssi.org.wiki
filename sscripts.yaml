@@ -214,6 +214,8 @@
   comments:
     - 2018-12-31
     - BUG
+    - 'pull #614'
+    - 'pull #616'
   contact: stefan@pico.ruhr.de
   description: translates via dict.leo.org
   filename: leodict.pl
@@ -327,19 +329,6 @@
   name: l33t xmms music showing script
   travisfail: LOAD
   version: 2.01
-- authors: Dani Soufi (compengi)
-  commands: audacious mocp
-  comments:
-    - '@compengi'
-    - 'pull #576'
-  contact: 'IRC: Freenode network, #ubuntu-lb'
-  description: Controls Audacious2 and MOCP from Irssi
-  filename: Cirssi.pl
-  license: GNU General Public License
-  modified: 2009-08-14 22:56:45
-  name: Consolidate Irssi Player
-  url: http://bazaar.launchpad.net/~compengi/%2Bjunk/Cirssi/annotate/head%3A/Cirssi.pl
-  version: 2.0.0
 - authors: Peder Stray
   comments:
     - run stand alone
@@ -394,21 +383,6 @@
   name: format_identify
   url: http://ben.reser.org/irssi/
   version: 1.5-dev-coekie
-- authors: David Leadbeater
-  commands: on
-  comments:
-    - BUG
-    - '@dgl'
-    - 'pull #581'
-  contact: dgl@dgl.cx
-  description: "/on command - this is very simple and not really designed to be the same as ircII - it tries to fit into Irssi's usage style more than emulating ircII."
-  filename: on.pl
-  license: GNU GPLv2 or later
-  modified: 2014-06-15 18:53:08
-  name: on.pl
-  travisfail: CRIT
-  url: http://irssi.dgl.cx/
-  version: 1.12
 - authors: Doug Freed
   contact: dwfreed!#irssi@freenode
   description: Authenticates you to QuakeNet's Q immediately on connect using CHALLENGEAUTH
@@ -449,18 +423,6 @@
   name: amaroK (via ssh)
   url: http://www.codeeye.de/irssi/
   version: 1.0
-- authors: David Leadbeater
-  comments:
-    - 2019-02-12
-    - 'pull #586'
-  contact: dgl@dgl.cx
-  description: 'does an autolimit for a channel, set variables in the script'
-  filename: autolimit.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 18:30:46
-  name: autolimit
-  url: http://irssi.dgl.cx/
-  version: 1.00
 - authors: Peder Stray
   contact: peder@ninja.no
   description: Move completed dcc gets to the subfolder done
@@ -482,20 +444,6 @@
   version: 0.5
   www:
     - https://del.icio.us/
-- authors: PrincessLeia2
-  comments:
-    - '@pleia2'
-    - 'pull open, wait for #591'
-    - 'pull #593'
-  contact: 'lyz\@princessleia.com '
-  description: a script for accessing an email mysql database through irc
-  filename: emaildb1.0.pl
-  license: GNU GPL v2 or later
-  modified: 2014-10-17 22:54:13
-  modules: DBI
-  name: emaildb
-  url: http://www.princessleia.com/
-  version: 1.0
 - authors: Jean-Yves Lefort
   comments:
     - 2019-02-19
@@ -513,18 +461,6 @@
   name: exec-clean
   url: http://void.adminz.be/irssi.shtml
   version: 1.01
-- authors: David Leadbeater
-  commands: file
-  comments:
-    - 2019-02-19
-    - 'pull #592'
-  description: A command to output content of files in various ways
-  filename: file.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 22:54:13
-  name: file.pl
-  url: http://irssi.dgl.cx/
-  version: 1
 - authors: Piotr Krukowiecki
   commands: fleech
   contact: piotr //at// krukowiecki //dot// net
@@ -711,17 +647,6 @@
   name: myssqlurllogger
   url: http://nchip.ukkosenjyly.mine.nu/irssiscripts/
   version: 1.0
-- authors: Roeland 'Trancer' Nieuwenhuis
-  comments:
-    - 2019-02-23
-    - 'pull #600'
-  contact: irssi@trancer.nl
-  description: A simple nick banner. If it encounters a nick it bans its host
-  filename: nickban.pl
-  license: Public Domain
-  modified: 2014-10-19 11:54:16
-  name: nickban
-  version: 1.1
 - authors: Wohmatak
   commands: np npinfo
   comments:
@@ -1870,15 +1795,6 @@
   modules: Text::Aspell
   name: aspell
   version: 1.6.2
-- authors: Dawid 'rud0lf' Lekawski
-  commands: emotes
-  contact: rud0lf/IRCnet; rud0lf/freenode; xxrud0lf@gmail.com
-  description: 'Replaces :emote_name: text in your sent messages into pre-defined emotes (unicode mostly).'
-  filename: rud_emotes.pl
-  license: GPLv3
-  modified: 2016-11-07 15:43:52
-  name: emotes script
-  version: 1.10
 - authors: Isaac Good
   contact: irssi@isaacgood.com; irc.freenode.net/yitz
   description: Automatically IDENTIFY when prompted
@@ -4051,14 +3967,6 @@
   name: nicklist
   url: http://wouter.coekaerts.be/irssi
   version: 0.4.12
-- authors: Jari Matilainen
-  commands: dump_window_hash hide_levels_all show_levels_all
-  contact: vague!#irssi@freenode on irc
-  description: Toggle hidden levels on per window basis
-  filename: toggle_hidelevel.pl
-  modified: 2018-10-12 16:07:42
-  name: toggle_hidelevel
-  version: 0.5.1
 - authors: Nei
   commands: awl
   contact: Nei @ anti@conference.jabber.teamidiot.de
@@ -4716,6 +4624,19 @@
   name: nickmix-c0ffee
   url: http://www.penguin-breeder.org/irssi/
   version: v0.1
+- authors: Dani Soufi (compengi)
+  commands: audacious mocp
+  comments:
+    - '@compengi'
+    - 'pull #576'
+  contact: 'IRC: Freenode network, #ubuntu-lb'
+  description: Controls Audacious2 and MOCP from Irssi
+  filename: Cirssi.pl
+  license: GNU General Public License
+  modified: 2019-01-20 23:16:01
+  name: Consolidate Irssi Player
+  url: http://git.peersnode.net/
+  version: 2.2
 - authors: Juerd
   commands: autostuff
   comments:
@@ -4813,6 +4734,20 @@
   name: Schwaebisch
   url: http://ftp.robert-scheck.de/linux/irssi/scripts/
   version: 1.0.1
+- authors: David Leadbeater
+  commands: on
+  comments:
+    - BUG
+    - '@dgl'
+    - 'pull #581'
+  contact: dgl@dgl.cx
+  description: "/on command - this is very simple and not really designed to be the same as ircII - it tries to fit into Irssi's usage style more than emulating ircII."
+  filename: on.pl
+  license: GNU GPLv2 or later
+  modified: 2019-02-06 22:21:41
+  name: on.pl
+  url: http://irssi.dgl.cx/
+  version: 1.13
 - authors: Thiago de Arruda
   contact: tpadilha84@gmail.com
   description: displays a list of nicks in a separate tmux pane
@@ -5044,6 +4979,18 @@
   name: autowhois_simple
   url: http://www.mikola.info
   version: 0.1
+- authors: David Leadbeater
+  comments:
+    - 2019-02-12
+    - 'pull #586'
+  contact: dgl@dgl.cx
+  description: does an autolimit for a channel
+  filename: autolimit.pl
+  license: GNU GPLv2 or later
+  modified: 2019-02-12 20:48:07
+  name: autolimit
+  url: http://irssi.dgl.cx/
+  version: 1.01
 - authors: Toni Salomäki
   commands: autoop_add autoop_check autoop_del autoop_dynamic autoop_load autoop_save autoop_show
   comments:
@@ -5157,6 +5104,16 @@
   name: Dictionary complete
   url: http://juerd.nl/irssi/
   version: 1.31
+- authors: PrincessLeia2
+  contact: 'lyz\@princessleia.com '
+  description: a script for accessing an email mysql database through irc
+  filename: emaildb.pl
+  license: GNU GPL v2 or later
+  modified: 2019-02-18 23:01:29
+  modules: DBI
+  name: emaildb
+  url: http://www.princessleia.com/
+  version: 1.2
 - authors: CrazyCat
   commands: aw back xahelp xanick xasave
   comments:
@@ -5181,6 +5138,18 @@
   name: Find
   url: http://xulfad.inside.org/~flux/software/irssi/
   version: 0.2
+- authors: David Leadbeater
+  commands: file
+  comments:
+    - 2019-02-19
+    - 'pull #592'
+  description: A command to output content of files in various ways
+  filename: file.pl
+  license: GNU GPLv2 or later
+  modified: 2019-02-19 16:17:57
+  name: file.pl
+  url: http://irssi.dgl.cx/
+  version: 1.1
 - authors: David Leadbeater
   comments:
     - 2019-02-11
@@ -5353,6 +5322,17 @@
   modified: 2019-02-23 15:26:32
   name: Mailcheck-POP3
   version: 0.6
+- authors: Roeland 'Trancer' Nieuwenhuis
+  comments:
+    - 2019-02-23
+    - 'pull #600'
+  contact: irssi@trancer.nl
+  description: A simple nick banner. If it encounters a nick it bans its host
+  filename: nickban.pl
+  license: Public Domain
+  modified: 2019-02-23 21:37:15
+  name: nickban
+  version: 1.2
 - authors: BC-bd
   commands: neatcolor
   comments:
@@ -5673,3 +5653,20 @@
   name: BitlBee_tab_completion
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 1.3
+- authors: Dawid 'rud0lf' Lekawski
+  commands: emotes
+  contact: rud0lf/IRCnet; rud0lf/freenode; xxrud0lf@gmail.com
+  description: 'Replaces :emote_name: text in your sent messages into pre-defined emotes (unicode mostly).'
+  filename: rud_emotes.pl
+  license: GPLv3
+  modified: 2019-03-19 21:57:04
+  name: emotes script
+  version: 1.20
+- authors: Jari Matilainen
+  commands: dump_window_hash hide_levels_all show_levels_all
+  contact: vague!#irssi@freenode on irc
+  description: Toggle hidden levels on per window basis
+  filename: toggle_hidelevel.pl
+  modified: 2019-03-20 13:23:38
+  name: toggle_hidelevel
+  version: 0.5.2

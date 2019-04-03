@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 82
-  * problem with travis: 16
-  * comments: 274
+  * older as 2015 and not checket: 76
+  * problem with travis: 15
+  * comments: 273
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -137,6 +137,8 @@
   * **comments:**
     * 2018-12-31
     * BUG
+    * pull #614
+    * pull #616
 
 ### noteserve.pl
   * modified: 2008-05-17 17:39:11
@@ -203,14 +205,6 @@
   * **comments:**
     * Can't locate Xmms.pm <- xmms <- x ubuntu ✔
 
-### Cirssi.pl
-  * modified: 2009-08-14 22:56:45
-  * description: Controls Audacious2 and MOCP from Irssi
-  * version: 2.0.0
-  * **comments:**
-    * @compengi
-    * pull #576
-
 ### log2ansi.pl
   * modified: 2010-02-13 13:59:47
   * description: convert mirc color and irssi interal formatting to ansi colors, useful for log filtering
@@ -243,16 +237,6 @@
   * description: Formats msgs and notices when the identify-msg and/or identify-ctcp capability is available.
   * version: 1.5-dev-coekie
 
-### on.pl
-  * modified: 2014-06-15 18:53:08
-  * description: /on command - this is very simple and not really designed to be the same as ircII - it tries to fit into Irssi's usage style more than emulating ircII.
-  * version: 1.12
-  * **travisfail: CRIT**
-  * **comments:**
-    * BUG
-    * @dgl
-    * pull #581
-
 ### qchallengeauth.pl
   * modified: 2014-08-23 12:23:44
   * description: Authenticates you to QuakeNet's Q immediately on connect using CHALLENGEAUTH
@@ -273,14 +257,6 @@
   * description: Retrievs song infos and controls amaroK via dcop, optionally running on another computer via ssh
   * version: 1.0
 
-### autolimit.pl
-  * modified: 2014-10-17 18:30:46
-  * description: does an autolimit for a channel, set variables in the script
-  * version: 1.00
-  * **comments:**
-    * 2019-02-12
-    * pull #586
-
 ### dccmove.pl
   * modified: 2014-10-17 20:34:00
   * description: Move completed dcc gets to the subfolder done
@@ -290,15 +266,6 @@
   * modified: 2014-10-17 20:34:00
   * description: Logs URLs and posts them to del.icio.us
   * version: 0.5
-
-### emaildb1.0.pl
-  * modified: 2014-10-17 22:54:13
-  * description: a script for accessing an email mysql database through irc
-  * version: 1.0
-  * **comments:**
-    * @pleia2
-    * pull open, wait for #591
-    * pull #593
 
 ### exec_clean.pl
   * modified: 2014-10-17 22:54:13
@@ -312,14 +279,6 @@
     * /wc
     * /exec
     * /exec -close %0
-
-### file.pl
-  * modified: 2014-10-17 22:54:13
-  * description: A command to output content of files in various ways
-  * version: 1
-  * **comments:**
-    * 2019-02-19
-    * pull #592
 
 ### fleech.pl
   * modified: 2014-10-17 22:54:13
@@ -426,14 +385,6 @@
   * **comments:**
     * 2019-02-23
     * pull #599
-
-### nickban.pl
-  * modified: 2014-10-19 11:54:16
-  * description: A simple nick banner. If it encounters a nick it bans its host
-  * version: 1.1
-  * **comments:**
-    * 2019-02-23
-    * pull #600
 
 ### orphamp.pl
   * modified: 2014-10-19 11:54:16
