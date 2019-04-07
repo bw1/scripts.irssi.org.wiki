@@ -1,6 +1,6 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 76
+  * older as 2015 and not checket: 70
   * problem with travis: 15
   * comments: 273
 ## Liste
@@ -364,27 +364,10 @@
   * description: A now-playing-script which uses Last.fm
   * version: 5.8
 
-### mailcheck_mbox_flux.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Polls your unix mailbox for new mail
-  * version: 0.1
-  * **comments:**
-    * 2019-02-22
-    * settings in script
-    * pull #597
-
 ### monitor.pl
   * modified: 2014-10-19 11:54:16
   * description: Interface to ratbox 2.1+ /monitor command
   * version: 1.0
-
-### mysqlurllogger.pl
-  * modified: 2014-10-19 11:54:16
-  * description: logs url's to mysql database
-  * version: 1.0
-  * **comments:**
-    * 2019-02-23
-    * pull #599
 
 ### orphamp.pl
   * modified: 2014-10-19 11:54:16
@@ -399,14 +382,6 @@
   * modified: 2014-10-19 11:54:16
   * description: handle 005 and 010 server messages and reconnect to that server
   * version: 0.1
-
-### remote.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Lets you run commands remotely via /msg and a password
-  * version: 1
-  * **comments:**
-    * 2019-02-25
-    * pull #602
 
 ### scripthelp.pl
   * modified: 2014-10-24 23:01:30
@@ -470,22 +445,6 @@
   * **comments:**
     * connection to the webpage broken
 
-### url_log.pl
-  * modified: 2014-10-24 23:01:30
-  * description: logs urls to textfile or/and database, able to list, quote, open or `http head` saved urls.
-  * version: 0.2
-  * **comments:**
-    * 2019-03-02
-    * pull #605
-
-### urlfeed.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Provides RSS feeds with URLs pasted on your channels.
-  * version: 1.28
-  * **comments:**
-    * 2019-03-02
-    * pull #606
-
 ### wa.pl
   * modified: 2014-10-24 23:01:30
   * description: shows what WinAmp is playing with /wa command
@@ -509,14 +468,6 @@
   * modified: 2014-10-24 23:01:30
   * description: automatically sends xqf data to irssi and optionally licq
   * version: 0.14
-
-### dice_concise.pl
-  * modified: 2014-10-30 17:21:08
-  * description: A concise dice simulator for channels.
-  * version: 0.1.5
-  * **comments:**
-    * 2019-03-03
-    * pull #608
 
 ### twitter_theme.pl
   * modified: 2014-11-10 12:02:36

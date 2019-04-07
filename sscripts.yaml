@@ -612,19 +612,6 @@
   version: 5.8
   www:
     - https://www.last.fm/user/darksoy
-- authors: Erkki Seppälä
-  comments:
-    - 2019-02-22
-    - settings in script
-    - 'pull #597'
-  contact: flux@inside.org
-  description: Polls your unix mailbox for new mail
-  filename: mailcheck_mbox_flux.pl
-  license: Public Domain
-  modified: 2014-10-19 11:54:16
-  name: Mail Check
-  url: http://xulfad.inside.org/~flux/software/irssi/
-  version: 0.1
 - authors: Jilles Tjoelker
   commands: monitor
   contact: jilles@stack.nl
@@ -633,19 +620,6 @@
   license: BSD (revised)
   modified: 2014-10-19 11:54:16
   name: monitor
-  version: 1.0
-- authors: 'Riku Voipio, lite'
-  comments:
-    - 2019-02-23
-    - 'pull #599'
-  contact: riku.voipio@iki.fi
-  description: logs url's to mysql database
-  filename: mysqlurllogger.pl
-  license: GPLv2
-  modified: 2014-10-19 11:54:16
-  modules: DBI
-  name: myssqlurllogger
-  url: http://nchip.ukkosenjyly.mine.nu/irssiscripts/
   version: 1.0
 - authors: Wohmatak
   commands: np npinfo
@@ -670,19 +644,6 @@
   name: redirect
   url: http://irssi.reeler.org/
   version: 0.1
-- authors: David Leadbeater
-  commands: remote
-  comments:
-    - 2019-02-25
-    - 'pull #602'
-  contact: dgl@dgl.cx
-  description: Lets you run commands remotely via /msg and a password
-  filename: remote.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-19 11:54:16
-  name: remote
-  url: http://irssi.dgl.cx/
-  version: 1
 - authors: Maciek 'fahren' Freudenheim
   comments:
     - maybe a bug
@@ -791,33 +752,6 @@
   travisfail: HDR
   www:
     - http://www.port.hu/pls/tv/tv.prog?i_days=1&i_ch=1&i_ch_nr=1
-- authors: Thomas Graf
-  commands: head url
-  comments:
-    - 2019-03-02
-    - 'pull #605'
-  contact: irssi@reeler.org
-  description: 'logs urls to textfile or/and database, able to list, quote, open or `http head` saved urls.'
-  filename: url_log.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-24 23:01:30
-  modules: DBI HTTP::Status LWP LWP::UserAgent
-  name: url_log
-  url: http://irssi.reeler.org/url/
-  version: 0.2
-- authors: Jakub Jankowski
-  comments:
-    - 2019-03-02
-    - 'pull #606'
-  contact: shasta@toxcorp.com
-  description: Provides RSS feeds with URLs pasted on your channels.
-  filename: urlfeed.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-24 23:01:30
-  modules: XML::RSS
-  name: URLfeed
-  url: http://toxcorp.com/irc/irssi/urlfeed/
-  version: 1.28
 - authors: "Matti 'qvr' Hiljanen, Piotr 'Pieta' Szymanski"
   commands: vol wa
   contact: 'matti@hiljanen.com, pieta@osiedle.net.pl'
@@ -862,17 +796,6 @@
   name: XQF
   url: none
   version: 0.14
-- authors: 'Marcel Kossin, Makaze'
-  comments:
-    - 2019-03-03
-    - 'pull #608'
-  contact: izaya.orihara@gmail
-  description: A concise dice simulator for channels.
-  filename: dice_concise.pl
-  license: GNU GPL v2 or later
-  modified: 2014-10-30 17:21:08
-  name: dice_concise
-  version: 0.1.5
 - authors: Sam Stoller
   contact: snstoller@gmail.com
   description: Assign colors to tweet message components
@@ -5310,6 +5233,19 @@
   name: mpg123
   url: http://pwp.netcabo.pt/ricardomesquita/irssi
   version: 0.01+1
+- authors: Erkki Seppälä
+  comments:
+    - 2019-02-22
+    - settings in script
+    - 'pull #597'
+  contact: flux@inside.org
+  description: Polls your unix mailbox for new mail
+  filename: mailcheck_mbox_flux.pl
+  license: Public Domain
+  modified: 2019-02-23 14:25:18
+  name: Mail Check
+  url: http://xulfad.inside.org/~flux/software/irssi/
+  version: 0.2
 - authors: Kimmo Lehto
   commands: mail
   comments:
@@ -5322,6 +5258,19 @@
   modified: 2019-02-23 15:26:32
   name: Mailcheck-POP3
   version: 0.6
+- authors: 'Riku Voipio, lite'
+  comments:
+    - 2019-02-23
+    - 'pull #599'
+  contact: riku.voipio@iki.fi
+  description: logs url's to mysql database
+  filename: mysqlurllogger.pl
+  license: GPLv2
+  modified: 2019-02-23 17:56:43
+  modules: DBI
+  name: myssqlurllogger
+  url: http://nchip.ukkosenjyly.mine.nu/irssiscripts/
+  version: 1.1
 - authors: Roeland 'Trancer' Nieuwenhuis
   comments:
     - 2019-02-23
@@ -5481,6 +5430,19 @@
   modified: 2019-02-25 10:29:22
   name: REdirect Last Message
   version: 1.1
+- authors: David Leadbeater
+  commands: remote
+  comments:
+    - 2019-02-25
+    - 'pull #602'
+  contact: dgl@dgl.cx
+  description: Lets you run commands remotely via /msg and a password
+  filename: remote.pl
+  license: GNU GPLv2 or later
+  modified: 2019-02-25 21:11:57
+  name: remote
+  url: http://irssi.dgl.cx/
+  version: 1.1
 - authors: Timo Sirainen & Jostein Kjønigsen
   commands: autoop
   comments:
@@ -5620,6 +5582,33 @@
   name: Watch script
   url: http://www.nebulosa.org
   version: 1.0
+- authors: Thomas Graf
+  commands: head url
+  comments:
+    - 2019-03-02
+    - 'pull #605'
+  contact: irssi@reeler.org
+  description: 'logs urls to textfile or/and database, able to list, quote, open or `http head` saved urls.'
+  filename: url_log.pl
+  license: GNU GPLv2 or later
+  modified: 2019-03-02 09:10:49
+  modules: DBI HTTP::Status LWP LWP::UserAgent
+  name: url_log
+  url: http://irssi.reeler.org/url/
+  version: 0.3
+- authors: Jakub Jankowski
+  comments:
+    - 2019-03-02
+    - 'pull #606'
+  contact: shasta@toxcorp.com
+  description: Provides RSS feeds with URLs pasted on your channels.
+  filename: urlfeed.pl
+  license: GNU GPLv2 or later
+  modified: 2019-03-02 11:01:36
+  modules: Regexp::Common XML::RSS
+  name: URLfeed
+  url: http://toxcorp.com/irc/irssi/urlfeed/
+  version: 1.31
 - authors: Mikko 'Quidz' Salmi
   comments:
     - check 2019-03-03
@@ -5642,6 +5631,17 @@
   name: cron aka jobs
   url: http://www.krukowiecki.net/code/irssi/
   version: 0.12
+- authors: 'Marcel Kossin, Makaze'
+  comments:
+    - 2019-03-03
+    - 'pull #608'
+  contact: izaya.orihara@gmail
+  description: A concise dice simulator for channels.
+  filename: dice_concise.pl
+  license: GNU GPL v2 or later
+  modified: 2019-03-03 11:25:30
+  name: dice_concise
+  version: 0.1.6
 - authors: Tijmen "timing" Ruizendaal & Wilmer van der Gaast
   comments:
     - check 2019-03-13
