@@ -343,19 +343,6 @@
   url: http://ninja.no/irssi/log2ansi
   version: 1.9
 - authors: Tijmen "timing" Ruizendaal
-  comments:
-    - 2019-03-13
-    - 'pull #612'
-  contact: tijmen.ruizendaal@gmail.com
-  description: Replace Irssi's timestamps with those sent by BitlBee
-  filename: bitlbee_timestamp.pl
-  license: GPLv2
-  modified: 2010-05-01 00:00:00
-  modules: DateTime
-  name: bitlbee_timestamp
-  url: http://the-timing.nl/stuff/irssi-bitlbee
-  version: 0.5
-- authors: Tijmen "timing" Ruizendaal
   contact: tijmen.ruizendaal@gmail.com
   description: Shows an IM nickchange in an Irssi way. (in a query and in the bitlbee channel). (For bitlbee 3.0+)
   filename: bitlbee_nick_change.pl
@@ -762,19 +749,6 @@
   name: wa
   url: http://matin.maapallo.org/softa/irssi
   version: 2.3.1
-- authors: Matti 'qvr' Hiljanen
-  comments:
-    - 2019-03-02
-    - '@qvr'
-    - 'pull #607'
-  contact: matti@hiljanen.com
-  description: A simple word kickbanner
-  filename: wkb.pl
-  license: Public Domain
-  modified: 2014-10-24 23:01:30
-  name: wkb
-  url: http://matin.maapallo.org/softa/irssi
-  version: 1.1
 - authors: simon
   commands: np
   contact: simon\@blueshell.dk
@@ -2754,6 +2728,8 @@
   version: 0.02
 - authors: Stefan 'tommie' Tomanek
   commands: scriptassist
+  comments:
+    - 'pull #621'
   contact: stefan@pico.ruhr.de
   description: keeps your scripts on the cutting edge
   filename: scriptassist.pl
@@ -3781,14 +3757,15 @@
   commands: blist
   comments:
     - check 2018-09-09
+    - 'pull #619'
   contact: tijmen.ruizendaal@gmail.com
-  description: '/blist <all|online|offline|away> <word>,  greps <word> from blist for bitlbee'
+  description: '/blist <all|online|offline|away|word> <word>,	greps <word> from blist for bitlbee'
   filename: bitlbee_blist.pl
   license: GPLv2
-  modified: 2006-10-27 00:00:00
+  modified: 2013-12-09 23:09:23
   name: bitlbee_blist
   url: http://the-timing.nl/stuff/irssi-bitlbee
-  version: 0.4
+  version: 0.5
 - authors: Timo Sirainen
   commands: mlock
   comments:
@@ -5609,6 +5586,19 @@
   name: URLfeed
   url: http://toxcorp.com/irc/irssi/urlfeed/
   version: 1.31
+- authors: Matti 'qvr' Hiljanen
+  comments:
+    - 2019-03-02
+    - '@qvr'
+    - 'pull #607'
+  contact: matti@hiljanen.com
+  description: A simple word kickbanner
+  filename: wkb.pl
+  license: Public Domain
+  modified: 2019-03-02 20:57:01
+  name: wkb
+  url: http://matin.maapallo.org/softa/irssi
+  version: 1.2
 - authors: Mikko 'Quidz' Salmi
   comments:
     - check 2019-03-03
@@ -5653,6 +5643,20 @@
   name: BitlBee_tab_completion
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 1.3
+- authors: Tijmen "timing" Ruizendaal
+  comments:
+    - 2019-03-13
+    - 'pull #612'
+    - 'pull #617'
+  contact: tijmen.ruizendaal@gmail.com
+  description: Replace Irssi's timestamps with those sent by BitlBee
+  filename: bitlbee_timestamp.pl
+  license: GPLv2
+  modified: 2019-03-15 11:01:56
+  modules: DateTime
+  name: bitlbee_timestamp
+  url: http://the-timing.nl/stuff/irssi-bitlbee
+  version: 0.6
 - authors: Dawid 'rud0lf' Lekawski
   commands: emotes
   contact: rud0lf/IRCnet; rud0lf/freenode; xxrud0lf@gmail.com

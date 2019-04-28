@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 70
+  * older as 2015 and not checket: 68
   * problem with travis: 15
-  * comments: 273
+  * comments: 274
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -213,14 +213,6 @@
   * **comments:**
     * run stand alone
     * 256color by vague
-
-### bitlbee_timestamp.pl
-  * modified: 2010-05-01 00:00:00
-  * description: Replace Irssi's timestamps with those sent by BitlBee
-  * version: 0.5
-  * **comments:**
-    * 2019-03-13
-    * pull #612
 
 ### bitlbee_nick_change.pl
   * modified: 2010-07-28 00:00:00
@@ -449,15 +441,6 @@
   * modified: 2014-10-24 23:01:30
   * description: shows what WinAmp is playing with /wa command
   * version: 2.3.1
-
-### wkb.pl
-  * modified: 2014-10-24 23:01:30
-  * description: A simple word kickbanner
-  * version: 1.1
-  * **comments:**
-    * 2019-03-02
-    * @qvr
-    * pull #607
 
 ### xmms2.pl
   * modified: 2014-10-24 23:01:30
