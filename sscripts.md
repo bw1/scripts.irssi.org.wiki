@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 68
+  * older as 2015 and not checket: 67
   * problem with travis: 15
-  * comments: 274
+  * comments: 277
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -456,9 +456,4 @@
   * modified: 2014-11-10 12:02:36
   * description: Assign colors to tweet message components
   * version: 0.4
-
-### auth_quakenet.pl
-  * modified: 2014-12-18 08:54:54
-  * description: Implements QuakeNet's CHALLENGE authentication
-  * version: 1.0
 
