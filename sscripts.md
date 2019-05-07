@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 525
-  * older as 2015 and not checket: 67
+  * older as 2015 and not checket: 60
   * problem with travis: 15
-  * comments: 277
+  * comments: 284
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -104,14 +104,6 @@
   * **comments:**
     * 2018-09-18
     * broken
-
-### chansearch.pl
-  * modified: 2008-05-17 17:39:11
-  * description: searches for specific channels
-  * version: 20021019
-  * **comments:**
-    * web connect broken  2018-04-20
-    * pull #611
 
 ### idonkey.pl
   * modified: 2008-05-17 17:39:11
@@ -219,20 +211,10 @@
   * description: Shows an IM nickchange in an Irssi way. (in a query and in the bitlbee channel). (For bitlbee 3.0+)
   * version: 1.3
 
-### netswitch.pl
-  * modified: 2013-02-19 22:46:58
-  * description: Set all windows not bound to a network to a specified network.
-  * version: 1.0.0
-
 ### format_identify.pl
   * modified: 2014-04-09 00:18:24
   * description: Formats msgs and notices when the identify-msg and/or identify-ctcp capability is available.
   * version: 1.5-dev-coekie
-
-### qchallengeauth.pl
-  * modified: 2014-08-23 12:23:44
-  * description: Authenticates you to QuakeNet's Q immediately on connect using CHALLENGEAUTH
-  * version: 1.0
 
 ### spotify.pl
   * modified: 2014-10-13 15:24:27
@@ -258,6 +240,9 @@
   * modified: 2014-10-17 20:34:00
   * description: Logs URLs and posts them to del.icio.us
   * version: 0.5
+  * **comments:**
+    * sign up -> https://del.icio.us/deactivated
+    * pull #624
 
 ### exec_clean.pl
   * modified: 2014-10-17 22:54:13
@@ -272,20 +257,10 @@
     * /exec
     * /exec -close %0
 
-### fleech.pl
-  * modified: 2014-10-17 22:54:13
-  * description: fserve leecher - helps you download files from file servers
-  * version: 0.0.2i
-
 ### friends_shasta.pl
   * modified: 2014-10-17 22:54:13
   * description: Maintains list of people you know.
   * version: 2.4.9
-
-### fserve.pl
-  * modified: 2014-10-17 22:54:13
-  * description: File server for irssi
-  * version: 2.0.0
 
 ### getop.pl
   * modified: 2014-10-17 22:54:13
@@ -302,11 +277,6 @@
   * description: Ignore messages from people not on your channels.Now people you msg are added to bypass-list.
   * version: 0.6
 
-### intjoin.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Joins channels with non-utf8 non-ascii names.
-  * version: 0.2
-
 ### irc_chess.pl
   * modified: 2014-10-17 22:54:13
   * description: Chess server for IRC. Allows for multiple 2-player games to be played simultaneously
@@ -314,11 +284,7 @@
   * **travisfail: LOAD**
   * **comments:**
     * braucht -> https://sourceforge.net/projects/irc-chess/files/irc-chess/irc-chess-0.1/ ✔
-
-### irccomplete.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Adds words from IRC to your tab-completion list, plus fixes typos
-  * version: 0.1
+    * pull #625
 
 ### isdn.pl
   * modified: 2014-10-17 22:54:13
@@ -340,6 +306,7 @@
   * **comments:**
     * issue #431
     * new version https://ninja.no/irssi/keepnick.pl
+    * pull #626
 
 ### kill_fake_gets.pl
   * modified: 2014-10-17 22:54:13

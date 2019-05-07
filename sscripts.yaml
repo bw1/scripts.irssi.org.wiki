@@ -165,22 +165,6 @@
   www:
     - http://www.google.com/search?hl=en&q=test
 - authors: Stefan 'tommie' Tomanek
-  commands: chansearch
-  comments:
-    - web connect broken  2018-04-20
-    - 'pull #611'
-  contact: stefan@pico.ruhr.de
-  description: searches for specific channels
-  filename: chansearch.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  modules: LWP::UserAgent
-  name: ChanSearch
-  url: http://scripts.irssi.org/
-  version: 20021019
-  www:
-    - http://www.ludd.luth.se/irc/bin/csearch.cgi
-- authors: Stefan 'tommie' Tomanek
   comments:
     - interface to mldonkey broken
   contact: stefan@pico.ruhr.de
@@ -351,16 +335,6 @@
   name: BitlBee_nick_change
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 1.3
-- authors: Roeland Nieuwenhuis
-  commands: netswitch
-  contact: irc@trancer.nl
-  description: Set all windows not bound to a network to a specified network.
-  filename: netswitch.pl
-  license: BSD
-  modified: 2013-02-19 22:46:58
-  name: netswitch
-  url: http://trancer.nl
-  version: 1.0.0
 - authors: ResDev (Ben Reser)
   contact: ben@reser.org
   description: Formats msgs and notices when the identify-msg and/or identify-ctcp capability is available.
@@ -370,14 +344,6 @@
   name: format_identify
   url: http://ben.reser.org/irssi/
   version: 1.5-dev-coekie
-- authors: Doug Freed
-  contact: dwfreed!#irssi@freenode
-  description: Authenticates you to QuakeNet's Q immediately on connect using CHALLENGEAUTH
-  filename: qchallengeauth.pl
-  license: GPLv3+
-  modified: 2014-08-23 12:23:44
-  name: qchallengeauth.pl
-  version: 1.0
 - authors: Örjan Persson
   commands: spotify
   contact: o@42mm.org
@@ -420,6 +386,9 @@
   url: http://ninja.no/irssi/dccmove.pl
   version: 1.4
 - authors: Benjamin Reed
+  comments:
+    - sign up -> https://del.icio.us/deactivated
+    - 'pull #624'
   contact: ranger@befunk.com
   description: Logs URLs and posts them to del.icio.us
   filename: deliciousurl.pl
@@ -448,16 +417,6 @@
   name: exec-clean
   url: http://void.adminz.be/irssi.shtml
   version: 1.01
-- authors: Piotr Krukowiecki
-  commands: fleech
-  contact: piotr //at// krukowiecki //dot// net
-  description: 'fserve leecher - helps you download files from file servers'
-  filename: fleech.pl
-  license: GNU GPL v2
-  modified: 2014-10-17 22:54:13
-  name: fleech
-  url: http://www.krukowiecki.net/code/irssi/
-  version: 0.0.2i
 - authors: Jakub Jankowski
   commands: addfriend addhost chdelay chflags chhandle chpass comment delchanrec delfriend delhost findfriends flushlearnt friendsversion isfriend listfriends loadfriends opfriends oppingtree queue savefriends
   contact: shasta@toxcorp.com
@@ -468,16 +427,6 @@
   name: Friends
   url: http://toxcorp.com/irc/irssi/friends/
   version: 2.4.9
-- authors: Piotr Krukowiecki & others
-  commands: fs
-  contact: piotr at pingu.ii.uj.edu.pl
-  description: File server for irssi
-  filename: fserve.pl
-  license: GPL v2
-  modified: 2014-10-17 22:54:13
-  name: FServe
-  url: http://pingu.ii.uj.edu.pl/~piotr/irssi
-  version: 2.0.0
 - authors: Maciek 'fahren' Freudenheim
   commands: addgetop delgetop getop listgetop
   contact: fahren@bochnia.pl
@@ -506,20 +455,10 @@
   name: Ignore-OC
   url: http://www.inside.org/~flux/software/irssi/
   version: 0.6
-- authors: c0ffee
-  commands: join18n msg18n part18n
-  contact: c0ffee@penguin-breeder.org
-  description: Joins channels with non-utf8 non-ascii names.
-  filename: intjoin.pl
-  license: Public Domain
-  modified: 2014-10-17 22:54:13
-  modules: Text::Iconv
-  name: i18n /join
-  url: http://www.penguin-breeder.org/irssi/
-  version: 0.2
 - authors: kodgehopper (kodgehopper@netscape.net)
   comments:
     - braucht -> https://sourceforge.net/projects/irc-chess/files/irc-chess/irc-chess-0.1/ ✔
+    - 'pull #625'
   contact: kodgehopper@netscape.net
   description: Chess server for IRC. Allows for multiple 2-player games to be played simultaneously
   filename: irc_chess.pl
@@ -528,16 +467,6 @@
   name: IRC-Chess
   travisfail: LOAD
   url: none as yet
-  version: 0.1
-- authors: Erkki Seppälä
-  commands: irccomplete_typowords
-  contact: flux@inside.org
-  description: 'Adds words from IRC to your tab-completion list, plus fixes typos'
-  filename: irccomplete.pl
-  license: Public Domain
-  modified: 2014-10-17 22:54:13
-  name: IRC Completion
-  url: http://xulfad.inside.org/~flux/software/irssi/
   version: 0.1
 - authors: Uli Baumann
   comments:
@@ -564,6 +493,7 @@
   comments:
     - 'issue #431'
     - new version https://ninja.no/irssi/keepnick.pl
+    - 'pull #626'
   contact: peder@ninja.no
   description: Try to get your nick back when it becomes available.
   filename: keepnick.pl
@@ -5616,6 +5546,22 @@
   modified: 2019-03-03 11:25:30
   name: dice_concise
   version: 0.1.6
+- authors: "Stefan 'tommie' Tomanek, bw1"
+  commands: chansearch
+  comments:
+    - web connect broken  2018-04-20
+    - 'pull #611'
+  contact: bw1@aol.at
+  description: searches for specific channels
+  filename: chansearch.pl
+  license: GPLv2
+  modified: 2019-03-12 17:15:57
+  modules: HTML::Entities LWP::UserAgent
+  name: ChanSearch
+  url: http://scripts.irssi.org/
+  version: 2.0
+  www:
+    - http://www.ludd.luth.se/irc/bin/csearch.cgi
 - authors: Tijmen "timing" Ruizendaal & Wilmer van der Gaast
   comments:
     - check 2019-03-13
@@ -5682,3 +5628,75 @@
   name: auth_quakenet_challenge.pl
   url: http://purl.net/net/grawity/irssi.html
   version: 1.0
+- authors: Roeland Nieuwenhuis
+  commands: netswitch
+  comments:
+    - check 2019-05-02
+  contact: irc@trancer.nl
+  description: Set all windows not bound to a network to a specified network.
+  filename: netswitch.pl
+  license: BSD
+  modified: 2013-02-19 22:46:58
+  name: netswitch
+  url: http://trancer.nl
+  version: 1.0.0
+- authors: Doug Freed
+  comments:
+    - check 2019-05-02
+  contact: dwfreed!#irssi@freenode
+  description: Authenticates you to QuakeNet's Q immediately on connect using CHALLENGEAUTH
+  filename: qchallengeauth.pl
+  license: GPLv3+
+  modified: 2014-08-23 12:23:44
+  name: qchallengeauth.pl
+  version: 1.0
+- authors: Piotr Krukowiecki & others
+  commands: fs
+  comments:
+    - check 2019-05-03
+  contact: piotr at pingu.ii.uj.edu.pl
+  description: File server for irssi
+  filename: fserve.pl
+  license: GPL v2
+  modified: 2014-10-17 22:54:13
+  name: FServe
+  url: http://pingu.ii.uj.edu.pl/~piotr/irssi
+  version: 2.0.0
+- authors: Piotr Krukowiecki
+  commands: fleech
+  comments:
+    - check 2019-05-04
+  contact: piotr //at// krukowiecki //dot// net
+  description: 'fserve leecher - helps you download files from file servers'
+  filename: fleech.pl
+  license: GNU GPL v2
+  modified: 2014-10-17 22:54:13
+  name: fleech
+  url: http://www.krukowiecki.net/code/irssi/
+  version: 0.0.2i
+- authors: c0ffee
+  commands: join18n msg18n part18n
+  comments:
+    - check 2019-05-04
+  contact: c0ffee@penguin-breeder.org
+  description: Joins channels with non-utf8 non-ascii names.
+  filename: intjoin.pl
+  license: Public Domain
+  modified: 2014-10-17 22:54:13
+  modules: Text::Iconv
+  name: i18n /join
+  url: http://www.penguin-breeder.org/irssi/
+  version: 0.2
+- authors: Erkki Seppälä
+  commands: irccomplete_typowords
+  comments:
+    - not utf8 clean
+    - check 2019-05-04
+  contact: flux@inside.org
+  description: 'Adds words from IRC to your tab-completion list, plus fixes typos'
+  filename: irccomplete.pl
+  license: Public Domain
+  modified: 2014-10-17 22:54:13
+  name: IRC Completion
+  url: http://xulfad.inside.org/~flux/software/irssi/
+  version: 0.1
