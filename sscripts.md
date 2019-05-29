@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 525
-  * older as 2015 and not checket: 60
-  * problem with travis: 15
-  * comments: 284
+  * Scripts: 524
+  * older as 2015 and not checket: 55
+  * problem with travis: 14
+  * comments: 283
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -122,16 +122,6 @@
     * Net::vICQ.pm
     * https://github.com/gonzoua/vicq
 
-### leodict.pl
-  * modified: 2008-05-17 17:39:11
-  * description: translates via dict.leo.org
-  * version: 20040515
-  * **comments:**
-    * 2018-12-31
-    * BUG
-    * pull #614
-    * pull #616
-
 ### noteserve.pl
   * modified: 2008-05-17 17:39:11
   * description: Utilizes NoteServ to implement a buddylist
@@ -236,14 +226,6 @@
   * description: Move completed dcc gets to the subfolder done
   * version: 1.4
 
-### deliciousurl.pl
-  * modified: 2014-10-17 20:34:00
-  * description: Logs URLs and posts them to del.icio.us
-  * version: 0.5
-  * **comments:**
-    * sign up -> https://del.icio.us/deactivated
-    * pull #624
-
 ### exec_clean.pl
   * modified: 2014-10-17 22:54:13
   * description: Adds a setting to automatically terminate a process whose parent window has been closed
@@ -277,15 +259,6 @@
   * description: Ignore messages from people not on your channels.Now people you msg are added to bypass-list.
   * version: 0.6
 
-### irc_chess.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Chess server for IRC. Allows for multiple 2-player games to be played simultaneously
-  * version: 0.1
-  * **travisfail: LOAD**
-  * **comments:**
-    * braucht -> https://sourceforge.net/projects/irc-chess/files/irc-chess/irc-chess-0.1/ ✔
-    * pull #625
-
 ### isdn.pl
   * modified: 2014-10-17 22:54:13
   * description: Displays incoming ISDN calls
@@ -298,15 +271,6 @@
   * modified: 2014-10-17 22:54:13
   * description: Kicks (and bans) people with >= 4 dots in theirs hostname
   * version: 0.0.1
-
-### keepnick.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Try to get your nick back when it becomes available.
-  * version: 1.17
-  * **comments:**
-    * issue #431
-    * new version https://ninja.no/irssi/keepnick.pl
-    * pull #626
 
 ### kill_fake_gets.pl
   * modified: 2014-10-17 22:54:13
@@ -342,16 +306,6 @@
   * description: handle 005 and 010 server messages and reconnect to that server
   * version: 0.1
 
-### scripthelp.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Provides access to script's help
-  * version: 0.9
-  * **comments:**
-    * maybe a bug
-    * maybe old and unneeded
-    * 2019-02-27
-    * pull #604
-
 ### servercomplete.pl
   * modified: 2014-10-24 23:01:30
   * description: Tab complete servers and userhosts (irc. -> irc server, user@ -> user@host). Useful for lazy ircops for /squit and so on :)
@@ -364,6 +318,7 @@
   * **comments:**
     * 2019-02-28
     * boinc
+    * pull #634
 
 ### shorturl.pl
   * modified: 2014-10-24 23:01:30
