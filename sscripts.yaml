@@ -197,6 +197,7 @@
   comments:
     - 2019-01-05
     - ircd und service!?
+    - 'pull #635'
   contact: stefan@pico.ruhr.de
   description: Utilizes NoteServ to implement a buddylist
   filename: noteserve.pl
@@ -412,16 +413,6 @@
   name: half-life
   url: http://nchip.ukkosenjyly.mine.nu/irssiscripts/
   version: 1.2
-- authors: Erkki Seppälä
-  commands: ignoreoc
-  contact: flux@inside.org
-  description: Ignore messages from people not on your channels.Now people you msg are added to bypass-list.
-  filename: ignoreoc.pl
-  license: Public Domain
-  modified: 2014-10-17 22:54:13
-  name: Ignore-OC
-  url: http://www.inside.org/~flux/software/irssi/
-  version: 0.6
 - authors: Uli Baumann
   comments:
     - Can't open isdnlog
@@ -620,6 +611,8 @@
   version: 1.1.3+1
 - authors: mizerou
   commands: xqf
+  comments:
+    - https://github.com/XQF/xqf
   contact: mizerou@telus.net
   description: automatically sends xqf data to irssi and optionally licq
   filename: xqf.pl
@@ -661,33 +654,6 @@
   modified: 2015-01-09 19:54:31
   name: bantime
   version: 1.03
-- authors: David Leadbeater
-  commands: sysinfo
-  contact: dgl@dgl.cx
-  description: Adds a /sysinfo command which prints system information (linux only).
-  filename: sysinfo_dg.pl
-  license: GNU GPLv2 or later
-  modified: 2015-01-10 18:02:02
-  name: sysinfo-dg
-  url: http://irssi.dgl.cx/
-  version: 1.3
-- authors: lasers
-  contact: lasers on freenode
-  description: Loads scripts from file instead of autorun directory
-  filename: scriptsave.pl
-  license: WTFPL
-  modified: 2015-01-16 19:38:47
-  name: scriptsave
-  version: 0.2
-- authors: Ilkka Pale
-  commands: emo emolist
-  contact: ilkka.pale@gmail.com
-  description: Outputs various unicode emoticons
-  filename: emo.pl
-  license: Public Domain
-  modified: 2015-01-18 02:15:41
-  name: emo
-  version: 0.0.1
 - authors: "David O'Rourke, Nico R. Wohlgemuth"
   contact: nico@lifeisabug.com
   description: Hide the stupid "greet messages" posted by some bots after someone joins a channel.
@@ -737,6 +703,9 @@
   version: 1.34
 - authors: Ivo Marino
   commands: fortune
+  comments:
+    - 2019-05-30
+    - 'pull #636'
   contact: eim@cpan.rg
   description: Send a random fortune cookie to an user in channel.
   filename: fortune.pl
@@ -5686,3 +5655,48 @@
   name: dim_nicks
   url: http://anti.teamidiot.de/
   version: 0.4.9
+- authors: Ilkka Pale
+  commands: emo emolist
+  comments:
+    - check 2019-05-30
+  contact: ilkka.pale@gmail.com
+  description: Outputs various unicode emoticons
+  filename: emo.pl
+  license: Public Domain
+  modified: 2015-01-18 02:15:41
+  name: emo
+  version: 0.0.1
+- authors: Erkki Seppälä
+  commands: ignoreoc
+  comments:
+    - check 2019-05-30
+  contact: flux@inside.org
+  description: Ignore messages from people not on your channels.Now people you msg are added to bypass-list.
+  filename: ignoreoc.pl
+  license: Public Domain
+  modified: 2014-10-17 22:54:13
+  name: Ignore-OC
+  url: http://www.inside.org/~flux/software/irssi/
+  version: 0.6
+- authors: lasers
+  comments:
+    - check 2019-05-30
+  contact: lasers on freenode
+  description: Loads scripts from file instead of autorun directory
+  filename: scriptsave.pl
+  license: WTFPL
+  modified: 2015-01-16 19:38:47
+  name: scriptsave
+  version: 0.2
+- authors: David Leadbeater
+  commands: sysinfo
+  comments:
+    - check 2019-05-30
+  contact: dgl@dgl.cx
+  description: Adds a /sysinfo command which prints system information (linux only).
+  filename: sysinfo_dg.pl
+  license: GNU GPLv2 or later
+  modified: 2015-01-10 18:02:02
+  name: sysinfo-dg
+  url: http://irssi.dgl.cx/
+  version: 1.3

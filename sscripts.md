@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2015 and not checket: 55
+  * older as 2015 and not checket: 54
   * problem with travis: 14
-  * comments: 283
+  * comments: 289
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -129,6 +129,7 @@
   * **comments:**
     * 2019-01-05
     * ircd und service!?
+    * pull #635
 
 ### ontv.pl
   * modified: 2008-05-17 17:39:11
@@ -254,11 +255,6 @@
   * description: responds to "!hl counterstrike.server " command on channels/msg's to query counter-strike servers
   * version: 1.2
 
-### ignoreoc.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Ignore messages from people not on your channels.Now people you msg are added to bypass-list.
-  * version: 0.6
-
 ### isdn.pl
   * modified: 2014-10-17 22:54:13
   * description: Displays incoming ISDN calls
@@ -373,6 +369,8 @@
   * modified: 2014-10-24 23:01:30
   * description: automatically sends xqf data to irssi and optionally licq
   * version: 0.14
+  * **comments:**
+    * https://github.com/XQF/xqf
 
 ### twitter_theme.pl
   * modified: 2014-11-10 12:02:36
