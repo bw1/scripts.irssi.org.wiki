@@ -359,15 +359,6 @@
   name: amaroK (via ssh)
   url: http://www.codeeye.de/irssi/
   version: 1.0
-- authors: Peder Stray
-  contact: peder@ninja.no
-  description: Move completed dcc gets to the subfolder done
-  filename: dccmove.pl
-  license: GPL
-  modified: 2014-10-17 20:34:00
-  name: dccmove
-  url: http://ninja.no/irssi/dccmove.pl
-  version: 1.4
 - authors: Jean-Yves Lefort
   comments:
     - 2019-02-19
@@ -2478,6 +2469,9 @@
   url: http://www.c-otto.de
   version: 20180123
 - authors: 'Christian Brassat, Niall Bunting, Walter Hop and Frantisek Sumsal'
+  comments:
+    - 2019-06-02
+    - no filter for mode changed
   contact: irssi-smartfilter@spam.lifeforms.nl
   description: 'Improved smart filter for join, part, quit, nick messages'
   filename: smartfilter.pl
@@ -5700,3 +5694,14 @@
   name: sysinfo-dg
   url: http://irssi.dgl.cx/
   version: 1.3
+- authors: Peder Stray
+  comments:
+    - check 2019-06-01
+  contact: peder@ninja.no
+  description: Move completed dcc gets to the subfolder done
+  filename: dccmove.pl
+  license: GPL
+  modified: 2014-10-17 20:34:00
+  name: dccmove
+  url: http://ninja.no/irssi/dccmove.pl
+  version: 1.4

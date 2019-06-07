@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2015 and not checket: 54
+  * older as 2015 and not checket: 53
   * problem with travis: 14
-  * comments: 289
+  * comments: 291
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -221,11 +221,6 @@
   * modified: 2014-10-17 18:30:46
   * description: Retrievs song infos and controls amaroK via dcop, optionally running on another computer via ssh
   * version: 1.0
-
-### dccmove.pl
-  * modified: 2014-10-17 20:34:00
-  * description: Move completed dcc gets to the subfolder done
-  * version: 1.4
 
 ### exec_clean.pl
   * modified: 2014-10-17 22:54:13
