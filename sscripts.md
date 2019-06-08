@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 524
-  * older as 2015 and not checket: 53
+  * older as 2015 and not checket: 50
   * problem with travis: 14
-  * comments: 291
+  * comments: 298
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -235,11 +235,6 @@
     * /exec
     * /exec -close %0
 
-### friends_shasta.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Maintains list of people you know.
-  * version: 2.4.9
-
 ### getop.pl
   * modified: 2014-10-17 22:54:13
   * description: Automatically request op from random opped person with specifed command from list after joining channel
@@ -262,6 +257,9 @@
   * modified: 2014-10-17 22:54:13
   * description: Kicks (and bans) people with >= 4 dots in theirs hostname
   * version: 0.0.1
+  * **comments:**
+    * 2019-06-07
+    * pull #638
 
 ### kill_fake_gets.pl
   * modified: 2014-10-17 22:54:13
@@ -272,6 +270,9 @@
   * modified: 2014-10-17 22:54:13
   * description: Displays kills with more understandable messages
   * version: 1.00
+  * **comments:**
+    * 2019-06-07
+    * nick collision?
 
 ### lastfm.pl
   * modified: 2014-10-17 22:54:13
@@ -297,11 +298,6 @@
   * description: handle 005 and 010 server messages and reconnect to that server
   * version: 0.1
 
-### servercomplete.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Tab complete servers and userhosts (irc. -> irc server, user@ -> user@host). Useful for lazy ircops for /squit and so on :)
-  * version: 2
-
 ### seti.pl
   * modified: 2014-10-24 23:01:30
   * description: Tell ppl how far you've gotten with you SETI\@home workunit.
@@ -318,6 +314,7 @@
   * **comments:**
     * https://metamark.net/ disable
     * one service disable  2018-04-21
+    * 2019-06-07
 
 ### sms.pl
   * modified: 2014-10-24 23:01:30
@@ -328,6 +325,9 @@
   * modified: 2014-10-24 23:01:30
   * description: This script talks to you *g*. It reads the chat-msgs for you.
   * version: 1.01
+  * **comments:**
+    * 2019-06-07
+    * pull #639
 
 ### title.pl
   * modified: 2014-10-24 23:01:30
@@ -341,6 +341,9 @@
   * modified: 2014-10-24 23:01:30
   * description: Are you ever tired of those people who keep changing their nicks? Or maybe you just don't like someone's nick? This script lets you see them with the real nick all the time no matter what nick they're currently using.
   * version: 0.01
+  * **comments:**
+    * 2019-06-08
+    * pull #641
 
 ### tvmusor.pl
   * modified: 2014-10-24 23:01:30
@@ -354,11 +357,6 @@
   * modified: 2014-10-24 23:01:30
   * description: shows what WinAmp is playing with /wa command
   * version: 2.3.1
-
-### xmms2.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Returns XMMS-InfoPipe data
-  * version: 1.1.3+1
 
 ### xqf.pl
   * modified: 2014-10-24 23:01:30

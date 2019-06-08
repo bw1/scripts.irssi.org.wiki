@@ -376,16 +376,6 @@
   name: exec-clean
   url: http://void.adminz.be/irssi.shtml
   version: 1.01
-- authors: Jakub Jankowski
-  commands: addfriend addhost chdelay chflags chhandle chpass comment delchanrec delfriend delhost findfriends flushlearnt friendsversion isfriend listfriends loadfriends opfriends oppingtree queue savefriends
-  contact: shasta@toxcorp.com
-  description: Maintains list of people you know.
-  filename: friends_shasta.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 22:54:13
-  name: Friends
-  url: http://toxcorp.com/irc/irssi/friends/
-  version: 2.4.9
 - authors: Maciek 'fahren' Freudenheim
   commands: addgetop delgetop getop listgetop
   contact: fahren@bochnia.pl
@@ -416,6 +406,9 @@
   travisfail: 'LOAD,CRIT'
   version: 0.3
 - authors: Filippo 'godog' Giunchedi
+  comments:
+    - 2019-06-07
+    - 'pull #638'
   contact: filippo\@esaurito.net
   description: Kicks (and bans) people with >= 4 dots in theirs hostname
   filename: kblamehost.pl
@@ -433,6 +426,9 @@
   url: http://pingu.ii.uj.edu.pl/~piotr/irssi/
   version: 1.1
 - authors: Timo Sirainen
+  comments:
+    - 2019-06-07
+    - nick collision?
   description: Displays kills with more understandable messages
   filename: kills.pl
   license: Public Domain
@@ -483,15 +479,6 @@
   name: redirect
   url: http://irssi.reeler.org/
   version: 0.1
-- authors: David Leadbeater
-  contact: dgl@dgl.cx
-  description: 'Tab complete servers and userhosts (irc. -> irc server, user@ -> user@host). Useful for lazy ircops for /squit and so on :)'
-  filename: servercomplete.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-24 23:01:30
-  name: servercomplete
-  url: http://irssi.dgl.cx/
-  version: 2
 - authors: optical
   commands: seti
   comments:
@@ -512,6 +499,7 @@
   comments:
     - https://metamark.net/ disable
     - one service disable  2018-04-21
+    - 2019-06-07
   contact: 'irssi@eosin.org, dave001@hellspark.com'
   description: Private/Public url reduction script.
   filename: shorturl.pl
@@ -537,6 +525,9 @@
     - http://sms.plusgsm.pl/sms/sendsms.php
     - http://sms.idea.pl/sendsms.asp
 - authors: Alexander Mieland
+  comments:
+    - 2019-06-07
+    - 'pull #639'
   contact: dma147\@mieland-programming.de
   description: This script talks to you *g*. It reads the chat-msgs for you.
   filename: talk.pl
@@ -558,6 +549,9 @@
   version: 3.2b
 - authors: Timo Sirainen
   commands: findnick
+  comments:
+    - 2019-06-08
+    - 'pull #641'
   contact: tss@iki.fi
   description: "Are you ever tired of those people who keep changing their nicks? Or maybe you just don't like someone's nick? This script lets you see them with the real nick all the time no matter what nick they're currently using."
   filename: tracknick.pl
@@ -589,17 +583,6 @@
   name: wa
   url: http://matin.maapallo.org/softa/irssi
   version: 2.3.1
-- authors: simon
-  commands: np
-  contact: simon\@blueshell.dk
-  description: Returns XMMS-InfoPipe data
-  filename: xmms2.pl
-  license: Public Domain
-  modified: 2014-10-24 23:01:30
-  name: XMMS-InfoPipe Script
-  note: Make sure InfoPipe is configured!
-  url: http://irssi.dk/
-  version: 1.1.3+1
 - authors: mizerou
   commands: xqf
   comments:
@@ -5705,3 +5688,39 @@
   name: dccmove
   url: http://ninja.no/irssi/dccmove.pl
   version: 1.4
+- authors: Jakub Jankowski
+  commands: addfriend addhost chdelay chflags chhandle chpass comment delchanrec delfriend delhost findfriends flushlearnt friendsversion isfriend listfriends loadfriends opfriends oppingtree queue savefriends
+  comments:
+    - check 2019-06-07
+  contact: shasta@toxcorp.com
+  description: Maintains list of people you know.
+  filename: friends_shasta.pl
+  license: GNU GPLv2 or later
+  modified: 2014-10-17 22:54:13
+  name: Friends
+  url: http://toxcorp.com/irc/irssi/friends/
+  version: 2.4.9
+- authors: David Leadbeater
+  comments:
+    - check 2019-06-07
+  contact: dgl@dgl.cx
+  description: 'Tab complete servers and userhosts (irc. -> irc server, user@ -> user@host). Useful for lazy ircops for /squit and so on :)'
+  filename: servercomplete.pl
+  license: GNU GPLv2 or later
+  modified: 2014-10-24 23:01:30
+  name: servercomplete
+  url: http://irssi.dgl.cx/
+  version: 2
+- authors: simon
+  commands: np
+  comments:
+    - check 2019-06-08
+  contact: simon\@blueshell.dk
+  description: Returns XMMS-InfoPipe data
+  filename: xmms2.pl
+  license: Public Domain
+  modified: 2014-10-24 23:01:30
+  name: XMMS-InfoPipe Script
+  note: Make sure InfoPipe is configured!
+  url: http://irssi.dk/
+  version: 1.1.3+1
