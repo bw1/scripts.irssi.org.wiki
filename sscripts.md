@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 524
-  * older as 2015 and not checket: 50
+  * Scripts: 523
+  * older as 2015 and not checket: 48
   * problem with travis: 14
-  * comments: 298
+  * comments: 296
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -121,15 +121,6 @@
   * **comments:**
     * Net::vICQ.pm
     * https://github.com/gonzoua/vicq
-
-### noteserve.pl
-  * modified: 2008-05-17 17:39:11
-  * description: Utilizes NoteServ to implement a buddylist
-  * version: 2002123101
-  * **comments:**
-    * 2019-01-05
-    * ircd und service!?
-    * pull #635
 
 ### ontv.pl
   * modified: 2008-05-17 17:39:11
@@ -297,15 +288,6 @@
   * modified: 2014-10-19 11:54:16
   * description: handle 005 and 010 server messages and reconnect to that server
   * version: 0.1
-
-### seti.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Tell ppl how far you've gotten with you SETI\@home workunit.
-  * version: 0.1
-  * **comments:**
-    * 2019-02-28
-    * boinc
-    * pull #634
 
 ### shorturl.pl
   * modified: 2014-10-24 23:01:30

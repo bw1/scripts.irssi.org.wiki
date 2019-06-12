@@ -194,18 +194,6 @@
   travisfail: 'LOAD,CRIT'
   version: 2003231101
 - authors: Stefan 'tommie' Tomanek
-  comments:
-    - 2019-01-05
-    - ircd und service!?
-    - 'pull #635'
-  contact: stefan@pico.ruhr.de
-  description: Utilizes NoteServ to implement a buddylist
-  filename: noteserve.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  name: NoteServ
-  version: 2002123101
-- authors: Stefan 'tommie' Tomanek
   commands: ontv
   comments:
     - the site make other things 2018-04-21
@@ -478,21 +466,6 @@
   modified: 2014-10-19 11:54:16
   name: redirect
   url: http://irssi.reeler.org/
-  version: 0.1
-- authors: optical
-  commands: seti
-  comments:
-    - 2019-02-28
-    - boinc
-    - 'pull #634'
-  contact: optical@linux.nu
-  description: Tell ppl how far you've gotten with you SETI\@home workunit.
-  filename: seti.pl
-  license: GPL
-  modified: 2014-10-24 23:01:30
-  name: SETI@home info
-  note: Make sure you set the seti_state_sah with /set
-  url: http://optical.kapitalet.org/seti/
   version: 0.1
 - authors: 'eo, tsaavik'
   commands: shorturl
@@ -2954,19 +2927,6 @@
   name: highlite
   url: http://www.inta-link.com/
   version: 1.0
-- authors: Wouter Coekaerts
-  commands: trigger
-  comments:
-    - by nei ->trigger -send_text -channels
-    - 'pull #623'
-  contact: wouter@coekaerts.be
-  description: 'execute a command or replace text, triggered by an event in irssi'
-  filename: trigger.pl
-  license: GPLv2 or later
-  modified: 2018-05-09 15:46:00
-  name: trigger
-  url: http://wouter.coekaerts.be/irssi/
-  version: 1.2.1
 - authors: Grigori Goronzy
   comments:
     - check 2018-05-11
@@ -5492,6 +5452,19 @@
   name: adv_windowlist
   url: http://anti.teamidiot.de/
   version: 1.8
+- authors: Wouter Coekaerts
+  commands: trigger
+  comments:
+    - by nei ->trigger -send_text -channels
+    - 'pull #623'
+  contact: wouter@coekaerts.be
+  description: 'execute a command or replace text, triggered by an event in irssi'
+  filename: trigger.pl
+  license: GPLv2 or later
+  modified: 2019-05-01 23:12:30
+  name: trigger
+  url: http://wouter.coekaerts.be/irssi/
+  version: 1.2.2
 - authors: Mantas Mikulėnas
   comments:
     - github @grawity
@@ -5632,6 +5605,17 @@
   name: dim_nicks
   url: http://anti.teamidiot.de/
   version: 0.4.9
+- authors: bw1
+  commands: boinc
+  contact: bw1@aol.at
+  description: interface to boinc
+  filename: boinc.pl
+  license: gpl
+  modified: 2019-05-29 16:14:16
+  modules: YAML
+  name: boinc
+  url: https://scripts.irssi.org/
+  version: 0.1
 - authors: Ilkka Pale
   commands: emo emolist
   comments:
