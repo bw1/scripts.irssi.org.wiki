@@ -364,15 +364,6 @@
   name: exec-clean
   url: http://void.adminz.be/irssi.shtml
   version: 1.01
-- authors: Maciek 'fahren' Freudenheim
-  commands: addgetop delgetop getop listgetop
-  contact: fahren@bochnia.pl
-  description: Automatically request op from random opped person with specifed command from list after joining channel
-  filename: getop.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 22:54:13
-  name: GetOP
-  version: 0.9b
 - authors: Riku Voipio
   contact: riku.voipio@iki.fi
   description: responds to "!hl counterstrike.server " command on channels/msg's to query counter-strike servers
@@ -668,16 +659,6 @@
   name: send_scroll
   url: http://anti.teamidiot.de/
   version: 0.1
-- authors: Jakub Jankowski
-  contact: shasta@toxcorp.com
-  description: Checks for spelling errors using Aspell.
-  filename: spellcheck.pl
-  license: GPLv2
-  modified: 2015-02-01 12:23:25
-  modules: Text::Aspell
-  name: Spellcheck
-  url: http://toxcorp.com/irc/irssi/spellcheck/
-  version: 0.4
 - authors: "Marcin 'Qrczak' Kowalczyk, Johan 'ion' Kiviniemi"
   commands: find flag mask trust user
   contact: qrczak@knm.org.pl
@@ -710,17 +691,6 @@
   travisfail: LOAD
   url: http://irssi.org/
   version: 1.13
-- authors: 'Marcin Rozycki, Mathieu Doidy'
-  commands: article
-  contact: derwan@irssi.pl
-  description: 'News reader, usage:  /article [-s <server>] [-p <port>] [-P <password> -U <login>] [-l <group> <count>] [-a] [-L <index>] <message-id>'
-  filename: news.pl
-  license: GNU GPL v2
-  modified: 2015-02-02 14:02:20
-  modules: News::NNTPClient
-  name: news
-  url: http://derwan.irssi.pl
-  version: 0.5.9
 - authors: Toshio R. Spoor
   commands: auth xhelp xrehash
   contact: t.spoor@gmail.com
@@ -730,16 +700,6 @@
   modified: 2015-02-02 14:02:20
   name: xauth
   version: 1.02
-- authors: Aaron Bieber
-  contact: deftly@gmail.com
-  description: Logs chats to a PostgreSQL database.
-  filename: irssi_logger.pl
-  license: BSD
-  modified: 2015-02-04 11:16:03
-  modules: DBI
-  name: irssi_logger
-  url: https://github.com/qbit/irssi_logger
-  version: 1.0
 - authors: Linostar
   commands: kbanref
   contact: linostar@sdf.org
@@ -749,26 +709,6 @@
   modified: 2015-02-07 16:26:24
   name: KickBan Referrals Script
   version: 1.03
-- authors: Svante Kvarnström
-  contact: sjk@ankeborg.nu
-  description: Counts the number of matches in /who lists
-  filename: whocount.pl
-  license: GPL
-  modified: 2015-03-24 12:50:11
-  name: whocount.pl
-  url: http://sjk.ankeborg.nu
-  version: 0.0.2
-- authors: 'iMil,Skid,Foxmask,reiffert'
-  commands: bconf blow blowhelp delkey perm setkey showkey
-  contact: 'imil@gcu-squad.org,blowjob@reifferscheid.org,#blowtest@freenode'
-  description: 'Crypt IRC communication with blowfish encryption. Supports public #channels, !channels, +channel, querys and dcc chat. Roadmap for Version 1.0.0 is to get some feedback and cleanup. Join #blowtest on freenode (irc.debian.org) to get latest stuff available. Note to users upgrading from versions prior to 0.8.5: The blowjob.keys format has changed.'
-  filename: blowjob.pl
-  license: GNU GPL
-  modified: 2015-04-22 22:27:27
-  modules: Crypt::Blowfish Crypt::CBC
-  name: blowjob
-  url: http://ftp.gcu-squad.org/misc/
-  version: 0.9.0
 - authors: Morten Lied Johansen
   commands: msg2notice
   contact: mortenjo@ifi.uio.no
@@ -790,6 +730,10 @@
   version: 1.0
 - authors: Benedetto
   commands: credstore
+  comments:
+    - 2019-06-13
+    - no irc server provide event 275 276 671 for public
+    - freenode ?
   contact: dettox@gmail.com
   description: store fingerprints of know users so can verify
   filename: credstore.pl
@@ -808,18 +752,6 @@
   name: xdcc.pl
   url: http://asdf.us/xdcc/
   version: 1.0
-- authors: Geert Hauwaerts
-  comments:
-    - 2018-07-15
-    - 'issue #519'
-  contact: geert@hauwaerts.be
-  description: This script will notice your away message in response to a hilight.
-  filename: away_hilight_notice.pl
-  license: GNU General Public License
-  modified: 2015-06-25 22:51:33
-  name: away_hilight_notice.pl
-  url: https://github.com/GeertHauwaerts/irssi-scripts/blob/master/src/away_hilight_notice.pl
-  version: 15.01.01
 - authors: Thomas B. Ruecker
   contact: 'thomas@ruecker.fi, tbr on irc.freenode.net'
   description: Sends out notifications via XMPP. Based on a script by Peter Krenesky.
@@ -3214,6 +3146,18 @@
   name: autochannel
   url: http://ninja.no/irssi/autochannel.pl
   version: 1.2
+- authors: Geert Hauwaerts
+  comments:
+    - 'issue #519'
+    - check 2018-07-15
+  contact: geert@hauwaerts.be
+  description: This script will notice your away message in response to a hilight.
+  filename: away_hilight_notice.pl
+  license: GNU General Public License
+  modified: 2015-06-25 22:51:33
+  name: away_hilight_notice.pl
+  url: https://github.com/GeertHauwaerts/irssi-scripts/blob/master/src/away_hilight_notice.pl
+  version: 15.01.01
 - authors: 'Wouter Coekaerts, Koenraad Heijlen'
   comments:
     - check 2018-07-15
@@ -5708,3 +5652,75 @@
   note: Make sure InfoPipe is configured!
   url: http://irssi.dk/
   version: 1.1.3+1
+- authors: Maciek 'fahren' Freudenheim
+  commands: addgetop delgetop getop listgetop
+  comments:
+    - check 2019-06-12
+  contact: fahren@bochnia.pl
+  description: Automatically request op from random opped person with specifed command from list after joining channel
+  filename: getop.pl
+  license: GNU GPLv2 or later
+  modified: 2014-10-17 22:54:13
+  name: GetOP
+  version: 0.9b
+- authors: 'Marcin Rozycki, Mathieu Doidy'
+  commands: article
+  comments:
+    - check 2019-06-12
+  contact: derwan@irssi.pl
+  description: 'News reader, usage:  /article [-s <server>] [-p <port>] [-P <password> -U <login>] [-l <group> <count>] [-a] [-L <index>] <message-id>'
+  filename: news.pl
+  license: GNU GPL v2
+  modified: 2015-02-02 14:02:20
+  modules: News::NNTPClient
+  name: news
+  url: http://derwan.irssi.pl
+  version: 0.5.9
+- authors: Jakub Jankowski
+  comments:
+    - check 2019-06-12
+  contact: shasta@toxcorp.com
+  description: Checks for spelling errors using Aspell.
+  filename: spellcheck.pl
+  license: GPLv2
+  modified: 2015-02-01 12:23:25
+  modules: Text::Aspell
+  name: Spellcheck
+  url: http://toxcorp.com/irc/irssi/spellcheck/
+  version: 0.4
+- authors: 'iMil,Skid,Foxmask,reiffert'
+  commands: bconf blow blowhelp delkey perm setkey showkey
+  comments:
+    - check 2019-06-13
+  contact: 'imil@gcu-squad.org,blowjob@reifferscheid.org,#blowtest@freenode'
+  description: 'Crypt IRC communication with blowfish encryption. Supports public #channels, !channels, +channel, querys and dcc chat. Roadmap for Version 1.0.0 is to get some feedback and cleanup. Join #blowtest on freenode (irc.debian.org) to get latest stuff available. Note to users upgrading from versions prior to 0.8.5: The blowjob.keys format has changed.'
+  filename: blowjob.pl
+  license: GNU GPL
+  modified: 2015-04-22 22:27:27
+  modules: Crypt::Blowfish Crypt::CBC
+  name: blowjob
+  url: http://ftp.gcu-squad.org/misc/
+  version: 0.9.0
+- authors: Aaron Bieber
+  comments:
+    - check 2019-06-13
+  contact: deftly@gmail.com
+  description: Logs chats to a PostgreSQL database.
+  filename: irssi_logger.pl
+  license: BSD
+  modified: 2015-02-04 11:16:03
+  modules: DBI
+  name: irssi_logger
+  url: https://github.com/qbit/irssi_logger
+  version: 1.0
+- authors: Svante Kvarnström
+  comments:
+    - check 2019-06-13
+  contact: sjk@ankeborg.nu
+  description: Counts the number of matches in /who lists
+  filename: whocount.pl
+  license: GPL
+  modified: 2015-03-24 12:50:11
+  name: whocount.pl
+  url: http://sjk.ankeborg.nu
+  version: 0.0.2

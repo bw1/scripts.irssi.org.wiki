@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 523
-  * older as 2015 and not checket: 48
+  * older as 2015 and not checket: 47
   * problem with travis: 14
-  * comments: 296
+  * comments: 303
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -225,11 +225,6 @@
     * /wc
     * /exec
     * /exec -close %0
-
-### getop.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Automatically request op from random opped person with specifed command from list after joining channel
-  * version: 0.9b
 
 ### hl.pl
   * modified: 2014-10-17 22:54:13
