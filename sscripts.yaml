@@ -583,15 +583,6 @@
   modified: 2015-01-09 16:05:06
   name: quakequit
   version: 1.0
-- authors: David O'Rourke
-  commands: bantime
-  contact: 'phyber [at] #irssi'
-  description: 'Print time when ban was set in a nicer way. eg. 23m, 40s ago.'
-  filename: bantime.pl
-  license: GPLv2
-  modified: 2015-01-09 19:54:31
-  name: bantime
-  version: 1.03
 - authors: "David O'Rourke, Nico R. Wohlgemuth"
   contact: nico@lifeisabug.com
   description: Hide the stupid "greet messages" posted by some bots after someone joins a channel.
@@ -761,16 +752,6 @@
   modules: Net::Jabber
   name: XMPP-notify
   url: http://github.com/dm8tbr/irssi-xmpp-notify/
-  version: 1.0
-- authors: Thomas B. Ruecker
-  commands: mqtt-notify mqtt-test
-  contact: 'thomas@ruecker.fi, tbr on irc.freenode.net'
-  description: Sends out notifications via MQTT
-  filename: mqtt-notify.pl
-  license: BSD-3-Clause
-  modified: 2015-06-30 12:01:33
-  name: MQTT-notify
-  url: http://github.com/dm8tbr/irssi-mqtt-notify/
   version: 1.0
 - authors:
     - Nathan Handler
@@ -5724,3 +5705,26 @@
   name: whocount.pl
   url: http://sjk.ankeborg.nu
   version: 0.0.2
+- authors: David O'Rourke
+  commands: bantime
+  comments:
+    - check 2019-06-15
+  contact: 'phyber [at] #irssi'
+  description: 'Print time when ban was set in a nicer way. eg. 23m, 40s ago.'
+  filename: bantime.pl
+  license: GPLv2
+  modified: 2015-01-09 19:54:31
+  name: bantime
+  version: 1.03
+- authors: Thomas B. Ruecker
+  commands: mqtt-notify mqtt-test
+  comments:
+    - check 2019-06-16
+  contact: 'thomas@ruecker.fi, tbr on irc.freenode.net'
+  description: Sends out notifications via MQTT
+  filename: mqtt-notify.pl
+  license: BSD-3-Clause
+  modified: 2015-06-30 12:01:33
+  name: MQTT-notify
+  url: http://github.com/dm8tbr/irssi-mqtt-notify/
+  version: 1.0

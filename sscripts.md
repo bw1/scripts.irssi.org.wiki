@@ -2,7 +2,7 @@
   * Scripts: 523
   * older as 2015 and not checket: 47
   * problem with travis: 14
-  * comments: 303
+  * comments: 305
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
