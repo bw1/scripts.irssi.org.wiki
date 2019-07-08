@@ -384,18 +384,6 @@
   name: isdn
   travisfail: 'LOAD,CRIT'
   version: 0.3
-- authors: Filippo 'godog' Giunchedi
-  comments:
-    - 2019-06-07
-    - 'pull #638'
-  contact: filippo\@esaurito.net
-  description: Kicks (and bans) people with >= 4 dots in theirs hostname
-  filename: kblamehost.pl
-  license: GNU GPLv2 or later
-  modified: 2014-10-17 22:54:13
-  name: kblamehost
-  url: http://esaurito.net
-  version: 0.0.1
 - authors: Piotr 'Cvbge' Krukowiecki
   description: When new send arrives checks if there are old identical sends (ie from the same nick on the same server and with the same filename) and closes them
   filename: kill_fake_gets.pl
@@ -511,19 +499,6 @@
   name: title
   url: http://irssi.dgl.cx/
   version: 3.2b
-- authors: Timo Sirainen
-  commands: findnick
-  comments:
-    - 2019-06-08
-    - 'pull #641'
-  contact: tss@iki.fi
-  description: "Are you ever tired of those people who keep changing their nicks? Or maybe you just don't like someone's nick? This script lets you see them with the real nick all the time no matter what nick they're currently using."
-  filename: tracknick.pl
-  license: Public Domain
-  modified: 2014-10-24 23:01:30
-  name: track nick
-  url: http://irssi.org/
-  version: 0.01
 - authors: Gabor Nyeki
   commands: tvmusor
   comments:
@@ -757,6 +732,11 @@
     - Nathan Handler
     - Joseph Price
   commands: bansearch
+  comments:
+    - 2019-06-26
+    - https://bazaar.launchpad.net/~nhandler/+junk/irssi-scripts/files
+    - broken ?
+    - 'irssi #1061'
   contact:
     - nathan.handler@gmail.com
     - pricechild@ubuntu.com
@@ -3549,17 +3529,6 @@
   name: savecmdhist
   url: http://anti.teamidiot.de/
   version: 1.0
-- authors: 'Rocco Caputo (dngor), Nei'
-  contact: 'rcaputo@cpan.org, Nei @ anti@conference.jabber.teamidiot.de'
-  description: Irssi 1.2 settings notes and documentation
-  filename: settingshelp.pl
-  license: 'CC BY-SA 2.5, http://creativecommons.org/licenses/by-sa/2.5/'
-  modified: 2018-11-08 18:38:49
-  modules: LWP::Simple
-  name: settingshelp
-  version: 1.2
-  www:
-    - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
 - authors: Uli Baumann
   contact: f-zappa@irc-muenster.de
   description: Disables hilighting for messages containing a lot of nicknames
@@ -5597,6 +5566,16 @@
   name: dccmove
   url: http://ninja.no/irssi/dccmove.pl
   version: 1.4
+- authors: bw1
+  commands: gitscriptassist
+  contact: bw1@aol.at
+  description: script management with git
+  filename: gitscriptassist.pl
+  license: Public Domain
+  modified: 2019-06-04 18:28:11
+  name: gitscriptassist
+  url: https://scripts.irssi.org/
+  version: 0.1
 - authors: Jakub Jankowski
   commands: addfriend addhost chdelay chflags chhandle chpass comment delchanrec delfriend delhost findfriends flushlearnt friendsversion isfriend listfriends loadfriends opfriends oppingtree queue savefriends
   comments:
@@ -5620,6 +5599,18 @@
   name: servercomplete
   url: http://irssi.dgl.cx/
   version: 2
+- authors: Filippo 'godog' Giunchedi
+  comments:
+    - 2019-06-07
+    - 'pull #638'
+  contact: filippo\@esaurito.net
+  description: Kicks (and bans) people with >= 4 dots in theirs hostname
+  filename: kblamehost.pl
+  license: GNU GPLv2 or later
+  modified: 2019-06-07 14:41:57
+  name: kblamehost
+  url: http://esaurito.net
+  version: 0.0.2
 - authors: simon
   commands: np
   comments:
@@ -5633,6 +5624,19 @@
   note: Make sure InfoPipe is configured!
   url: http://irssi.dk/
   version: 1.1.3+1
+- authors: Timo Sirainen
+  commands: findnick
+  comments:
+    - 2019-06-08
+    - 'pull #641'
+  contact: tss@iki.fi
+  description: "Are you ever tired of those people who keep changing their nicks? Or maybe you just don't like someone's nick? This script lets you see them with the real nick all the time no matter what nick they're currently using."
+  filename: tracknick.pl
+  license: Public Domain
+  modified: 2019-06-08 16:12:11
+  name: tracknick
+  url: http://irssi.org/
+  version: 0.02
 - authors: Maciek 'fahren' Freudenheim
   commands: addgetop delgetop getop listgetop
   comments:
@@ -5728,3 +5732,45 @@
   name: MQTT-notify
   url: http://github.com/dm8tbr/irssi-mqtt-notify/
   version: 1.0
+- authors: 'Rocco Caputo (dngor), Nei'
+  contact: 'rcaputo@cpan.org, Nei @ anti@conference.jabber.teamidiot.de'
+  description: Irssi 1.3 settings notes and documentation
+  filename: settingshelp.pl
+  license: 'CC BY-SA 2.5, http://creativecommons.org/licenses/by-sa/2.5/'
+  modified: 2019-06-25 11:25:28
+  modules: LWP::Simple
+  name: settingshelp
+  version: 1.3
+  www:
+    - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
+- authors: 'vague,bw1'
+  commands: copy
+  contact: bw1@aol.at
+  description: copy a line in a paste buffer
+  filename: copy.pl
+  license: Public Domain
+  modified: 2019-06-25 17:31:59
+  name: copy
+  url: https://scripts.irssi.org/
+  version: 0.03
+- authors: bw1
+  commands: theme
+  contact: bw1@aol.at
+  description: 'activate, show or get theme'
+  filename: theme.pl
+  license: Public Domain
+  modified: 2019-07-02 17:46:54
+  name: theme
+  url: https://scripts.irssi.org/
+  version: 0.02
+- authors: bw1
+  commands: 0x0st
+  contact: bw1@aol.at
+  description: upload file to https://0x0.st/
+  filename: 0x0st.pl
+  license: ISC
+  modified: 2019-07-08 11:58:24
+  modules: HTTP::Request::Common LWP::UserAgent
+  name: 0x0st
+  url: https://scripts.irssi.org/
+  version: 0.01

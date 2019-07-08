@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 523
-  * older as 2015 and not checket: 47
+  * Scripts: 527
+  * older as 2015 and not checket: 45
   * problem with travis: 14
-  * comments: 305
+  * comments: 306
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -239,14 +239,6 @@
   * **comments:**
     * Can't open isdnlog
 
-### kblamehost.pl
-  * modified: 2014-10-17 22:54:13
-  * description: Kicks (and bans) people with >= 4 dots in theirs hostname
-  * version: 0.0.1
-  * **comments:**
-    * 2019-06-07
-    * pull #638
-
 ### kill_fake_gets.pl
   * modified: 2014-10-17 22:54:13
   * description: When new send arrives checks if there are old identical sends (ie from the same nick on the same server and with the same filename) and closes them
@@ -313,14 +305,6 @@
   * **comments:**
     * 2019-03-01
     * break things maybe
-
-### tracknick.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Are you ever tired of those people who keep changing their nicks? Or maybe you just don't like someone's nick? This script lets you see them with the real nick all the time no matter what nick they're currently using.
-  * version: 0.01
-  * **comments:**
-    * 2019-06-08
-    * pull #641
 
 ### tvmusor.pl
   * modified: 2014-10-24 23:01:30
