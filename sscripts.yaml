@@ -713,7 +713,8 @@
     - 2019-06-26
     - https://bazaar.launchpad.net/~nhandler/+junk/irssi-scripts/files
     - broken ?
-    - 'irssi #1061'
+    - 'irssi #1061 closed'
+    - 'pull #653'
   contact:
     - nathan.handler@gmail.com
     - pricechild@ubuntu.com
