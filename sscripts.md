@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 527
-  * older as 2015 and not checket: 45
+  * older as 2015 and not checket: 44
   * problem with travis: 14
-  * comments: 306
+  * comments: 308
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -289,14 +289,6 @@
   * modified: 2014-10-24 23:01:30
   * description: /ADDSMS, /DELSMS, /LISTSMS and /SMS - phone address-book with smssender, for now supports only Polish operators
   * version: 1.5b
-
-### talk.pl
-  * modified: 2014-10-24 23:01:30
-  * description: This script talks to you *g*. It reads the chat-msgs for you.
-  * version: 1.01
-  * **comments:**
-    * 2019-06-07
-    * pull #639
 
 ### title.pl
   * modified: 2014-10-24 23:01:30

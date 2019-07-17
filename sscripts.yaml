@@ -476,17 +476,6 @@
     - http://boa.eragsm.com.pl/sms/sendsms.asp
     - http://sms.plusgsm.pl/sms/sendsms.php
     - http://sms.idea.pl/sendsms.asp
-- authors: Alexander Mieland
-  comments:
-    - 2019-06-07
-    - 'pull #639'
-  contact: dma147\@mieland-programming.de
-  description: This script talks to you *g*. It reads the chat-msgs for you.
-  filename: talk.pl
-  license: GPL2
-  modified: 2014-10-24 23:01:30
-  name: Talk
-  version: 1.01
 - authors: 'Timo Sirainen, David Leadbeater'
   comments:
     - 2019-03-01
@@ -605,18 +594,6 @@
   modified: 2015-01-26 22:59:40
   name: accent
   version: 1.34
-- authors: Ivo Marino
-  commands: fortune
-  comments:
-    - 2019-05-30
-    - 'pull #636'
-  contact: eim@cpan.rg
-  description: Send a random fortune cookie to an user in channel.
-  filename: fortune.pl
-  license: Public Domain
-  modified: 2015-01-26 22:59:40
-  name: fortune
-  version: 1.3
 - contact: Nei @ anti@conference.jabber.teamidiot.de
   description: Scroll down on enter
   filename: send_scroll.pl
@@ -748,6 +725,9 @@
   version: 1.1
 - authors: Nathan Handler
   commands: grepbans
+  comments:
+    - 2019-07-09
+    - '?'
   contact: nathan.handler@gmail.com
   description: Greps the ban list for the specified pattern
   filename: grepbans.pl
@@ -764,14 +744,6 @@
   modified: 2015-09-14
   name: isbanned
   version: 0.7.0
-- authors: Patrik Akerfeldt
-  contact: patrik.akerfeldt@gmail.com
-  description: 'Dont like to take decisions? Have the 8-ball do it for you instead.'
-  filename: 8-ball.pl
-  license: GPL
-  modified: 2015-09-15 19:05:29
-  name: 8-ball
-  version: 0.22
 - authors: Ziddy
   commands: gather import track
   contact: DALnet
@@ -1859,16 +1831,6 @@
   name: mailcount
   url: http://derwan.irssi.pl
   version: 1.4.5
-- authors: Szymon Sokol
-  commands: mangle
-  contact: szymon@hell.pl
-  description: 'translates your messages into Morse code, rot13 and other sillinesses.'
-  filename: mangle.pl
-  license: GPLv2
-  modified: 2017-04-07 16:34:31
-  name: mangle
-  url: http://irssi.org/scripts/
-  version: 2017031701
 - authors: 'Michael Kowalchuk, Nei'
   contact: michael.kowalchuk@gmail.com
   description: Shows a mIRC-style colour popup when you hit ^C.
@@ -4130,10 +4092,10 @@
   description: control irssi using mouse clicks and gestures
   filename: mouse.pl
   license: GPLv2 or later
-  modified: 2019-01-14 15:16:45
+  modified: 2019-07-05 03:00:28
   name: mouse
   url: http://wouter.coekaerts.be/irssi/
-  version: 1.1.0
+  version: 1.1.1
 - authors: c0ffee
   commands: nickmix stopmix
   comments:
@@ -5555,6 +5517,18 @@
   name: sysinfo-dg
   url: http://irssi.dgl.cx/
   version: 1.3
+- authors: Ivo Marino
+  commands: fortune
+  comments:
+    - 2019-05-30
+    - 'pull #636'
+  contact: eim@cpan.rg
+  description: Send a random fortune cookie to an user in channel.
+  filename: fortune.pl
+  license: Public Domain
+  modified: 2019-05-30 22:59:25
+  name: fortune
+  version: 1.4
 - authors: Peder Stray
   comments:
     - check 2019-06-01
@@ -5611,6 +5585,17 @@
   name: kblamehost
   url: http://esaurito.net
   version: 0.0.2
+- authors: Alexander Mieland
+  comments:
+    - 2019-06-07
+    - 'pull #639'
+  contact: dma147\@mieland-programming.de
+  description: This script talks to you *g*. It reads the chat-msgs for you.
+  filename: talk.pl
+  license: GPL2
+  modified: 2019-06-07 19:21:24
+  name: Talk
+  version: 1.02
 - authors: simon
   commands: np
   comments:
@@ -5774,3 +5759,24 @@
   name: 0x0st
   url: https://scripts.irssi.org/
   version: 0.01
+- authors: Szymon Sokol
+  commands: mangle
+  contact: szymon@hell.pl
+  description: 'translates your messages into Morse code, rot13 and other sillinesses.'
+  filename: mangle.pl
+  license: GPLv2
+  modified: 2019-07-12 20:41:28
+  name: mangle
+  url: http://irssi.org/scripts/
+  version: 2019071201
+- authors: Patrik Akerfeldt
+  comments:
+    - 2019-07-16
+    - 'pull #652'
+  contact: patrik.akerfeldt@gmail.com
+  description: 'Dont like to take decisions? Have the 8-ball do it for you instead.'
+  filename: 8-ball.pl
+  license: GPL
+  modified: 2019-07-16 23:37:33
+  name: 8-ball
+  version: 0.23
