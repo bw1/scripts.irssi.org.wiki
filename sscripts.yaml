@@ -1004,15 +1004,6 @@
   name: active_notice.pl
   url: https://github.com/GeertHauwaerts/irssi-scripts/blob/master/src/active_notice.pl
   version: 18.01.01
-- authors: 'Tyler Abair, Thorsten Leemhuis, James Shubin, Serge van Ginderachter'
-  contact: 'fedora@leemhuis.info, serge@vanginderachter.be'
-  description: Write notifications to a file in a consistent format.
-  filename: fnotify.pl
-  license: GNU General Public License
-  modified: 2016-01-26 17:14:23
-  name: fnotify
-  url: http://www.leemhuis.info/files/fnotify/fnotify https://ttboj.wordpress.com/
-  version: 0.0.6
 - authors: Philipp Haegi
   commands: rotate_dict
   contact: phaegi\@mimir.ch
@@ -2315,6 +2306,10 @@
   www:
     - https://api.twilio.com/2010-04-01/Accounts/ACXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX/Messages.json
 - authors: "Timo 'cras' Sirainen, Mark 'znx' Sangster, Kimberly 'rummik' Zick"
+  comments:
+    - 2019-07-18 by blep#freenode
+    - "-!- Irssi: Create a window named 'hilight'"
+    - but there is no window named 'hilight'
   contact: 'tss@iki.fi, znxster@gmail.com, git@zick.kim'
   description: Print hilighted messages to window named "hilight"
   filename: hilightwin.pl
@@ -5781,3 +5776,12 @@
   modified: 2019-07-16 23:37:33
   name: 8-ball
   version: 0.23
+- authors: 'Tyler Abair, Thorsten Leemhuis, James Shubin, Serge van Ginderachter, Michael Davies'
+  contact: 'fedora@leemhuis.info, serge@vanginderachter.be'
+  description: Write notifications to a file in a consistent format.
+  filename: fnotify.pl
+  license: GNU General Public License
+  modified: 2019-07-22 21:07:28
+  name: fnotify
+  url: http://www.leemhuis.info/files/fnotify/fnotify https://ttboj.wordpress.com/
+  version: 0.0.7
