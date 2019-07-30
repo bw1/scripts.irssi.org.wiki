@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 527
-  * older as 2015 and not checket: 44
+  * older as 2015 and not checket: 42
   * problem with travis: 14
-  * comments: 309
+  * comments: 320
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -239,11 +239,6 @@
   * **comments:**
     * Can't open isdnlog
 
-### kill_fake_gets.pl
-  * modified: 2014-10-17 22:54:13
-  * description: When new send arrives checks if there are old identical sends (ie from the same nick on the same server and with the same filename) and closes them
-  * version: 1.1
-
 ### kills.pl
   * modified: 2014-10-17 22:54:13
   * description: Displays kills with more understandable messages
@@ -256,11 +251,6 @@
   * modified: 2014-10-17 22:54:13
   * description: A now-playing-script which uses Last.fm
   * version: 5.8
-
-### monitor.pl
-  * modified: 2014-10-19 11:54:16
-  * description: Interface to ratbox 2.1+ /monitor command
-  * version: 1.0
 
 ### orphamp.pl
   * modified: 2014-10-19 11:54:16
