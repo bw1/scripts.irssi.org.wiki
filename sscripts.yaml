@@ -101,6 +101,7 @@
 - authors: Pieter-Bas IJdens
   comments:
     - 'spamcalc::SpamCalc <- no cpan ✔'
+    - 'pull #649'
   contact: irssi-scripts@nospam.mi4.org.uk
   description: Checks for DNS Spam on JOIN
   filename: dnsspam.pl
@@ -167,6 +168,7 @@
 - authors: Stefan 'tommie' Tomanek
   comments:
     - interface to mldonkey broken
+    - 'issue #473'
   contact: stefan@pico.ruhr.de
   description: equips Irssi with an interface to mldonkey
   filename: idonkey.pl
@@ -524,6 +526,9 @@
   name: slack_emoji
   version: 0.03
 - authors: David O'Rourke
+  comments:
+    - 2019-08-01
+    - 'pull #658'
   contact: 'phyber [at] #irssi'
   description: Hide the stupid quit/join on QuakeNet when a user registers with nickserv.
   filename: quakequit.pl
@@ -561,17 +566,6 @@
   modified: 2015-01-18 02:15:41
   name: xmms
   version: 2.0
-- authors: "Marcin 'Qrczak' Kowalczyk, Johan 'ion' Kiviniemi"
-  commands: find flag mask trust user
-  contact: qrczak@knm.org.pl
-  description: 'Userlist with autoopping, autokicking etc.'
-  filename: people.pl
-  license: GNU GPL
-  modified: 2015-02-01 18:29:23
-  modules: Crypt::PasswdMD5
-  name: People
-  url: http://qrnik.knm.org.pl/~qrczak/irc/people.pl
-  version: 1.8
 - authors: Veli Mankinen
   contact: veli@piipiip.net
   description: Floods the channel about things that are hapening in your hl -server. Also enables you to send rcon commands to the server from channel.
@@ -803,30 +797,6 @@
   name: trigger
   url: http://wouter.coekaerts.be/irssi/
   version: 0.0.0
-- description: colourise nicks
-  filename: nickcolor_gay.pl
-  license: ISC
-  modified: 2015-11-16 19:36:52
-  name: nickcolor_gay
-  version: 0.1
-- authors: 'Juerd (first version: Timo Sirainen, additions by: Qrczak)'
-  contact: 'tss@iki.fi, juerd@juerd.nl, qrczak@knm.org.pl'
-  description: 'When someone uses s/foo/bar/, this really modifies the text'
-  filename: typofix.pl
-  license: Same as Irssi
-  modified: 2015-11-16 19:36:52
-  modules: Algorithm::Diff
-  name: Typofix
-  url: http://juerd.nl/irssi/
-  version: 1.12
-- authors: cdidier
-  description: set (un)away if tmux session is attached/detached
-  filename: tmux_away.pl
-  license: GPL v2
-  modified: 2015-11-23 21:28:44
-  name: tmux_away
-  url: http://cybione.org
-  version: 2.1
 - authors: Nei
   commands: dccrel
   contact: Nei @ anti@conference.jabber.teamidiot.de
@@ -867,26 +837,6 @@
   name: tabcompletenick
   url: http://gplus.to/vague
   version: 1.1
-- authors: Jari Matilainen
-  commands: prompt
-  contact: vague!#irssi@freenode on irc
-  description: Intercept misprinted commands and offer to remove the first character before sending it on
-  filename: intercept.pl
-  license: Public Domain
-  modified: 2015-11-25 14:54:47
-  name: intercept
-  url: http://gplus.to/vague
-  version: 0.2
-- authors: Jakub Jankowski
-  commands: rkick rknockout rme rsay rtopic
-  contact: shasta@atn.pl
-  description: Prints colored text. Rather simple than sophisticated.
-  filename: rainbow.pl
-  license: GNU GPLv2 or later
-  modified: 2015-11-25 15:47:52
-  name: rainbow
-  url: http://irssi.atn.pl/
-  version: 1.6
 - authors: Nei
   commands: dumplines
   contact: Nei @ anti@conference.jabber.teamidiot.de
@@ -959,6 +909,9 @@
   version: 18.01.01
 - authors: Philipp Haegi
   commands: rotate_dict
+  comments:
+    - 2019-07-30
+    - /peo <tab> also completet
   contact: phaegi\@mimir.ch
   description: Adds Text::Aspell suggestions to the list of completions
   filename: aspell_complete.pl
@@ -5811,3 +5764,71 @@
   modified: 2015-09-14
   name: isbanned
   version: 0.7.0
+- authors: Jakub Jankowski
+  commands: rkick rknockout rme rsay rtopic
+  comments:
+    - check 2019-07-30
+  contact: shasta@atn.pl
+  description: Prints colored text. Rather simple than sophisticated.
+  filename: rainbow.pl
+  license: GNU GPLv2 or later
+  modified: 2015-11-25 15:47:52
+  name: rainbow
+  url: http://irssi.atn.pl/
+  version: 1.6
+- authors: "Marcin 'Qrczak' Kowalczyk, Johan 'ion' Kiviniemi"
+  commands: find flag mask trust user
+  comments:
+    - check 2019-08-01
+  contact: qrczak@knm.org.pl
+  description: 'Userlist with autoopping, autokicking etc.'
+  filename: people.pl
+  license: GNU GPL
+  modified: 2015-02-01 18:29:23
+  modules: Crypt::PasswdMD5
+  name: People
+  url: http://qrnik.knm.org.pl/~qrczak/irc/people.pl
+  version: 1.8
+- comments:
+    - check 2019-08-02
+  description: colourise nicks
+  filename: nickcolor_gay.pl
+  license: ISC
+  modified: 2015-11-16 19:36:52
+  name: nickcolor_gay
+  version: 0.1
+- authors: Jari Matilainen
+  commands: prompt
+  comments:
+    - check 2019-08-03
+  contact: vague!#irssi@freenode on irc
+  description: Intercept misprinted commands and offer to remove the first character before sending it on
+  filename: intercept.pl
+  license: Public Domain
+  modified: 2015-11-25 14:54:47
+  name: intercept
+  url: http://gplus.to/vague
+  version: 0.2
+- authors: cdidier
+  comments:
+    - check 2019-08-03
+  description: set (un)away if tmux session is attached/detached
+  filename: tmux_away.pl
+  license: GPL v2
+  modified: 2015-11-23 21:28:44
+  name: tmux_away
+  url: http://cybione.org
+  version: 2.1
+- authors: 'Juerd (first version: Timo Sirainen, additions by: Qrczak)'
+  comments:
+    - check 2019-08-03
+    - interaction with nickcolor_gay.pl
+  contact: 'tss@iki.fi, juerd@juerd.nl, qrczak@knm.org.pl'
+  description: 'When someone uses s/foo/bar/, this really modifies the text'
+  filename: typofix.pl
+  license: Same as Irssi
+  modified: 2015-11-16 19:36:52
+  modules: Algorithm::Diff
+  name: Typofix
+  url: http://juerd.nl/irssi/
+  version: 1.12

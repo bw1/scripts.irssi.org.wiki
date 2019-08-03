@@ -2,7 +2,7 @@
   * Scripts: 527
   * older as 2015 and not checket: 42
   * problem with travis: 14
-  * comments: 320
+  * comments: 328
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -71,6 +71,7 @@
   * **travisfail: LOAD**
   * **comments:**
     * spamcalc::SpamCalc <- no cpan ✔
+    * pull #649
 
 ### ixmmsa.pl
   * modified: 2006-10-27 00:00:00
@@ -112,6 +113,7 @@
   * **travisfail: LOAD**
   * **comments:**
     * interface to mldonkey broken
+    * issue #473
 
 ### irssiq.pl
   * modified: 2008-05-17 17:39:11
