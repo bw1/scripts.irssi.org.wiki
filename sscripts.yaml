@@ -155,6 +155,7 @@
   comments:
     - 2018-09-18
     - broken
+    - 'pull #659'
   contact: oddbjorn.kvalsund@hiof.no
   description: This script queries google.com and returns the results.
   filename: google.pl
@@ -529,6 +530,7 @@
   comments:
     - 2019-08-01
     - 'pull #658'
+    - 'pull #660'
   contact: 'phyber [at] #irssi'
   description: Hide the stupid quit/join on QuakeNet when a user registers with nickserv.
   filename: quakequit.pl
@@ -898,15 +900,6 @@
   name: per_window_prompt
   url: http://wouter.coekaerts.be/irssi/
   version: 1.1
-- authors: Geert Hauwaerts
-  contact: geert@hauwaerts.be
-  description: This script shows incoming notices into the active channel.
-  filename: active_notice.pl
-  license: GNU General Public License
-  modified: 2016-01-20 22:59:49
-  name: active_notice.pl
-  url: https://github.com/GeertHauwaerts/irssi-scripts/blob/master/src/active_notice.pl
-  version: 18.01.01
 - authors: Philipp Haegi
   commands: rotate_dict
   comments:
@@ -5131,22 +5124,6 @@
   modified: 2019-03-03 11:25:30
   name: dice_concise
   version: 0.1.6
-- authors: "Stefan 'tommie' Tomanek, bw1"
-  commands: chansearch
-  comments:
-    - web connect broken  2018-04-20
-    - 'pull #611'
-  contact: bw1@aol.at
-  description: searches for specific channels
-  filename: chansearch.pl
-  license: GPLv2
-  modified: 2019-03-12 17:15:57
-  modules: HTML::Entities LWP::UserAgent
-  name: ChanSearch
-  url: http://scripts.irssi.org/
-  version: 2.0
-  www:
-    - http://www.ludd.luth.se/irc/bin/csearch.cgi
 - authors: Tijmen "timing" Ruizendaal & Wilmer van der Gaast
   comments:
     - check 2019-03-13
@@ -5776,6 +5753,22 @@
   name: rainbow
   url: http://irssi.atn.pl/
   version: 1.6
+- authors: "Stefan 'tommie' Tomanek, bw1"
+  commands: chansearch
+  comments:
+    - web connect broken  2018-04-20
+    - 'pull #611'
+  contact: bw1@aol.at
+  description: searches for specific channels
+  filename: chansearch.pl
+  license: GPLv2
+  modified: 2019-07-31 11:09:49
+  modules: HTML::Entities LWP::UserAgent
+  name: ChanSearch
+  url: http://scripts.irssi.org/
+  version: 2.1
+  www:
+    - http://www.ludd.luth.se/irc/bin/csearch.cgi
 - authors: "Marcin 'Qrczak' Kowalczyk, Johan 'ion' Kiviniemi"
   commands: find flag mask trust user
   comments:
@@ -5797,6 +5790,17 @@
   modified: 2015-11-16 19:36:52
   name: nickcolor_gay
   version: 0.1
+- authors: Geert Hauwaerts
+  comments:
+    - check 2019-08-03
+  contact: geert@hauwaerts.be
+  description: This script shows incoming notices into the active channel.
+  filename: active_notice.pl
+  license: GNU General Public License
+  modified: 2016-01-20 22:59:49
+  name: active_notice.pl
+  url: https://github.com/GeertHauwaerts/irssi-scripts/blob/master/src/active_notice.pl
+  version: 18.01.01
 - authors: Jari Matilainen
   commands: prompt
   comments:
