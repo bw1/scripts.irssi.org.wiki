@@ -7,6 +7,8 @@ use YAML qw/LoadFile DumpFile/;
 use Time::Piece;
 binmode(STDOUT, ":utf8");
 
+$year=2016;
+
 open fa,"> :utf8","sscripts.md";
 
 my $dat=LoadFile("sscripts.yaml");
@@ -18,7 +20,7 @@ my $travis=0;
 my $com=0;
 foreach ( @{$dat} ) {
 	my $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
-	if ($t->year <2015 ) {
+	if ($t->year <$year ) {
 		my $check=0;
 		if (exists $_->{comments}) {
 			foreach (@{$_->{comments}}) {
@@ -40,7 +42,7 @@ foreach ( @{$dat} ) {
 	}
 }
 
-print fa "  * older as 2015 and not checket: ".$old."\n";
+print fa "  * older as $year and not checket: ".$old."\n";
 print fa "  * problem with travis: ".$travis."\n";
 print fa "  * comments: ".$com."\n";
 
@@ -64,7 +66,7 @@ print fa "## Liste\n";
 
 foreach ( @{$dat} ) {
 	my $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
-	if ($t->year >=2015 ) { last; }
+	if ($t->year >=$year ) { last; }
 
 	print fa "### $_->{filename}\n";
 	print fa "  * modified: $_->{modified}\n";

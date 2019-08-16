@@ -1,6 +1,6 @@
 ## Statistic
   * Scripts: 527
-  * older as 2015 and not checket: 42
+  * older as 2016 and not checket: 77
   * problem with travis: 14
   * comments: 329
 ## Liste
@@ -315,4 +315,228 @@
   * modified: 2014-11-10 12:02:36
   * description: Assign colors to tweet message components
   * version: 0.4
+
+### slack_emoji.pl
+  * modified: 2015-01-03 19:42:44
+  * description: This script converts Slack emoji to smileys.
+  * version: 0.03
+
+### quakequit.pl
+  * modified: 2015-01-09 16:05:06
+  * description: Hide the stupid quit/join on QuakeNet when a user registers with nickserv.
+  * version: 1.0
+  * **comments:**
+    * 2019-08-01
+    * pull #658
+    * pull #660
+
+### gsi.pl
+  * modified: 2015-01-18 02:15:41
+  * description: /gsi <phone nr> checks number via http://gulesider.no. Norwegian 8-digit numbers only. Nice if you have caller-ID and are as paranoid as me.
+  * version: 220904-04:30:00
+
+### hipchat_complete.pl
+  * modified: 2015-01-18 02:15:41
+  * description: Translate nicks to HipChat "mention names"
+  * version: 2.0
+
+### xmms.pl
+  * modified: 2015-01-18 02:15:41
+  * description: XMMS-InfoPipe front-end - allow /np [-help] [dest]
+  * version: 2.0
+
+### hlbot.pl
+  * modified: 2015-02-02 14:02:20
+  * description: Floods the channel about things that are hapening in your hl -server. Also enables you to send rcon commands to the server from channel.
+  * version: 1.0
+
+### ircgallery.pl
+  * modified: 2015-02-02 14:02:20
+  * description: Show IRC gallery (http://irc-galleria.net, finnish only) information on /WHOIS or /GALLERY
+  * version: 1.13
+  * **travisfail: LOAD**
+  * **comments:**
+    * can't create cache http://irc-galleria.net/list.php
+
+### xauth.pl
+  * modified: 2015-02-02 14:02:20
+  * description: Undernet X Service Authentication Program
+  * version: 1.02
+
+### kban-referrals.pl
+  * modified: 2015-02-07 16:26:24
+  * description: Script for kickbanning those who post referral links in a channel
+  * version: 1.03
+  * **comments:**
+    * 2019-07-27
+    * pull #655
+
+### email_msgs.pl
+  * modified: 2015-04-29 19:00:45
+  * description: Emails you messages sent/received while you're away or not. Works for both public mentions and private messages.When away, it is very useful in combination with screen_away. Based on email_privmsgs, with advanced features and options. Requires Email::Sender.
+  * version: 1.0
+  * **comments:**
+    * 2019-07-28
+    * pull #656
+
+### credstore.pl
+  * modified: 2015-06-12 21:40:32
+  * description: store fingerprints of know users so can verify
+  * version: 1.3
+  * **comments:**
+    * 2019-06-13
+    * no irc server provide event 275 276 671 for public
+    * freenode ?
+
+### xdcc.pl
+  * modified: 2015-06-12 22:16:41
+  * description: Run an XDCC file server from irssi.
+  * version: 1.0
+  * **comments:**
+    * 2019-07-28
+    * queue and -del 1 -> error
+
+### xmpp-notify.pl
+  * modified: 2015-06-30 12:00:46
+  * description: Sends out notifications via XMPP. Based on a script by Peter Krenesky.
+  * version: 1.0
+  * **comments:**
+    * 2019-07-28
+    * lib damage
+
+### bansearch.pl
+  * modified: 2015-09-11 05:01:40
+  * description: Searches for bans, quiets, and channel modes affecting a user
+  * version: 1.1
+  * **comments:**
+    * 2019-06-26
+    * https://bazaar.launchpad.net/~nhandler/+junk/irssi-scripts/files
+    * broken ?
+    * irssi #1061 closed
+    * pull #653
+
+### grepbans.pl
+  * modified: 2015-09-11 05:11:39
+  * description: Greps the ban list for the specified pattern
+  * version: 1.0
+  * **comments:**
+    * 2019-07-09
+    * ?
+
+### track.pl
+  * modified: 2015-09-19 02:21:41
+  * description: Keeps track of users by building a databaseof online, joining and nickchanges. Regex-cabablefor the most part, AKA import available. Search byident, nick or host
+  * version: 2.1
+
+### pangotext.pl
+  * modified: 2015-09-19 03:19:49
+  * description: Render text with various color modifications using HTML tag syntax.
+  * version: 1.1
+
+### clearable.pl
+  * modified: 2015-11-16 19:32:11
+  * description: make some command output clearable
+  * version: 0.1
+
+### complete_at.pl
+  * modified: 2015-11-16 19:32:11
+  * description: Complete nicks after @ (twitter-style)
+  * version: 0.2
+
+### hideshow.pl
+  * modified: 2015-11-16 19:32:11
+  * description: Removes and re-adds lines to the Irssi buffer view.
+  * version: 0.4.4
+
+### sbclearmatch.pl
+  * modified: 2015-11-16 19:32:11
+  * description: clear matching lines in scrollback
+  * version: 0.2
+
+### cmpchans.pl
+  * modified: 2015-11-16 19:36:52
+  * description: Compare nicks in two channels
+  * version: 0.5
+
+### ircuwhois.pl
+  * modified: 2015-11-16 19:36:52
+  * description: show the accountname (330) and real host on ircu
+  * version: 1.2
+
+### messages_bottom.pl
+  * modified: 2015-11-16 19:36:52
+  * description: makes all window text start at the bottom of windows
+  * version: 1.0
+
+### mouse-awl.pl
+  * modified: 2015-11-16 19:36:52
+  * description: control irssi using mouse clicks and gestures
+  * version: 1.0.0-awl
+
+### mouse_soliton.pl
+  * modified: 2015-11-16 19:36:52
+  * description: experimental perl version of the irssi mouse patch
+  * version: 0.0.0
+  * **comments:**
+    * name trigger?
+
+### dccrelay.pl
+  * modified: 2015-11-23 21:36:07
+  * description: Relays DCC messages. Originally written by greeny & mute for NoNameScript.
+  * version: 0.1
+
+### execcmd.pl
+  * modified: 2015-11-23 21:39:34
+  * description: Permit to use /EXEC with arbitrary irssi commands.
+  * version: 0.1
+
+### notifyquit.pl
+  * modified: 2015-11-25 11:42:09
+  * description: Notify if user has left the channel
+  * version: 0.3
+
+### tabcompletenick.pl
+  * modified: 2015-11-25 11:47:05
+  * description: tabcomplete, on an empty input buffer, over /set completion_keep_publics nicks in channel, parts for any reason(kick, part, quit) are removed from the tabcomplete list
+  * version: 1.1
+  * **comments:**
+    * 2019-02-10
+    * Undefined subroutine &Irssi::gui_input_set
+
+### linebuffer.pl
+  * modified: 2015-12-03 21:04:35
+  * description: dump the linebuffer content
+  * version: 0.3
+
+### cap_sasl.pl
+  * modified: 2015-12-04 19:11:05
+  * description: Implements SASL authentication and enables CAP "multi-prefix"
+  * version: 1.11
+  * **travisfail: LOAD**
+  * **comments:**
+    * bulit-in SASL
+
+### history_search.pl
+  * modified: 2015-12-09 23:35:34
+  * description: Search within your typed history as you type (like ctrl-R in bash)
+  * version: 2.1
+  * **comments:**
+    * 2019-02-10
+    * Undefined subroutine &Irssi::gui_input_set
+
+### ido_switcher.pl
+  * modified: 2015-12-09 23:35:34
+  * description: Select window[-items] using an ido-mode like search interface
+  * version: 2.4
+  * **comments:**
+    * 2019-02-10
+    * Undefined subroutine &Irssi::gui_input_set
+
+### per_window_prompt.pl
+  * modified: 2015-12-09 23:35:34
+  * description: Keeps a prompt per window
+  * version: 1.1
+  * **comments:**
+    * 2019-02-10
+    * Undefined subroutine &Irssi::gui_input_set
 
