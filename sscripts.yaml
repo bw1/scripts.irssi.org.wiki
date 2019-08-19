@@ -98,20 +98,6 @@
   name: modelist
   url: http://derwan.irssi.pl
   version: 0.7.2
-- authors: Pieter-Bas IJdens
-  comments:
-    - 'spamcalc::SpamCalc <- no cpan ✔'
-    - 'pull #649'
-  contact: irssi-scripts@nospam.mi4.org.uk
-  description: Checks for DNS Spam on JOIN
-  filename: dnsspam.pl
-  license: GPLv2 or later
-  modified: 2005-03-10 00:00:00
-  modules: spamcalc::SpamCalc
-  name: dnsspam
-  travisfail: LOAD
-  url: http://pieter-bas.ijdens.com/irssi/
-  version: 1.0.0
 - authors: Kristof Korwisi
   comments:
     - "Can't locate Xmms.pm <- xmms <- x ubuntu ✔"
@@ -309,15 +295,6 @@
   name: BitlBee_nick_change
   url: http://the-timing.nl/stuff/irssi-bitlbee
   version: 1.3
-- authors: ResDev (Ben Reser)
-  contact: ben@reser.org
-  description: Formats msgs and notices when the identify-msg and/or identify-ctcp capability is available.
-  filename: format_identify.pl
-  license: GPL2
-  modified: 2014-04-09 00:18:24
-  name: format_identify
-  url: http://ben.reser.org/irssi/
-  version: 1.5-dev-coekie
 - authors: Örjan Persson
   commands: spotify
   contact: o@42mm.org
@@ -598,18 +575,6 @@
   modified: 2015-02-02 14:02:20
   name: xauth
   version: 1.02
-- authors: Linostar
-  commands: kbanref
-  comments:
-    - 2019-07-27
-    - 'pull #655'
-  contact: linostar@sdf.org
-  description: Script for kickbanning those who post referral links in a channel
-  filename: kban-referrals.pl
-  license: New BSD
-  modified: 2015-02-07 16:26:24
-  name: KickBan Referrals Script
-  version: 1.03
 - authors: 'Igor Duarte Cardoso, Adam James'
   comments:
     - 2019-07-28
@@ -696,6 +661,9 @@
   version: 1.0
 - authors: Ziddy
   commands: gather import track
+  comments:
+    - 2019-08-17
+    - 'pull #661'
   contact: DALnet
   description: 'Keeps track of users by building a databaseof online, joining and nickchanges. Regex-cabablefor the most part, AKA import available. Search byident, nick or host'
   filename: track.pl
@@ -706,6 +674,9 @@
   version: 2.1
 - authors: fprintf
   commands: pango
+  comments:
+    - 2019-08-18
+    - 'pull #662'
   contact: fprintf@github.com
   description: Render text with various color modifications using HTML tag syntax.
   filename: pangotext.pl
@@ -768,37 +739,6 @@
   name: ircuwhois
   url: http://www.hurzelgnom.homepage.t-online.de/irssi/scripts/quakenet.pl
   version: 1.2
-- authors: Wouter Coekaerts
-  contact: coekie@irssi.org
-  description: makes all window text start at the bottom of windows
-  filename: messages_bottom.pl
-  license: send-me-beer-or-i'll-sue-you-if-you-use-it license
-  modified: 2015-11-16 19:36:52
-  name: messages_bottom
-  url: http://bugs.irssi.org/index.php?do=details&id=290
-  version: 1.0
-- authors: Wouter Coekaerts
-  commands: mouse
-  contact: wouter@coekaerts.be
-  description: control irssi using mouse clicks and gestures
-  filename: mouse-awl.pl
-  license: GPLv2 or later
-  modified: 2015-11-16 19:36:52
-  name: mouse
-  url: http://wouter.coekaerts.be/irssi/
-  version: 1.0.0-awl
-- authors: Wouter Coekaerts
-  commands: mouse_xterm
-  comments:
-    - name trigger?
-  contact: wouter@coekaerts.be
-  description: experimental perl version of the irssi mouse patch
-  filename: mouse_soliton.pl
-  license: GPLv2
-  modified: 2015-11-16 19:36:52
-  name: trigger
-  url: http://wouter.coekaerts.be/irssi/
-  version: 0.0.0
 - authors: Nei
   commands: dccrel
   contact: Nei @ anti@conference.jabber.teamidiot.de
@@ -830,7 +770,6 @@
 - authors: vague
   comments:
     - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
   contact: vague!#irssi@freenode on irc
   description: 'tabcomplete, on an empty input buffer, over /set completion_keep_publics nicks in channel, parts for any reason(kick, part, quit) are removed from the tabcomplete list'
   filename: tabcompletenick.pl
@@ -863,35 +802,8 @@
   url: http://ircv3.atheme.org/extensions/sasl-3.1
   version: 1.11
 - authors: Wouter Coekaerts
-  commands: history_search
   comments:
     - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
-  contact: coekie@irssi.org
-  description: Search within your typed history as you type (like ctrl-R in bash)
-  filename: history_search.pl
-  license: GPLv2 or later
-  modified: 2015-12-09 23:35:34
-  name: history_search
-  url: http://wouter.coekaerts.be/irssi/
-  version: 2.1
-- authors: 'Tom Feist, Wouter Coekaerts'
-  commands: ido_switch_start
-  comments:
-    - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
-  contact: 'shabble+irssi@metavore.org, shabble@#irssi/freenode'
-  description: 'Select window[-items] using an ido-mode like search interface'
-  filename: ido_switcher.pl
-  license: GPLv2 or later
-  modified: 2015-12-09 23:35:34
-  name: ido_switcher
-  url: http://github.com/shabble/irssi-scripts/tree/master/ido-mode/
-  version: 2.4
-- authors: Wouter Coekaerts
-  comments:
-    - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
   contact: coekie@irssi.org
   description: Keeps a prompt per window
   filename: per_window_prompt.pl
@@ -916,6 +828,9 @@
   url: http://www.mimir.ch/ph/
   version: 1.01
 - authors: FoxMaSk
+  comments:
+    - 2019-08-18
+    - config in script
   contact: 'foxmask@phpfr.org '
   description: manage tips ; url ; help in a doc file in the keyword=definition form
   filename: doc.pl
@@ -927,7 +842,6 @@
 - authors: Juerd
   comments:
     - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
   contact: '#####@juerd.nl'
   description: "Change 'nick: ' prefix if the nick is changed while you're still editing."
   filename: autonickprefix.pl
@@ -935,15 +849,6 @@
   modified: 2016-02-06 01:40:08
   name: autonickprefix
   version: 1.00
-- authors: Michael Hansen
-  contact: 'mh on IRCnet #help'
-  description: fill windows so scrolling starts bottom-up instead of top-down (screenshots linked in source)
-  filename: mh_windowfill.pl
-  license: BSD
-  modified: 2016-02-07 18:30:57
-  name: mh_windowfill
-  url: http://scripts.irssi.org / https://github.com/mh-source/irssi-scripts
-  version: 1.07
 - authors: Michael Hansen
   contact: 'mh on IRCnet #help'
   description: show in channels when users go away/back or oper/deoper
@@ -1085,7 +990,6 @@
   commands: key_insert_before_space
   comments:
     - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
   contact: Nei @ anti@conference.jabber.teamidiot.de
   description: Rebind certain keys so that they are inserted before the space
   filename: beforespace.pl
@@ -1196,7 +1100,6 @@
   commands: spellcheck
   comments:
     - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
   contact: 'irssi@isaacgood.com, shabble+irssi@metavore.org'
   description: ASpell spellchecking system for Irssi
   filename: aspell.pl
@@ -1880,7 +1783,6 @@
   url: http://scripts.irssi.org / https://github.com/mh-source/irssi-scripts
   version: 1.08
 - authors: vague
-  commands: notes
   contact: vague!#irssi@freenode
   description: Keeps notes on users and displayes the note in /whois output if the host/nick matches
   filename: notes.pl
@@ -1888,6 +1790,7 @@
   modified: 2017-04-24 22:54:06
   modules: DBI DBM::Deep List::MoreUtils autovivification
   name: notes
+  travisfail: LOAD
   version: 1.0
 - authors: Michael Hansen
   contact: 'mh on IRCnet #help'
@@ -1901,7 +1804,6 @@
 - authors: cxreg
   comments:
     - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
   contact: cxreg@pobox.com
   description: Switch to the window with the given name or item
   filename: go2.pl
@@ -4254,7 +4156,6 @@
   commands: autocleared cleared
   comments:
     - 2019-02-10
-    - Undefined subroutine &Irssi::gui_input_set
     - '@tslocum'
     - 'pull #584'
   contact: tslocum@gmail.com
@@ -5720,6 +5621,18 @@
   name: send_scroll
   url: http://anti.teamidiot.de/
   version: 0.1
+- authors: Linostar
+  commands: kbanref
+  comments:
+    - 2019-07-27
+    - 'pull #655'
+  contact: linostar@sdf.org
+  description: Script for kickbanning those who post referral links in a channel
+  filename: kban-referrals.pl
+  license: New BSD
+  modified: 2019-07-27 18:25:35
+  name: KickBan Referrals Script
+  version: 1.04
 - authors: mniip
   commands: isbanned islisted ismuted isreset
   comments:
@@ -5837,3 +5750,89 @@
   name: theme
   url: https://scripts.irssi.org/
   version: 0.03
+- authors: ResDev (Ben Reser)
+  comments:
+    - check 2019-08-16
+  contact: ben@reser.org
+  description: Formats msgs and notices when the identify-msg and/or identify-ctcp capability is available.
+  filename: format_identify.pl
+  license: GPL2
+  modified: 2014-04-09 00:18:24
+  name: format_identify
+  url: http://ben.reser.org/irssi/
+  version: 1.5-dev-coekie
+- authors: Wouter Coekaerts
+  comments:
+    - check 2019-08-18
+  contact: coekie@irssi.org
+  description: makes all window text start at the bottom of windows
+  filename: messages_bottom.pl
+  license: send-me-beer-or-i'll-sue-you-if-you-use-it license
+  modified: 2015-11-16 19:36:52
+  name: messages_bottom
+  url: http://bugs.irssi.org/index.php?do=details&id=290
+  version: 1.0
+- authors: Wouter Coekaerts
+  commands: history_search
+  comments:
+    - check 2019-08-19
+  contact: coekie@irssi.org
+  description: Search within your typed history as you type (like ctrl-R in bash)
+  filename: history_search.pl
+  license: GPLv2 or later
+  modified: 2015-12-09 23:35:34
+  name: history_search
+  url: http://wouter.coekaerts.be/irssi/
+  version: 2.1
+- authors: 'Tom Feist, Wouter Coekaerts'
+  commands: ido_switch_start
+  comments:
+    - check 2019-08-19
+  contact: 'shabble+irssi@metavore.org, shabble@#irssi/freenode'
+  description: 'Select window[-items] using an ido-mode like search interface'
+  filename: ido_switcher.pl
+  license: GPLv2 or later
+  modified: 2015-12-09 23:35:34
+  name: ido_switcher
+  url: http://github.com/shabble/irssi-scripts/tree/master/ido-mode/
+  version: 2.4
+- authors: Michael Hansen
+  comments:
+    - check 2019-08-19
+  contact: 'mh on IRCnet #help'
+  description: fill windows so scrolling starts bottom-up instead of top-down (screenshots linked in source)
+  filename: mh_windowfill.pl
+  license: BSD
+  modified: 2016-02-07 18:30:57
+  name: mh_windowfill
+  url: http://scripts.irssi.org / https://github.com/mh-source/irssi-scripts
+  version: 1.07
+- authors: Wouter Coekaerts
+  commands: mouse
+  comments:
+    - 2019-08-19
+    - require awl
+    - see also 'mouse.pl'
+    - see also 'mouse_soliton.pl'
+    - check 2019-08-19
+  contact: wouter@coekaerts.be
+  description: control irssi using mouse clicks and gestures
+  filename: mouse-awl.pl
+  license: GPLv2 or later
+  modified: 2015-11-16 19:36:52
+  name: mouse
+  url: http://wouter.coekaerts.be/irssi/
+  version: 1.0.0-awl
+- authors: Wouter Coekaerts
+  commands: mouse_xterm
+  comments:
+    - name trigger?
+    - 'pull #663'
+  contact: wouter@coekaerts.be
+  description: experimental perl version of the irssi mouse patch
+  filename: mouse_soliton.pl
+  license: GPLv2
+  modified: 2019-08-19 17:30:11
+  name: mouse_soliton
+  url: http://wouter.coekaerts.be/irssi/
+  version: 0.0.1

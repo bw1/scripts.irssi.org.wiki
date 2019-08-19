@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 527
-  * older as 2016 and not checket: 77
+  * Scripts: 526
+  * older as 2016 and not checket: 69
   * problem with travis: 14
-  * comments: 329
+  * comments: 335
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -63,15 +63,6 @@
   * version: 0.7.2
   * **comments:**
     * ? 2018-09-02
-
-### dnsspam.pl
-  * modified: 2005-03-10 00:00:00
-  * description: Checks for DNS Spam on JOIN
-  * version: 1.0.0
-  * **travisfail: LOAD**
-  * **comments:**
-    * spamcalc::SpamCalc <- no cpan ✔
-    * pull #649
 
 ### ixmmsa.pl
   * modified: 2006-10-27 00:00:00
@@ -195,11 +186,6 @@
   * modified: 2010-07-28 00:00:00
   * description: Shows an IM nickchange in an Irssi way. (in a query and in the bitlbee channel). (For bitlbee 3.0+)
   * version: 1.3
-
-### format_identify.pl
-  * modified: 2014-04-09 00:18:24
-  * description: Formats msgs and notices when the identify-msg and/or identify-ctcp capability is available.
-  * version: 1.5-dev-coekie
 
 ### spotify.pl
   * modified: 2014-10-13 15:24:27
@@ -363,14 +349,6 @@
   * description: Undernet X Service Authentication Program
   * version: 1.02
 
-### kban-referrals.pl
-  * modified: 2015-02-07 16:26:24
-  * description: Script for kickbanning those who post referral links in a channel
-  * version: 1.03
-  * **comments:**
-    * 2019-07-27
-    * pull #655
-
 ### email_msgs.pl
   * modified: 2015-04-29 19:00:45
   * description: Emails you messages sent/received while you're away or not. Works for both public mentions and private messages.When away, it is very useful in combination with screen_away. Based on email_privmsgs, with advanced features and options. Requires Email::Sender.
@@ -427,11 +405,17 @@
   * modified: 2015-09-19 02:21:41
   * description: Keeps track of users by building a databaseof online, joining and nickchanges. Regex-cabablefor the most part, AKA import available. Search byident, nick or host
   * version: 2.1
+  * **comments:**
+    * 2019-08-17
+    * pull #661
 
 ### pangotext.pl
   * modified: 2015-09-19 03:19:49
   * description: Render text with various color modifications using HTML tag syntax.
   * version: 1.1
+  * **comments:**
+    * 2019-08-18
+    * pull #662
 
 ### clearable.pl
   * modified: 2015-11-16 19:32:11
@@ -463,23 +447,6 @@
   * description: show the accountname (330) and real host on ircu
   * version: 1.2
 
-### messages_bottom.pl
-  * modified: 2015-11-16 19:36:52
-  * description: makes all window text start at the bottom of windows
-  * version: 1.0
-
-### mouse-awl.pl
-  * modified: 2015-11-16 19:36:52
-  * description: control irssi using mouse clicks and gestures
-  * version: 1.0.0-awl
-
-### mouse_soliton.pl
-  * modified: 2015-11-16 19:36:52
-  * description: experimental perl version of the irssi mouse patch
-  * version: 0.0.0
-  * **comments:**
-    * name trigger?
-
 ### dccrelay.pl
   * modified: 2015-11-23 21:36:07
   * description: Relays DCC messages. Originally written by greeny & mute for NoNameScript.
@@ -501,7 +468,6 @@
   * version: 1.1
   * **comments:**
     * 2019-02-10
-    * Undefined subroutine &Irssi::gui_input_set
 
 ### linebuffer.pl
   * modified: 2015-12-03 21:04:35
@@ -516,27 +482,10 @@
   * **comments:**
     * bulit-in SASL
 
-### history_search.pl
-  * modified: 2015-12-09 23:35:34
-  * description: Search within your typed history as you type (like ctrl-R in bash)
-  * version: 2.1
-  * **comments:**
-    * 2019-02-10
-    * Undefined subroutine &Irssi::gui_input_set
-
-### ido_switcher.pl
-  * modified: 2015-12-09 23:35:34
-  * description: Select window[-items] using an ido-mode like search interface
-  * version: 2.4
-  * **comments:**
-    * 2019-02-10
-    * Undefined subroutine &Irssi::gui_input_set
-
 ### per_window_prompt.pl
   * modified: 2015-12-09 23:35:34
   * description: Keeps a prompt per window
   * version: 1.1
   * **comments:**
     * 2019-02-10
-    * Undefined subroutine &Irssi::gui_input_set
 
