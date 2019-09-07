@@ -136,22 +136,19 @@
   modified: 2008-05-17 17:39:09
   name: accountname
   version: 1.0
-- authors: Oddbjørn Kvalsund
-  commands: google
+- authors: Petr Baudis
+  commands: operit
   comments:
-    - 2018-09-18
-    - broken
-    - 'pull #659'
-  contact: oddbjorn.kvalsund@hiof.no
-  description: This script queries google.com and returns the results.
-  filename: google.pl
-  license: Public Domain
+    - 2019-01-06
+    - row 198 nick*
+  contact: pasky@ucw.cz
+  description: Perform certain action (invite/op/...) on request authenticated by the IRC operator status.
+  filename: operit.pl
+  license: BSD
   modified: 2008-05-17 17:39:09
-  modules: LWP::UserAgent
-  name: Google
-  version: 1.00
-  www:
-    - http://www.google.com/search?hl=en&q=test
+  name: operit
+  url: http://pasky.ji.cz/~pasky/dev/irssi/
+  version: 1.14
 - authors: Stefan 'tommie' Tomanek
   comments:
     - interface to mldonkey broken
@@ -198,19 +195,6 @@
     - http://www.tvmovie.de/tv-programm/jetzt.html?nocache=true
     - http://www.tvmovie.de/tv-programm/gleich.html?nocache=true
     - http://www.tvmovie.de/tv-programm/2015.html
-- authors: Petr Baudis
-  commands: operit
-  comments:
-    - 2019-01-06
-    - row 198 nick*
-  contact: pasky@ucw.cz
-  description: Perform certain action (invite/op/...) on request authenticated by the IRC operator status.
-  filename: operit.pl
-  license: BSD
-  modified: 2008-05-17 17:39:09
-  name: operit
-  url: http://pasky.ji.cz/~pasky/dev/irssi/
-  version: 1.14
 - authors: Stefan 'tommie' Tomanek
   commands: poison
   comments:
@@ -503,17 +487,6 @@
   modified: 2015-01-03 19:42:44
   name: slack_emoji
   version: 0.03
-- authors: David O'Rourke
-  comments:
-    - 2019-08-01
-    - 'pull #658'
-    - 'pull #660'
-  contact: 'phyber [at] #irssi'
-  description: Hide the stupid quit/join on QuakeNet when a user registers with nickserv.
-  filename: quakequit.pl
-  modified: 2015-01-09 16:05:06
-  name: quakequit
-  version: 1.0
 - authors: mistr
   commands: gsi
   contact: mistr@sensewave.com
@@ -575,19 +548,6 @@
   modified: 2015-02-02 14:02:20
   name: xauth
   version: 1.02
-- authors: 'Igor Duarte Cardoso, Adam James'
-  comments:
-    - 2019-07-28
-    - 'pull #656'
-  contact: 'igordcard@gmail.com, atj@pulsewidth.org.uk'
-  description: "Emails you messages sent/received while you're away or not. Works for both public mentions and private messages.When away, it is very useful in combination with screen_away. Based on email_privmsgs, with advanced features and options. Requires Email::Sender."
-  filename: email_msgs.pl
-  license: MIT
-  modified: 2015-04-29 19:00:45
-  modules: Email::Sender::Simple Email::Simple Email::Simple::Creator
-  name: email_msgs
-  url: http://www.igordcard.com
-  version: 1.0
 - authors: Benedetto
   commands: credstore
   comments:
@@ -628,25 +588,6 @@
   name: XMPP-notify
   url: http://github.com/dm8tbr/irssi-xmpp-notify/
   version: 1.0
-- authors:
-    - Nathan Handler
-    - Joseph Price
-  commands: bansearch
-  comments:
-    - 2019-06-26
-    - https://bazaar.launchpad.net/~nhandler/+junk/irssi-scripts/files
-    - broken ?
-    - 'irssi #1061 closed'
-    - 'pull #653'
-  contact:
-    - nathan.handler@gmail.com
-    - pricechild@ubuntu.com
-  description: 'Searches for bans, quiets, and channel modes affecting a user'
-  filename: bansearch.pl
-  license: GPLv3+
-  modified: 2015-09-11 05:01:40
-  name: bansearch
-  version: 1.1
 - authors: Nathan Handler
   commands: grepbans
   comments:
@@ -702,15 +643,6 @@
   name: complete_at
   url: http://anti.teamidiot.de/
   version: 0.2
-- authors: Nei
-  contact: Nei @ anti@conference.jabber.teamidiot.de
-  description: Removes and re-adds lines to the Irssi buffer view.
-  filename: hideshow.pl
-  license: GNU GPLv2 or later
-  modified: 2015-11-16 19:32:11
-  name: hideshow
-  url: http://anti.teamidiot.de/
-  version: 0.4.4
 - authors: Nei
   contact: Nei @ anti@conference.jabber.teamidiot.de
   description: clear matching lines in scrollback
@@ -1068,15 +1000,6 @@
   name: buffer
   url: http://reirssi.wordpress.com
   version: 1.1
-- authors: Nei
-  contact: Nei @ anti@conference.jabber.teamidiot.de
-  description: Some workarounds to improve irssi experience on the Slack IRC gateway
-  filename: fix_slackirc.pl
-  license: ISC
-  modified: 2016-08-16 22:01:01
-  name: fix_slackirc
-  url: http://anti.teamidiot.de/
-  version: 0.3
 - authors: dwfreed
   contact: dwfreed@mtu.edu
   description: 'Prints caps; derived from cap_sasl.pl by Michael Tharp (gxti), Jilles Tjoelker (jilles), and Mantas Mikulėnas (grawity)'
@@ -1782,16 +1705,6 @@
   name: mh_hold_mode
   url: http://scripts.irssi.org / https://github.com/mh-source/irssi-scripts
   version: 1.08
-- authors: vague
-  contact: vague!#irssi@freenode
-  description: Keeps notes on users and displayes the note in /whois output if the host/nick matches
-  filename: notes.pl
-  license: GPL2
-  modified: 2017-04-24 22:54:06
-  modules: DBI DBM::Deep List::MoreUtils autovivification
-  name: notes
-  travisfail: LOAD
-  version: 1.0
 - authors: Michael Hansen
   contact: 'mh on IRCnet #help'
   description: provides a statusbar item showing if your server is in splitmode and /splitmode to show details
@@ -5633,6 +5546,19 @@
   modified: 2019-07-27 18:25:35
   name: KickBan Referrals Script
   version: 1.04
+- authors: 'Igor Duarte Cardoso, Adam James'
+  comments:
+    - 2019-07-28
+    - 'pull #656'
+  contact: 'igordcard@gmail.com, atj@pulsewidth.org.uk'
+  description: "Emails you messages sent/received while you're away or not. Works for both public mentions and private messages.When away, it is very useful in combination with screen_away. Based on email_privmsgs, with advanced features and options. Requires Email::Sender."
+  filename: email_msgs.pl
+  license: MIT
+  modified: 2019-07-28 13:38:54
+  modules: Email::Sender::Simple Email::Simple Email::Simple::Creator
+  name: email_msgs
+  url: http://www.igordcard.com
+  version: 1.1
 - authors: mniip
   commands: isbanned islisted ismuted isreset
   comments:
@@ -5740,6 +5666,22 @@
   url: http://juerd.nl/irssi/
   version: 1.12
 - authors: bw1
+  commands: google
+  comments:
+    - 2018-09-18
+    - broken
+    - 'pull #659'
+  contact: bw1@aol.at
+  description: This script queries google.com with googler and returns the results.
+  filename: google.pl
+  license: Public Domain
+  modified: 2019-08-04 19:27:07
+  name: google
+  url: https://scripts.irssi.org/
+  version: 2.00
+  www:
+    - http://www.google.com/search?hl=en&q=test
+- authors: bw1
   commands: theme
   contact: bw1@aol.at
   description: 'activate, show or get theme'
@@ -5823,6 +5765,21 @@
   name: mouse
   url: http://wouter.coekaerts.be/irssi/
   version: 1.0.0-awl
+- authors: 'Nathan Handler, Joseph Price'
+  commands: bansearch
+  comments:
+    - 2019-06-26
+    - https://bazaar.launchpad.net/~nhandler/+junk/irssi-scripts/files
+    - broken ?
+    - 'irssi #1061 closed'
+    - 'pull #653'
+  contact: 'nathan.handler@gmail.com, pricechild@ubuntu.com'
+  description: 'Searches for bans, quiets, and channel modes affecting a user'
+  filename: bansearch.pl
+  license: GPLv3+
+  modified: 2019-08-19 15:25:57
+  name: bansearch
+  version: 1.2
 - authors: Wouter Coekaerts
   commands: mouse_xterm
   comments:
@@ -5836,3 +5793,41 @@
   name: mouse_soliton
   url: http://wouter.coekaerts.be/irssi/
   version: 0.0.1
+- authors: vague
+  comments:
+    - check 2019-08-23
+  contact: vague!#irssi@freenode
+  description: Keeps notes on users and displayes the note in /whois output if the host/nick matches
+  filename: notes.pl
+  license: GPL2
+  modified: 2017-04-24 22:54:06
+  modules: DBI DBM::Deep List::MoreUtils autovivification
+  name: notes
+  travisfail: LOAD
+  version: 1.0
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Removes and re-adds lines to the Irssi buffer view.
+  filename: hideshow.pl
+  license: GNU GPLv2 or later
+  modified: 2019-08-23 22:35:23
+  name: hideshow
+  url: http://anti.teamidiot.de/
+  version: 0.4.5
+- authors: David O'Rourke
+  comments:
+    - 2019-08-01
+    - 'pull #658'
+    - 'pull #660'
+    - close by nei
+    - /connect QuakeNet
+    - /nick Nick
+    - '/join #channel'
+    - /umode +x
+    - check 2019-08-27
+  contact: 'phyber [at] #irssi'
+  description: Hide the stupid quit/join on QuakeNet when a user registers with nickserv.
+  filename: quakequit.pl
+  modified: 2015-01-09 16:05:06
+  name: quakequit
+  version: 1.0

@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 526
-  * older as 2016 and not checket: 69
+  * Scripts: 525
+  * older as 2016 and not checket: 64
   * problem with travis: 14
-  * comments: 335
+  * comments: 336
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -89,14 +89,13 @@
   * **comments:**
     * ? 2018-12-26
 
-### google.pl
+### operit.pl
   * modified: 2008-05-17 17:39:09
-  * description: This script queries google.com and returns the results.
-  * version: 1.00
+  * description: Perform certain action (invite/op/...) on request authenticated by the IRC operator status.
+  * version: 1.14
   * **comments:**
-    * 2018-09-18
-    * broken
-    * pull #659
+    * 2019-01-06
+    * row 198 nick*
 
 ### idonkey.pl
   * modified: 2008-05-17 17:39:11
@@ -122,14 +121,6 @@
   * version: 20050226
   * **comments:**
     * the site make other things 2018-04-21
-
-### operit.pl
-  * modified: 2008-05-17 17:39:09
-  * description: Perform certain action (invite/op/...) on request authenticated by the IRC operator status.
-  * version: 1.14
-  * **comments:**
-    * 2019-01-06
-    * row 198 nick*
 
 ### poison.pl
   * modified: 2008-05-17 17:39:09
@@ -307,15 +298,6 @@
   * description: This script converts Slack emoji to smileys.
   * version: 0.03
 
-### quakequit.pl
-  * modified: 2015-01-09 16:05:06
-  * description: Hide the stupid quit/join on QuakeNet when a user registers with nickserv.
-  * version: 1.0
-  * **comments:**
-    * 2019-08-01
-    * pull #658
-    * pull #660
-
 ### gsi.pl
   * modified: 2015-01-18 02:15:41
   * description: /gsi <phone nr> checks number via http://gulesider.no. Norwegian 8-digit numbers only. Nice if you have caller-ID and are as paranoid as me.
@@ -349,14 +331,6 @@
   * description: Undernet X Service Authentication Program
   * version: 1.02
 
-### email_msgs.pl
-  * modified: 2015-04-29 19:00:45
-  * description: Emails you messages sent/received while you're away or not. Works for both public mentions and private messages.When away, it is very useful in combination with screen_away. Based on email_privmsgs, with advanced features and options. Requires Email::Sender.
-  * version: 1.0
-  * **comments:**
-    * 2019-07-28
-    * pull #656
-
 ### credstore.pl
   * modified: 2015-06-12 21:40:32
   * description: store fingerprints of know users so can verify
@@ -381,17 +355,6 @@
   * **comments:**
     * 2019-07-28
     * lib damage
-
-### bansearch.pl
-  * modified: 2015-09-11 05:01:40
-  * description: Searches for bans, quiets, and channel modes affecting a user
-  * version: 1.1
-  * **comments:**
-    * 2019-06-26
-    * https://bazaar.launchpad.net/~nhandler/+junk/irssi-scripts/files
-    * broken ?
-    * irssi #1061 closed
-    * pull #653
 
 ### grepbans.pl
   * modified: 2015-09-11 05:11:39
@@ -426,11 +389,6 @@
   * modified: 2015-11-16 19:32:11
   * description: Complete nicks after @ (twitter-style)
   * version: 0.2
-
-### hideshow.pl
-  * modified: 2015-11-16 19:32:11
-  * description: Removes and re-adds lines to the Irssi buffer view.
-  * version: 0.4.4
 
 ### sbclearmatch.pl
   * modified: 2015-11-16 19:32:11
