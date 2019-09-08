@@ -462,6 +462,7 @@
   commands: xqf
   comments:
     - https://github.com/XQF/xqf
+    - 'XQF is a server browser and launcher for games using id Tech engines, Unreal engines and many o.'
   contact: mizerou@telus.net
   description: automatically sends xqf data to irssi and optionally licq
   filename: xqf.pl
