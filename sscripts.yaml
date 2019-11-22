@@ -540,15 +540,6 @@
   travisfail: LOAD
   url: http://irssi.org/
   version: 1.13
-- authors: Toshio R. Spoor
-  commands: auth xhelp xrehash
-  contact: t.spoor@gmail.com
-  description: Undernet X Service Authentication Program
-  filename: xauth.pl
-  license: GNU GPLv2 or later
-  modified: 2015-02-02 14:02:20
-  name: xauth
-  version: 1.02
 - authors: Benedetto
   commands: credstore
   comments:
@@ -601,31 +592,6 @@
   modified: 2015-09-11 05:11:39
   name: grepbans
   version: 1.0
-- authors: Ziddy
-  commands: gather import track
-  comments:
-    - 2019-08-17
-    - 'pull #661'
-  contact: DALnet
-  description: 'Keeps track of users by building a databaseof online, joining and nickchanges. Regex-cabablefor the most part, AKA import available. Search byident, nick or host'
-  filename: track.pl
-  license: Public Domain
-  modified: 2015-09-19 02:21:41
-  name: track.pl
-  url: none
-  version: 2.1
-- authors: fprintf
-  commands: pango
-  comments:
-    - 2019-08-18
-    - 'pull #662'
-  contact: fprintf@github.com
-  description: Render text with various color modifications using HTML tag syntax.
-  filename: pangotext.pl
-  license: GNU GPLv2 or later
-  modified: 2015-09-19 03:19:49
-  name: pangotext
-  version: 1.1
 - commands: clearable
   contact: Nei @ anti@conference.jabber.teamidiot.de
   description: make some command output clearable
@@ -653,16 +619,6 @@
   name: sbclearmatch
   url: http://anti.teamidiot.de/
   version: 0.2
-- authors: 'Jari Matilainen, init[1]@irc.freenode.net'
-  commands: cmp
-  contact: vague@vague.se
-  description: Compare nicks in two channels
-  filename: cmpchans.pl
-  license: Public Domain
-  modified: 2015-11-16 19:36:52
-  name: cmpchans
-  url: http://vague.se
-  version: 0.5
 - authors: Valentin Batz
   contact: vb\@g-23.org
   description: show the accountname (330) and real host on ircu
@@ -836,15 +792,6 @@
   name: munge_own_nickname_to_username.pl
   url: http://scripts.irssi.org & https://github.com/avar/dotfiles/blob/master/.irssi/scripts/munge_own_nickname_to_username.pl
   version: 1.1
-- authors: Liam Hopkins
-  commands: betterlist
-  contact: we.hopkins@gmail.com
-  description: '/list <perl-regexp>'
-  filename: betterlist.pl
-  license: GPL
-  modified: 2016-03-19 19:58:23
-  name: betterlist
-  version: 2.1
 - authors: BCOW
   contact: anttip@n0-life.com
   description: Sets nick away when client discconects from the irssi-proxy. If away gathers messages targeted to nick and forwards them to an email address.
@@ -864,15 +811,6 @@
   name: replace
   url: http://flamero.fi
   version: 1.0
-- authors: Remco den Breeje
-  contact: stacium or stek (most of the time) @ quakenet.org
-  description: 'runs arbitrary command instead of system beep, includes flood protection'
-  filename: my_beep.pl
-  license: Public Domain
-  modified: 2016-04-13 20:15:32
-  name: my_beep
-  url: http://www.xs4all.nl/~stacium/irssi/my_beep.html
-  version: 0.9
 - authors: 'Jari Matilainen, original script by nightfrog'
   contact: vague!#irssi@freenode on irc
   description: Autorun scripts/symlinks created in the scripts/autorun directory
@@ -931,16 +869,6 @@
   name: beforespace
   url: http://anti.teamidiot.de/
   version: 0.1
-- authors: c0ffee
-  commands: act
-  contact: c0ffee@penguin-breeder.org
-  description: Reset window activity status. defines command /act
-  filename: act.pl
-  license: Public Domain
-  modified: 2016-05-01 21:05:08
-  name: Reset window activity status
-  url: http://www.penguin-breeder.org/irssi/
-  version: 0.15
 - authors: Ævar Arnfjörð Bjarmason
   commands: chansort_configurable
   contact: avarab@gmail.com
@@ -951,27 +879,6 @@
   name: chansort_configurable
   url: http://scripts.irssi.org & https://github.com/avar/dotfiles/blob/master/.irssi/scripts/chansort_configurable.pl
   version: 1.2
-- authors: Atoms
-  commands: tinyurl
-  contact: atoms@tups.lv
-  description: create a tinyurl from a long one
-  filename: tinyurl.pl
-  license: GPL
-  modified: 2016-06-16 10:07:39
-  modules: WWW::Shorten WWW::Shorten::TinyURL
-  name: tinyurl
-  version: 1.1
-- authors: Pablo Martín Báez Echevarría
-  commands: clones_scanner_size
-  contact: pab_24n@outlook.com
-  description: 'when a nick joins #channel, notifies you if there is (or there has been) someone in #channel with the same hostname'
-  filename: clones_scanner.pl
-  license: Public Domain
-  modified: 2016-06-18 12:01:20
-  modules: Devel::Size
-  name: clones_scanner
-  url: http://reirssi.wordpress.com
-  version: 1.6
 - authors: Pablo Martín Báez Echevarría
   commands: mirccolors
   contact: pab_24n@outlook.com
@@ -1743,16 +1650,6 @@
   name: colorize_nicks
   url: http://anti.teamidiot.de/
   version: 0.3.7
-- authors: David Rudie
-  commands: sysinfo
-  contact: david@inexistent.com
-  description: Cross-platform/architecture system information script.
-  filename: sysinfo277-irssi.pl
-  license: BSD
-  modified: 2017-06-08 16:29:44
-  name: SysInfo
-  url: http://www.inexistent.com/
-  version: 2.78
 - authors: 'Jeroen Coekaerts, Koenraad Heijlen'
   contact: 'vipie@ulyssis.org, jeroen@coekaerts.be'
   description: "An OnScreenDisplay (osd) it show's who is talking to you, on what IRC Network."
@@ -3131,15 +3028,6 @@
   name: whois_hexip
   url: http://home.cc.umanitoba.ca/~umkowa17/junk/whois_hexip.pl
   version: 1.4
-- authors: zdleaf
-  contact: leaf@zincldn.co.uk
-  description: Print urls to window named "urls"
-  filename: urlwindow.pl
-  license: Public Domain
-  modified: 2018-09-16 11:31:07
-  name: urlwindow
-  url: http://irssi.org/
-  version: 1.1
 - authors: Geert Hauwaerts
   commands: fctcp
   comments:
@@ -5704,6 +5592,19 @@
   name: format_identify
   url: http://ben.reser.org/irssi/
   version: 1.5-dev-coekie
+- authors: Ziddy
+  commands: gather import track
+  comments:
+    - 2019-08-17
+    - 'pull #661'
+  contact: DALnet
+  description: 'Keeps track of users by building a databaseof online, joining and nickchanges. Regex-cabablefor the most part, AKA import available. Search byident, nick or host'
+  filename: track.pl
+  license: Public Domain
+  modified: 2019-08-17 21:23:21
+  name: track
+  url: none
+  version: 2.2
 - authors: Wouter Coekaerts
   comments:
     - check 2019-08-18
@@ -5715,6 +5616,18 @@
   name: messages_bottom
   url: http://bugs.irssi.org/index.php?do=details&id=290
   version: 1.0
+- authors: fprintf
+  commands: pango
+  comments:
+    - 2019-08-18
+    - 'pull #662'
+  contact: fprintf@github.com
+  description: Render text with various color modifications using HTML tag syntax.
+  filename: pangotext.pl
+  license: GNU GPLv2 or later
+  modified: 2019-08-18 13:24:22
+  name: pangotext
+  version: 1.2
 - authors: Wouter Coekaerts
   commands: history_search
   comments:
@@ -5795,6 +5708,7 @@
   url: http://wouter.coekaerts.be/irssi/
   version: 0.0.1
 - authors: vague
+  commands: notes
   comments:
     - check 2019-08-23
   contact: vague!#irssi@freenode
@@ -5804,7 +5718,6 @@
   modified: 2017-04-24 22:54:06
   modules: DBI DBM::Deep List::MoreUtils autovivification
   name: notes
-  travisfail: LOAD
   version: 1.0
 - authors: Nei
   contact: Nei @ anti@conference.jabber.teamidiot.de
@@ -5831,4 +5744,135 @@
   filename: quakequit.pl
   modified: 2015-01-09 16:05:06
   name: quakequit
+  version: 1.0
+- authors: c0ffee
+  commands: act
+  comments:
+    - check 2019-09-08
+  contact: c0ffee@penguin-breeder.org
+  description: Reset window activity status. defines command /act
+  filename: act.pl
+  license: Public Domain
+  modified: 2016-05-01 21:05:08
+  name: Reset window activity status
+  url: http://www.penguin-breeder.org/irssi/
+  version: 0.15
+- authors: Pablo Martín Báez Echevarría
+  commands: clones_scanner_size
+  comments:
+    - check 2019-09-08
+  contact: pab_24n@outlook.com
+  description: 'when a nick joins #channel, notifies you if there is (or there has been) someone in #channel with the same hostname'
+  filename: clones_scanner.pl
+  license: Public Domain
+  modified: 2016-06-18 12:01:20
+  modules: Devel::Size
+  name: clones_scanner
+  url: http://reirssi.wordpress.com
+  version: 1.6
+- authors: 'Jari Matilainen, init[1]@irc.freenode.net'
+  commands: cmp
+  comments:
+    - check 2019-09-08
+  contact: vague@vague.se
+  description: Compare nicks in two channels
+  filename: cmpchans.pl
+  license: Public Domain
+  modified: 2015-11-16 19:36:52
+  name: cmpchans
+  url: http://vague.se
+  version: 0.5
+- authors: Atoms
+  commands: tinyurl
+  comments:
+    - check 2019-09-08
+  contact: atoms@tups.lv
+  description: create a tinyurl from a long one
+  filename: tinyurl.pl
+  license: GPL
+  modified: 2016-06-16 10:07:39
+  modules: WWW::Shorten WWW::Shorten::TinyURL
+  name: tinyurl
+  version: 1.1
+- authors: Toshio R. Spoor
+  commands: auth xhelp xrehash
+  comments:
+    - check 2019-09-08
+  contact: t.spoor@gmail.com
+  description: Undernet X Service Authentication Program
+  filename: xauth.pl
+  license: GNU GPLv2 or later
+  modified: 2015-02-02 14:02:20
+  name: xauth
+  version: 1.02
+- authors: Liam Hopkins
+  commands: betterlist
+  comments:
+    - 2019-09-08
+    - 'pull #667'
+  contact: we.hopkins@gmail.com
+  description: '/betterlist <perl-regexp>'
+  filename: betterlist.pl
+  license: GPL
+  modified: 2019-09-08 18:01:35
+  name: betterlist
+  version: 2.2
+- authors: Remco den Breeje
+  comments:
+    - 2019-09-08
+    - 'pull #668'
+  contact: stacium or stek (most of the time) @ quakenet.org
+  description: 'runs arbitrary command instead of system beep, includes flood protection'
+  filename: my_beep.pl
+  license: Public Domain
+  modified: 2019-09-08 19:29:19
+  name: my_beep
+  url: http://www.xs4all.nl/~stacium/irssi/my_beep.html
+  version: 0.10
+- authors: zdleaf
+  contact: leaf@zincldn.co.uk
+  description: Print urls to window named "urls"
+  filename: urlwindow.pl
+  license: Public Domain
+  modified: 2019-10-24 21:10:01
+  name: urlwindow
+  url: http://irssi.org/
+  version: 1.1
+- authors: bw1
+  commands: fpaste
+  contact: bw1@aol.at
+  description: copy infos to fpaste
+  filename: fpaste.pl
+  license: Public Domain
+  modified: 2019-11-05 16:34:33
+  name: fpaste
+  url: https://scripts.irssi.org/
+  version: 0.01
+- authors: David Rudie
+  commands: sysinfo
+  contact: david@inexistent.com
+  description: Cross-platform/architecture system information script.
+  filename: sysinfo277-irssi.pl
+  license: BSD
+  modified: 2019-11-08 19:17:17
+  name: SysInfo
+  url: http://www.inexistent.com/
+  version: 2.79
+- authors: Ryan Freebern
+  contact: ryan@freebern.org
+  description: Summarizes multiple sequential joins/parts/quits.
+  filename: revolve.pl
+  license: GPL v2 or later
+  modified: 2019-11-13 13:25:29
+  name: revolve
+  url: http://github.com/rfreebern/irssi-revolving-door
+  version: 0.0.6
+- authors: Antoine Beaupré
+  contact: anarcat@debian.org
+  description: 'set (un)away, if dtach is attached/detached'
+  filename: dtach_away.pl
+  license: GPL v2
+  modified: 2019-11-16 09:56:03
+  name: dtach_away
+  url: none
   version: 1.0

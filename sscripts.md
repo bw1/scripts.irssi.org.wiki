@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 525
-  * older as 2016 and not checket: 64
-  * problem with travis: 14
-  * comments: 336
+  * Scripts: 528
+  * older as 2016 and not checket: 60
+  * problem with travis: 13
+  * comments: 343
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -327,11 +327,6 @@
   * **comments:**
     * can't create cache http://irc-galleria.net/list.php
 
-### xauth.pl
-  * modified: 2015-02-02 14:02:20
-  * description: Undernet X Service Authentication Program
-  * version: 1.02
-
 ### credstore.pl
   * modified: 2015-06-12 21:40:32
   * description: store fingerprints of know users so can verify
@@ -365,22 +360,6 @@
     * 2019-07-09
     * ?
 
-### track.pl
-  * modified: 2015-09-19 02:21:41
-  * description: Keeps track of users by building a databaseof online, joining and nickchanges. Regex-cabablefor the most part, AKA import available. Search byident, nick or host
-  * version: 2.1
-  * **comments:**
-    * 2019-08-17
-    * pull #661
-
-### pangotext.pl
-  * modified: 2015-09-19 03:19:49
-  * description: Render text with various color modifications using HTML tag syntax.
-  * version: 1.1
-  * **comments:**
-    * 2019-08-18
-    * pull #662
-
 ### clearable.pl
   * modified: 2015-11-16 19:32:11
   * description: make some command output clearable
@@ -395,11 +374,6 @@
   * modified: 2015-11-16 19:32:11
   * description: clear matching lines in scrollback
   * version: 0.2
-
-### cmpchans.pl
-  * modified: 2015-11-16 19:36:52
-  * description: Compare nicks in two channels
-  * version: 0.5
 
 ### ircuwhois.pl
   * modified: 2015-11-16 19:36:52
