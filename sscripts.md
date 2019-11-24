@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 528
-  * older as 2016 and not checket: 60
+  * older as 2016 and not checket: 59
   * problem with travis: 13
-  * comments: 343
+  * comments: 344
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -374,11 +374,6 @@
   * modified: 2015-11-16 19:32:11
   * description: clear matching lines in scrollback
   * version: 0.2
-
-### ircuwhois.pl
-  * modified: 2015-11-16 19:36:52
-  * description: show the accountname (330) and real host on ircu
-  * version: 1.2
 
 ### dccrelay.pl
   * modified: 2015-11-23 21:36:07

@@ -619,15 +619,6 @@
   name: sbclearmatch
   url: http://anti.teamidiot.de/
   version: 0.2
-- authors: Valentin Batz
-  contact: vb\@g-23.org
-  description: show the accountname (330) and real host on ircu
-  filename: ircuwhois.pl
-  license: GPLv2
-  modified: 2015-11-16 19:36:52
-  name: ircuwhois
-  url: http://www.hurzelgnom.homepage.t-online.de/irssi/scripts/quakenet.pl
-  version: 1.2
 - authors: Nei
   commands: dccrel
   contact: Nei @ anti@conference.jabber.teamidiot.de
@@ -5876,3 +5867,16 @@
   name: dtach_away
   url: none
   version: 1.0
+- authors: Valentin Batz
+  comments:
+    - undernet
+    - maybe not need
+    - check 2019-11-22
+  contact: vb\@g-23.org
+  description: show the accountname (330) and real host on ircu
+  filename: ircuwhois.pl
+  license: GPLv2
+  modified: 2015-11-16 19:36:52
+  name: ircuwhois
+  url: http://www.hurzelgnom.homepage.t-online.de/irssi/scripts/quakenet.pl
+  version: 1.2
