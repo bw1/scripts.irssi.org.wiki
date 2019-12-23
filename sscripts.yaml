@@ -170,6 +170,7 @@
   comments:
     - Net::vICQ.pm
     - https://github.com/gonzoua/vicq
+    - 'pull #684'
   contact: stefan@pico.ruhr.de
   description: integrates ICQ instant-messaging into irssi
   filename: irssiq.pl
