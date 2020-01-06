@@ -1,8 +1,8 @@
 ## Statistic
-  * Scripts: 528
-  * older as 2016 and not checket: 59
-  * problem with travis: 13
-  * comments: 344
+  * Scripts: 529
+  * older as 2016 and not checket: 58
+  * problem with travis: 12
+  * comments: 343
 ## Liste
 ### sana_cmd.pl
   * modified: 2002-03-16 06:20:00
@@ -105,16 +105,6 @@
   * **comments:**
     * interface to mldonkey broken
     * issue #473
-
-### irssiq.pl
-  * modified: 2008-05-17 17:39:11
-  * description: integrates ICQ instant-messaging into irssi
-  * version: 2003231101
-  * **travisfail: LOAD,CRIT**
-  * **comments:**
-    * Net::vICQ.pm
-    * https://github.com/gonzoua/vicq
-    * pull #684
 
 ### ontv.pl
   * modified: 2008-05-17 17:39:11
