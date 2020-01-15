@@ -29,6 +29,18 @@
   name: German Uppercased Tab Stuff
   url: http://juerd.nl/irssi/
   version: 1.00
+- authors: "Timo 'cras' Sirainen, Bastian Blank"
+  comments:
+    - 2018-05-04
+    - '~/versuche/script-irssi/scripts/autorealname.md'
+  contact: 'tss@iki.fi, waldi@debian.org'
+  description: Print realname of everyone who join to channels
+  filename: autorealname.pl
+  license: GPLv2 or later
+  modified: 2003-01-24 15:40:22
+  name: auto realname
+  url: http://irssi.org/
+  version: 0.8.6
 - authors: Uwe 'duden' Dudenhoeffer
   commands: chansync
   comments:
@@ -2323,17 +2335,6 @@
   name: hide tools
   url: http://scripts.irssi.de/
   version: 0.0.7
-- authors: "Timo 'cras' Sirainen, Bastian Blank"
-  comments:
-    - check 2018-05-04
-  contact: 'tss@iki.fi, waldi@debian.org'
-  description: Print realname of everyone who join to channels
-  filename: autorealname.pl
-  license: GPLv2 or later
-  modified: 2003-01-24 15:40:22
-  name: auto realname
-  url: http://irssi.org/
-  version: 0.8.6
 - authors: Tomasz Poradowski
   comments:
     - check 2018-05-04
@@ -4868,19 +4869,6 @@
   name: adv_windowlist
   url: http://anti.teamidiot.de/
   version: 1.8
-- authors: Wouter Coekaerts
-  commands: trigger
-  comments:
-    - by nei ->trigger -send_text -channels
-    - 'pull #623'
-  contact: wouter@coekaerts.be
-  description: 'execute a command or replace text, triggered by an event in irssi'
-  filename: trigger.pl
-  license: GPLv2 or later
-  modified: 2019-05-01 23:12:30
-  name: trigger
-  url: http://wouter.coekaerts.be/irssi/
-  version: 1.2.2
 - authors: Mantas Mikulėnas
   comments:
     - github @grawity
@@ -5888,3 +5876,16 @@
   name: copy
   url: https://scripts.irssi.org/
   version: 0.05
+- authors: Wouter Coekaerts
+  commands: trigger
+  comments:
+    - by nei ->trigger -send_text -channels
+    - 'pull #623'
+  contact: wouter@coekaerts.be
+  description: 'execute a command or replace text, triggered by an event in irssi'
+  filename: trigger.pl
+  license: GPLv2 or later
+  modified: 2020-01-10 13:15:34
+  name: trigger
+  url: http://wouter.coekaerts.be/irssi/
+  version: 1.2.3

@@ -1,6 +1,6 @@
 ## Statistic
   * Scripts: 529
-  * older as 2016 and not checket: 58
+  * older as 2016 and not checket: 59
   * problem with travis: 12
   * comments: 343
 ## Liste
@@ -20,6 +20,14 @@
   * **comments:**
     * ? 2018-04-04
     * very small script
+
+### autorealname.pl
+  * modified: 2003-01-24 15:40:22
+  * description: Print realname of everyone who join to channels
+  * version: 0.8.6
+  * **comments:**
+    * 2018-05-04
+    * ~/versuche/script-irssi/scripts/autorealname.md
 
 ### chansync.pl
   * modified: 2003-02-09 18:27:51
