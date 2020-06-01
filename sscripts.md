@@ -1,18 +1,9 @@
 ## Statistic
-  * Scripts: 529
-  * older as 2016 and not checket: 59
-  * problem with travis: 12
-  * comments: 343
+  * Scripts: 530
+  * older as 2016 and not checket: 58
+  * problem with travis: 13
+  * comments: 342
 ## Liste
-### sana_cmd.pl
-  * modified: 2002-03-16 06:20:00
-  * description: /sana command, translates english-finnish-english.
-  * version: 0.1
-  * **comments:**
-    * web connect brocken
-    * github @ion1
-    * 2018-04-12
-
 ### guts.pl
   * modified: 2002-05-18 21:40:00
   * description: Adds the uppercased version of the tab completes

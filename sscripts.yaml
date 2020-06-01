@@ -1,23 +1,5 @@
 # vim:set ts=2 sw=2 expandtab:
 ---
-- authors: "Johan \"Ion\" Kiviniemi, idea taken from Riku Voipio's sana.pl"
-  commands: sana
-  comments:
-    - web connect brocken
-    - github @ion1
-    - 2018-04-12
-    - 'pull #687'
-  contact: ion at hassers.org
-  description: '/sana command, translates english-finnish-english.'
-  filename: sana_cmd.pl
-  license: Public Domain
-  modified: 2002-03-16 06:20:00
-  modules: HTML::Entities LWP::Simple
-  name: sana-cmd
-  url: http://ion.amigafin.org/irssi/
-  version: 0.1
-  www:
-    - http://www.tracetech.net:8081/?word=hello
 - authors: Juerd
   comments:
     - '? 2018-04-04'
@@ -774,15 +756,6 @@
   name: slack_strip_auto_cc.pl
   url: http://scripts.irssi.org & https://github.com/avar/dotfiles/blob/master/.irssi/scripts/slack_strip_auto_cc.pl
   version: 1.0
-- authors: Ævar Arnfjörð Bjarmason
-  contact: avarab@gmail.com
-  description: 'Changes messages from myself to appear to come from my username, not my nickname'
-  filename: munge_own_nickname_to_username.pl
-  license: Public Domain
-  modified: 2016-03-17 15:07:15
-  name: munge_own_nickname_to_username.pl
-  url: http://scripts.irssi.org & https://github.com/avar/dotfiles/blob/master/.irssi/scripts/munge_own_nickname_to_username.pl
-  version: 1.1
 - authors: BCOW
   contact: anttip@n0-life.com
   description: Sets nick away when client discconects from the irssi-proxy. If away gathers messages targeted to nick and forwards them to an email address.
@@ -1020,15 +993,6 @@
   name: chanact
   url: http://bc-bd.org/blog/irssi/
   version: 0.6.0
-- authors: aquanight
-  commands: perlalias perlunalias
-  contact: aquanight@gmail.com
-  description: Quickly create commands from short perl blocks
-  filename: perlalias.pl
-  license: public domain
-  modified: 2017-02-19 12:53:47
-  name: perlalias
-  version: 1.2
 - authors: martin f. krafft
   commands: ctrlact
   contact: madduck@madduck.net
@@ -1632,15 +1596,6 @@
   modified: 2017-05-23 10:54:02
   name: showhilight
   version: 0.2
-- authors: Nei
-  contact: Nei @ anti@conference.jabber.teamidiot.de
-  description: Colourise mention of nicks in the message body.
-  filename: colorize_nicks.pl
-  license: GNU GPLv2 or later
-  modified: 2017-06-06 19:12:52
-  name: colorize_nicks
-  url: http://anti.teamidiot.de/
-  version: 0.3.7
 - authors: 'Jeroen Coekaerts, Koenraad Heijlen'
   contact: 'vipie@ulyssis.org, jeroen@coekaerts.be'
   description: "An OnScreenDisplay (osd) it show's who is talking to you, on what IRC Network."
@@ -1940,22 +1895,6 @@
   name: keybindings.pl
   url: http://irssi.hauwaerts.be/keybindings.pl
   version: 0.02
-- authors: Stefan 'tommie' Tomanek
-  commands: scriptassist
-  comments:
-    - 'pull #621'
-  contact: stefan@pico.ruhr.de
-  description: keeps your scripts on the cutting edge
-  filename: scriptassist.pl
-  license: GPLv2
-  modified: 2018-02-22 15:18:03
-  modules: LWP::UserAgent
-  name: scriptassist
-  url: http://irssi.org/scripts/
-  version: 2003020806
-  www:
-    - http://ratings.irssi.de/irssirate.pl
-    - https://scripts.irssi.org/scripts.dmp
 - authors: David Leadbeater
   comments:
     - 'issue #306'
@@ -3511,16 +3450,16 @@
   modified: 2008-05-17 17:39:09
   name: Spam Bot Killer
   version: 1.2
-- authors: Stefan 'tommie' Tomanek
+- authors: "Stefan 'tommie' Tomanek, shabble"
   comments:
     - check 2019-01-08
-  contact: stefan@pico.ruhr.de
-  description: "This script replaces the evil inverted 'I' with a configurable number of whitespaces "
+  contact: 'stefan@pico.ruhr.de, shabble@#irssi/Freenode'
+  description: Replaces \t TAB characters with contents of /set tabstop_replacement
   filename: tab_stop.pl
   license: GPLv2
-  modified: 2008-05-17 17:39:11
+  modified: 2020-03-22 18:15:22
   name: tab_stop
-  version: 2002123102
+  version: 2011052400
 - authors: Stefan 'tommie' Tomanek
   commands: target
   comments:
@@ -4330,10 +4269,10 @@
   contact: '[Mika] @ IRCnet'
   description: 'Displays users logged on system in current window, simple one'
   filename: lwho.pl
-  license: -
+  license: '-'
   modified: 2014-10-17 22:54:13
   name: Local who
-  url: -
+  url: '-'
   version: 0.01a
 - authors: Sander Smeenk
   comments:
@@ -4859,17 +4798,6 @@
   version: 20180321
   www:
     - http://dict.leo.org/?search=hallo&relink=off
-- authors: Nei
-  commands: awl
-  contact: Nei @ anti@conference.jabber.teamidiot.de
-  description: Adds a permanent advanced window list on the right or in a status bar.
-  filename: adv_windowlist.pl
-  license: GNU GPLv2 or later
-  modified: 2019-05-01 17:10:23
-  modules: Text::CharWidth
-  name: adv_windowlist
-  url: http://anti.teamidiot.de/
-  version: 1.8
 - authors: Mantas Mikulėnas
   comments:
     - github @grawity
@@ -4982,25 +4910,6 @@
   name: keepnick
   url: http://ninja.no/irssi/keepnick.pl
   version: 1.19
-- authors: "Peter 'kinlo' Leurs, Uwe Dudenhoeffer, Michiel Holtkamp, Nico R. Wohlgemuth, Geert Hauwaerts"
-  commands: mark trackbar
-  contact: peter@pfoe.be
-  description: Shows a bar where you have last read a window.
-  filename: trackbar.pl
-  license: GNU General Public License
-  modified: 2019-05-08 14:34:05
-  modules: Text::CharWidth
-  name: trackbar
-  url: http://www.pfoe.be/~peter/trackbar/
-  version: 2.8
-- authors: Jari Matilainen
-  commands: dump_window_hash hide_levels_all show_levels_all
-  contact: vague!#irssi@freenode on irc
-  description: Toggle hidden levels on per window basis
-  filename: toggle_hidelevel.pl
-  modified: 2019-05-09 15:03:08
-  name: toggle_hidelevel
-  version: 0.6.0
 - authors: Nei
   contact: Nei @ anti@conference.jabber.teamidiot.de
   description: Dims nicks that are not in channel anymore.
@@ -5095,10 +5004,10 @@
   description: script management with git
   filename: gitscriptassist.pl
   license: Public Domain
-  modified: 2019-06-04 18:28:11
+  modified: 2019-06-04 19:02:22
   name: gitscriptassist
   url: https://scripts.irssi.org/
-  version: 0.1
+  version: 0.2
 - authors: Jakub Jankowski
   commands: addfriend addhost chdelay chflags chhandle chpass comment delchanrec delfriend delhost findfriends flushlearnt friendsversion isfriend listfriends loadfriends opfriends oppingtree queue savefriends
   comments:
@@ -5451,9 +5360,9 @@
   description: colourise nicks
   filename: nickcolor_gay.pl
   license: ISC
-  modified: 2015-11-16 19:36:52
+  modified: 2020-05-15 11:42:24
   name: nickcolor_gay
-  version: 0.1
+  version: 0.2
 - authors: Geert Hauwaerts
   comments:
     - check 2019-08-03
@@ -5516,17 +5425,6 @@
   version: 2.00
   www:
     - http://www.google.com/search?hl=en&q=test
-- authors: bw1
-  commands: theme
-  contact: bw1@aol.at
-  description: 'activate, show or get theme'
-  filename: theme.pl
-  license: Public Domain
-  modified: 2019-08-05 16:29:34
-  modules: YAML::XS
-  name: theme
-  url: https://scripts.irssi.org/
-  version: 0.03
 - authors: ResDev (Ben Reser)
   comments:
     - check 2019-08-16
@@ -5822,17 +5720,6 @@
   name: dtach_away
   url: none
   version: 1.0
-- authors: bw1
-  commands: 0x0st
-  contact: bw1@aol.at
-  description: upload file to https://0x0.st/
-  filename: 0x0st.pl
-  license: ISC
-  modified: 2019-11-20 22:13:42
-  modules: HTTP::Request::Common LWP::UserAgent
-  name: 0x0st
-  url: https://scripts.irssi.org/
-  version: 0.02
 - authors: Valentin Batz
   comments:
     - undernet
@@ -5877,6 +5764,14 @@
   name: copy
   url: https://scripts.irssi.org/
   version: 0.05
+- authors: Jari Matilainen
+  commands: dump_window_hash hide_levels_all show_levels_all
+  contact: vague!#irssi@freenode on irc
+  description: Toggle hidden levels on per window basis
+  filename: toggle_hidelevel.pl
+  modified: 2020-03-17 14:17:18
+  name: toggle_hidelevel
+  version: 0.6.1
 - authors: Wouter Coekaerts
   commands: trigger
   comments:
@@ -5886,7 +5781,113 @@
   description: 'execute a command or replace text, triggered by an event in irssi'
   filename: trigger.pl
   license: GPLv2 or later
-  modified: 2020-01-10 13:15:34
+  modified: 2020-03-24 17:19:55
   name: trigger
   url: http://wouter.coekaerts.be/irssi/
-  version: 1.2.3
+  version: 1.2.4
+- authors: Gregory Colpart
+  commands: unread
+  contact: 'reg on #evolix@freenode'
+  description: reset window to unread status
+  filename: unread.pl
+  license: GPLv2 or later
+  modified: 2020-04-01 05:29:42
+  name: unread
+  version: 0.1
+- authors: aquanight
+  commands: perlalias perlunalias
+  contact: aquanight@gmail.com
+  description: Quickly create commands from short perl blocks
+  filename: perlalias.pl
+  license: public domain
+  modified: 2020-04-03 18:04:40
+  name: perlalias
+  version: 1.3
+- authors: bw1
+  commands: theme
+  contact: bw1@aol.at
+  description: 'activate, show or get theme'
+  filename: theme.pl
+  license: Public Domain
+  modified: 2020-04-12 17:43:59
+  modules: YAML::XS
+  name: theme
+  url: https://scripts.irssi.org/
+  version: 0.04
+- authors: bw1
+  commands: 0x0st
+  contact: bw1@aol.at
+  description: upload file to https://0x0.st/
+  filename: 0x0st.pl
+  license: ISC
+  modified: 2020-04-12 17:56:59
+  modules: HTTP::Request::Common LWP::UserAgent
+  name: 0x0st
+  url: https://scripts.irssi.org/
+  version: 0.03
+- authors: Stefan 'tommie' Tomanek
+  commands: scriptassist
+  comments:
+    - 'pull #621'
+  contact: stefan@pico.ruhr.de
+  description: keeps your scripts on the cutting edge
+  filename: scriptassist.pl
+  license: GPLv2
+  modified: 2020-04-27 16:47:51
+  modules: LWP::UserAgent
+  name: scriptassist
+  url: https://scripts.irssi.org/
+  version: 2020042700
+  www:
+    - http://ratings.irssi.de/irssirate.pl
+    - https://scripts.irssi.org/scripts.dmp
+- authors: Nei
+  commands: awl
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Adds a permanent advanced window list on the right or in a status bar.
+  filename: adv_windowlist.pl
+  license: GNU GPLv2 or later
+  modified: 2020-05-06 18:34:49
+  modules: Text::CharWidth
+  name: adv_windowlist
+  url: http://anti.teamidiot.de/
+  version: 1.9
+- authors: "Peter 'kinlo' Leurs, Uwe Dudenhoeffer, Michiel Holtkamp, Nico R. Wohlgemuth, Geert Hauwaerts"
+  commands: mark trackbar
+  contact: peter@pfoe.be
+  description: Shows a bar where you have last read a window.
+  filename: trackbar.pl
+  license: GNU General Public License
+  modified: 2020-05-08 15:44:31
+  modules: Text::CharWidth
+  name: trackbar
+  url: http://www.pfoe.be/~peter/trackbar/
+  version: 2.9
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Colourise mention of nicks in the message body.
+  filename: colorize_nicks.pl
+  license: GNU GPLv2 or later
+  modified: 2020-05-14 02:17:44
+  name: colorize_nicks
+  url: http://anti.teamidiot.de/
+  version: 0.4.0
+- authors: Ævar Arnfjörð Bjarmason
+  contact: avarab@gmail.com
+  description: 'Changes messages from myself to appear to come from my username, not my nickname'
+  filename: munge_own_nickname_to_username.pl
+  license: Public Domain
+  modified: 2020-05-15 12:06:55
+  name: munge_own_nickname_to_username.pl
+  url: http://scripts.irssi.org & https://github.com/avar/dotfiles/blob/master/.irssi/scripts/munge_own_nickname_to_username.pl
+  version: 1.2
+- authors: Michael Hansen
+  contact: mh (IRCnet)
+  description: Fix for Irssi not fully supporting numeric 489 ERR_SECUREONLYCHAN
+  filename: mh_secureonlychan_489.pl
+  license: ISC/BSD
+  modified: 2020-05-16 22:33:56
+  name: mh_secureonlychan_489
+  travisfail: LOAD
+  url: https://github.com/irssi/scripts.irssi.org/tree/master/scripts
+  version: 1.01
