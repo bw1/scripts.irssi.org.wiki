@@ -6,6 +6,7 @@
     - web connect brocken
     - github @ion1
     - 2018-04-12
+    - 'pull #687'
   contact: ion at hassers.org
   description: '/sana command, translates english-finnish-english.'
   filename: sana_cmd.pl
