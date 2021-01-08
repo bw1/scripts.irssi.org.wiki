@@ -381,6 +381,8 @@
     - https://metamark.net/ disable
     - one service disable  2018-04-21
     - 2019-06-07
+    - '@tsaavik'
+    - 'pull #743'
   contact: 'irssi@eosin.org, dave001@hellspark.com'
   description: Private/Public url reduction script.
   filename: shorturl.pl
@@ -920,14 +922,6 @@
   modified: 2016-12-06 18:47:28
   name: reorder
   version: 1.0
-- authors: Isaac Good
-  contact: irssi@isaacgood.com
-  filename: listsort.pl
-  license: BSD
-  modified: 2016-12-07 11:32:54
-  name: listsort
-  url: https://github.com/IsaacG/irssi-scripts
-  version: 0.1
 - authors: vague
   contact: vague!#irssi@fgreenode
   description: "compress logfiles then they're rotated, modified from original logcompress.pl to use perl modules instead"
@@ -1219,19 +1213,6 @@
   name: quizmaster
   url: http://irssi.org/scripts/ http://pierre.carlot.free.fr/tux/
   version: 20170403+fr
-- authors: Stefan 'tommie' Tomanek
-  commands: newsline
-  contact: stefan@pico.ruhr.de
-  description: 'brings various newstickers to Irssi (Slashdot, Freshmeat, Heise etc.)'
-  filename: newsline.pl
-  license: GPLv2
-  modified: 2017-04-04 23:08:20
-  modules: LWP::UserAgent Unicode::String XML::RSS
-  name: Newsline
-  version: 2017040101
-  www:
-    - http://www.heise.de/newsticker/heise.rdf
-    - http://freshmeat.net/backend/fm.rdf
 - authors: Alexander Wirt
   contact: formorer@formorer.de
   description: Shows your battery status in your Statusbar
@@ -4274,18 +4255,6 @@
   name: Local who
   url: '-'
   version: 0.01a
-- authors: Sander Smeenk
-  comments:
-    - 2019-02-21
-    - 'pull #595'
-  contact: irssi@freshdot.net
-  description: Remembers what people said last on what channels
-  filename: lastspoke.pl
-  license: GNU GPLv2 or later
-  modified: 2019-02-22 00:22:28
-  name: lastspoke
-  url: http://irssi.freshdot.net/
-  version: 0.3
 - authors: Csaba Nagy
   commands: listen
   comments:
@@ -4472,9 +4441,9 @@
   description: Random quit messages
   filename: quitmsg.pl
   license: Public Domain
-  modified: 2014-10-19 11:54:16
+  modified: 2020-07-22 19:10:12
   name: quitmsg
-  version: 1.00
+  version: 1.01
 - authors: Fernando J. Pereda
   comments:
     - check 2019-02-24
@@ -5326,22 +5295,6 @@
   name: rainbow
   url: http://irssi.atn.pl/
   version: 1.6
-- authors: "Stefan 'tommie' Tomanek, bw1"
-  commands: chansearch
-  comments:
-    - web connect broken  2018-04-20
-    - 'pull #611'
-  contact: bw1@aol.at
-  description: searches for specific channels
-  filename: chansearch.pl
-  license: GPLv2
-  modified: 2019-07-31 11:09:49
-  modules: HTML::Entities LWP::UserAgent
-  name: ChanSearch
-  url: http://scripts.irssi.org/
-  version: 2.1
-  www:
-    - http://www.ludd.luth.se/irc/bin/csearch.cgi
 - authors: "Marcin 'Qrczak' Kowalczyk, Johan 'ion' Kiviniemi"
   commands: find flag mask trust user
   comments:
@@ -5523,21 +5476,6 @@
   name: mouse
   url: http://wouter.coekaerts.be/irssi/
   version: 1.0.0-awl
-- authors: 'Nathan Handler, Joseph Price'
-  commands: bansearch
-  comments:
-    - 2019-06-26
-    - https://bazaar.launchpad.net/~nhandler/+junk/irssi-scripts/files
-    - broken ?
-    - 'irssi #1061 closed'
-    - 'pull #653'
-  contact: 'nathan.handler@gmail.com, pricechild@ubuntu.com'
-  description: 'Searches for bans, quiets, and channel modes affecting a user'
-  filename: bansearch.pl
-  license: GPLv3+
-  modified: 2019-08-19 15:25:57
-  name: bansearch
-  version: 1.2
 - authors: Wouter Coekaerts
   commands: mouse_xterm
   comments:
@@ -5673,15 +5611,6 @@
   name: my_beep
   url: http://www.xs4all.nl/~stacium/irssi/my_beep.html
   version: 0.10
-- authors: zdleaf
-  contact: leaf@zincldn.co.uk
-  description: Print urls to window named "urls"
-  filename: urlwindow.pl
-  license: Public Domain
-  modified: 2019-10-24 21:10:01
-  name: urlwindow
-  url: http://irssi.org/
-  version: 1.1
 - authors: bw1
   commands: fpaste
   contact: bw1@aol.at
@@ -5754,16 +5683,6 @@
   name: tictactoe
   url: https://scripts.irssi.org/
   version: 0.01
-- authors: 'vague,bw1'
-  commands: copy
-  contact: bw1@aol.at
-  description: copy a line in a paste buffer
-  filename: copy.pl
-  license: Public Domain
-  modified: 2020-01-02 16:21:49
-  name: copy
-  url: https://scripts.irssi.org/
-  version: 0.05
 - authors: Jari Matilainen
   commands: dump_window_hash hide_levels_all show_levels_all
   contact: vague!#irssi@freenode on irc
@@ -5841,17 +5760,6 @@
   www:
     - http://ratings.irssi.de/irssirate.pl
     - https://scripts.irssi.org/scripts.dmp
-- authors: Nei
-  commands: awl
-  contact: Nei @ anti@conference.jabber.teamidiot.de
-  description: Adds a permanent advanced window list on the right or in a status bar.
-  filename: adv_windowlist.pl
-  license: GNU GPLv2 or later
-  modified: 2020-05-06 18:34:49
-  modules: Text::CharWidth
-  name: adv_windowlist
-  url: http://anti.teamidiot.de/
-  version: 1.9
 - authors: "Peter 'kinlo' Leurs, Uwe Dudenhoeffer, Michiel Holtkamp, Nico R. Wohlgemuth, Geert Hauwaerts"
   commands: mark trackbar
   contact: peter@pfoe.be
@@ -5891,3 +5799,191 @@
   travisfail: LOAD
   url: https://github.com/irssi/scripts.irssi.org/tree/master/scripts
   version: 1.01
+- authors: Sander Smeenk
+  comments:
+    - 2019-02-21
+    - 'pull #595'
+  contact: irssi@freshdot.net
+  description: Remembers what people said last on what channels
+  filename: lastspoke.pl
+  license: GNU GPLv2 or later
+  modified: 2020-05-31 16:04:00
+  name: lastspoke
+  url: http://irssi.freshdot.net/
+  version: 0.4
+- authors: Isaac Good
+  contact: irssi@isaacgood.com
+  description: Sort the /list output by channel size
+  filename: listsort.pl
+  license: BSD
+  modified: 2020-07-09 10:29:27
+  name: listsort
+  url: https://github.com/IsaacG/irssi-scripts
+  version: 0.1.1
+- authors: zdleaf
+  contact: zdleaf@zinc.london
+  description: 'Log all urls from #channels and /msgs in a separate window'
+  filename: urlwindow.pl
+  license: Public Domain
+  modified: 2020-07-13 09:17:33
+  name: urlwindow
+  url: http://irssi.org/
+  version: 1.2
+- authors: Andrew Slice
+  contact: edward.andrew.slice@gmail.com
+  description: Play a given sound when messages come in.
+  filename: ding.pl
+  license: MIT
+  modified: 2020-08-11 11:55:26
+  name: ding.pl
+  url: https://bitbucket.org/easlice/irssi-ding
+  version: 0.1
+- authors: 'Nathan Handler, Joseph Price'
+  commands: bansearch
+  comments:
+    - 2019-06-26
+    - https://bazaar.launchpad.net/~nhandler/+junk/irssi-scripts/files
+    - broken ?
+    - 'irssi #1061 closed'
+    - 'pull #653'
+  contact: 'nathan.handler@gmail.com, pricechild@ubuntu.com'
+  description: 'Searches for bans, quiets, and channel modes affecting a user'
+  filename: bansearch.pl
+  license: GPLv3+
+  modified: 2020-08-24 19:15:24
+  name: bansearch
+  version: 1.3
+- authors: Sebastian Paaske Tørholm
+  commands: telegram-notify-activate
+  contact: sebbe@cpan.org
+  description: Send notifications of highlighted messages over Telegram
+  filename: telegram-notify.pl
+  license: MIT
+  modified: 2020-08-24 22:31:21
+  modules: HTML::Entities WWW::Telegram::BotAPI
+  name: telegram-notify
+  version: 1.00
+- authors: leocp1
+  commands: twitch_online
+  description: Notify when a twitch channel comes onlineUses Twitch v5 API
+  filename: twitch_notify.pl
+  license: Public Domain
+  modified: 2020-08-29 21:41:38
+  name: twitch_notify
+  version: 0.0.1
+- authors: 'vague,bw1'
+  commands: copy
+  contact: bw1@aol.at
+  description: copy a line in a paste buffer
+  filename: copy.pl
+  license: Public Domain
+  modified: 2020-09-26 23:09:04
+  name: copy
+  url: https://scripts.irssi.org/
+  version: 0.10
+- authors: Nei
+  commands: awl
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Adds a permanent advanced window list on the right or in a status bar.
+  filename: adv_windowlist.pl
+  license: GNU GPLv2 or later
+  modified: 2020-10-08 13:41:57
+  modules: Text::CharWidth
+  name: adv_windowlist
+  url: http://anti.teamidiot.de/
+  version: 1.9.1
+- authors: stryk
+  contact: '$IRSSI{authors} + <Shift-2> + protonmail + <rhymes-with-pot> + <2-char Country Code for Switzerland>'
+  description: Provides a single helper function to wrap mIRC-style color codes around strings
+  filename: ez_color.pl
+  license: WTFPL/2 @ http://www.wtfpl.net/about/
+  modified: 2020-10-09 13:29:18
+  name: ez_color
+  version: 1.0
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: move matching lines from scrollback
+  filename: sbmove.pl
+  license: GPLv2 or later
+  modified: 2020-10-22 16:20:48
+  name: sbmove alpha
+  url: http://anti.teamidiot.de/
+  version: 0.1
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: conceals passwords on the input line
+  filename: conceal.pl
+  license: ISC
+  modified: 2020-10-22 16:28:09
+  name: conceal
+  url: http://anti.teamidiot.de/
+  version: 0.1
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Automatically downloads and displays long messages from matrix.
+  filename: long_messages.pl
+  license: ISC
+  modified: 2020-10-22 16:32:03
+  name: long_messages
+  url: http://anti.teamidiot.de/
+  version: 0.2
+- authors: Nei
+  commands: requery
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: Merge queries with multiple resources of the same person.
+  filename: merge_resources.pl
+  license: GNU GPLv2 or later
+  modified: 2020-10-22 16:34:10
+  name: merge_resources
+  url: http://anti.teamidiot.de/
+  version: 1.1
+- authors: Nei
+  contact: Nei @ anti@conference.jabber.teamidiot.de
+  description: partial tab completion for Irssi
+  filename: partial.pl
+  license: ISC
+  modified: 2020-10-22 16:55:25
+  modules: Tree::Trie
+  name: partial
+  url: http://anti.teamidiot.de/
+  version: 0.3
+- authors: Idiomdrottning
+  contact: sandra.snan@idiomdrottning.org
+  description: 'In channels with a discord bridge, turns "<bridge> <Sender> Message" into "<Sender> Message", and hides spoilers.'
+  filename: discord_unbridge.pl
+  license: Public Domain
+  modified: 2020-12-11 12:11:10
+  name: discord_unbridge.pl
+  url: https://idiomdrottning.org/discord_unbridge.pl
+  version: 1.6
+- authors: "Stefan 'tommie' Tomanek, bw1"
+  commands: chansearch
+  comments:
+    - web connect broken  2018-04-20
+    - 'pull #611'
+  contact: bw1@aol.at
+  description: searches for specific channels
+  filename: chansearch.pl
+  license: GPLv2
+  modified: 2021-01-04 15:23:17
+  modules: HTML::Entities LWP::Protocol::https LWP::UserAgent
+  name: ChanSearch
+  url: http://scripts.irssi.org/
+  version: 2.3
+  www:
+    - http://www.ludd.luth.se/irc/bin/csearch.cgi
+- authors: Stefan 'tommie' Tomanek
+  commands: newsline
+  comments:
+    - check 2021-01-08
+  contact: stefan@pico.ruhr.de
+  description: 'brings various newstickers to Irssi (Slashdot, Freshmeat, Heise etc.)'
+  filename: newsline.pl
+  license: GPLv2
+  modified: 2017-04-04 23:08:20
+  modules: LWP::UserAgent Unicode::String XML::RSS
+  name: Newsline
+  version: 2017040101
+  www:
+    - http://www.heise.de/newsticker/heise.rdf
+    - http://freshmeat.net/backend/fm.rdf
