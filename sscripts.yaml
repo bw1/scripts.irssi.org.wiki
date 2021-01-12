@@ -532,6 +532,8 @@
   travisfail: LOAD
   url: http://irssi.org/
   version: 1.13
+  www:
+    - http://irc-galleria.net/list.php?letter=_
 - authors: Benedetto
   commands: credstore
   comments:
