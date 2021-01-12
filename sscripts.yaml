@@ -165,6 +165,7 @@
   commands: ontv
   comments:
     - the site make other things 2018-04-21
+    - 'pull #747'
   contact: stefan@pico.ruhr.de
   description: turns irssi into a tv program guide
   filename: ontv.pl
@@ -341,6 +342,10 @@
   name: kills
   version: 1.00
 - authors: Simon 'simmel' Lundström
+  comments:
+    - 2021-01-11
+    - https://soy.se/code/lastfm.pl
+    - new version
   contact: simmel@(freenode|quakenet|efnet) http://last.fm/user/darksoy
   description: A now-playing-script which uses Last.fm
   filename: lastfm.pl
@@ -423,6 +428,9 @@
   commands: tvmusor
   comments:
     - connection to the webpage broken
+    - 2021-01-12
+    - 'pull #748'
+    - '@gn0'
   contact: bigmac@home.sirklabs.hu
   description: asks for the current tv-lineup from http://www.port.hu/
   filename: tvmusor.pl
@@ -1151,6 +1159,11 @@
   version: 1.0.0
 - authors: Stefan 'tommie' Tomanek
   commands: localize
+  comments:
+    - 2021-01-11
+    - xpenguin broken
+    - caida broken
+    - astro broken
   contact: stefan@pico.ruhr.de
   description: 'Localizes users using traceroute, the localizer database or IP-Atlas'
   filename: localize.pl
@@ -1304,15 +1317,6 @@
   name: iMPD
   url: http://www.musicpd.org
   version: 0.0.0n
-- authors: Marcus Rueckert
-  contact: darix@irssi.org
-  description: adds a statusbar item which show length of the inputline
-  filename: il.pl
-  license: BSD License or something more liberal
-  modified: 2017-04-07 16:34:31
-  name: inputlength
-  url: http://www.irssi.de./
-  version: 0.0.5
 - authors: BCOW
   commands: ircgcomments
   contact: bcow@iki.fi
@@ -1634,20 +1638,6 @@
   name: List nicks in channel
   url: http://www.penguin-breeder.org/irssi/
   version: 0.03
-- authors: 'Olof "zibri" Johansson, Cyprien Debu'
-  commands: vidinfo
-  contact: 'olof@ethup.se, frey@notk.org'
-  description: Prints some info of a linked video automatically
-  filename: vidinfo.pl
-  license: GPL
-  modified: 2017-10-09 18:50:19
-  modules: HTML::Entities JSON::Parse LWP::UserAgent Regexp::Common URI URI::QueryParam XML::Simple
-  name: vidinfo
-  version: 1.01
-  www:
-    - 'https://api.dailymotion.com/video/1234?fields=title,duration'
-    - http://vimeo.com/api/v2/video/1234.json
-    - https://www.youtube.com/watch?v=ghGoI7xVtSI
 - authors: "Andreas 'ads' Scherbaum <ads@wars-nicht.de>"
   description: 'set (un)away, if screen is attached/detached'
   filename: screen_away.pl
@@ -1980,23 +1970,6 @@
   name: Eliza
   url: http://ion.amigafin.org/scripts/
   version: 1.0
-- authors: Johan "Ion" Kiviniemi
-  commands: kernel_version
-  comments:
-    - fix 2018-03-15
-    - 'pull #487'
-    - check 2018-03-16
-  contact: ion at hassers.org
-  description: Fetches the version(s) of the latest Linux kernel(s).
-  filename: kernel.pl
-  license: Public Domain
-  modified: 2018-03-11 20:53:39
-  modules: LWP::Simple
-  name: Kernel
-  url: http://scripts.irssi.org/
-  version: 0.10
-  www:
-    - https://www.kernel.org/finger_banner
 - authors: Juerd
   comments:
     - check 2018-03-16
@@ -2429,6 +2402,10 @@
   commands: 42.pl shortenurl
   comments:
     - check 2018-05-20
+    - 2021-01-08
+    - 42.pl Maintenance
+    - 2021-01-12
+    - 42.pl Maintenance
   contact: derwan@irssi.pl
   description: shortenurl
   filename: shortenurl.pl
@@ -2491,6 +2468,7 @@
     - web connect brocken
     - 2018-04-09
     - 'pull #500'
+    - 'pull #744'
   contact: chaos@sorcery.net
   description: Automatically lookup IMDB-numbers in nicknames
   filename: imdb.pl
@@ -4749,24 +4727,6 @@
   modified: 2019-03-19 21:57:04
   name: emotes script
   version: 1.20
-- authors: "Stefan 'tommie' Tomanek, bw1"
-  commands: leodict
-  comments:
-    - 2018-12-31
-    - BUG
-    - 'pull #614'
-    - 'pull #616'
-  contact: bw1@aol.at
-  description: translates via dict.leo.org
-  filename: leodict.pl
-  license: GPLv2
-  modified: 2019-03-21 10:55:22
-  modules: Mojo::DOM Mojo::UserAgent
-  name: leodict
-  url: http://irssi.org/scripts/
-  version: 20180321
-  www:
-    - http://dict.leo.org/?search=hallo&relink=off
 - authors: Mantas Mikulėnas
   comments:
     - github @grawity
@@ -5144,17 +5104,6 @@
   name: MQTT-notify
   url: http://github.com/dm8tbr/irssi-mqtt-notify/
   version: 1.0
-- authors: 'Rocco Caputo (dngor), Nei'
-  contact: 'rcaputo@cpan.org, Nei @ anti@conference.jabber.teamidiot.de'
-  description: Irssi 1.3 settings notes and documentation
-  filename: settingshelp.pl
-  license: 'CC BY-SA 2.5, http://creativecommons.org/licenses/by-sa/2.5/'
-  modified: 2019-06-25 11:25:28
-  modules: LWP::Simple
-  name: settingshelp
-  version: 1.3
-  www:
-    - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
 - authors: Szymon Sokol
   commands: mangle
   contact: szymon@hell.pl
@@ -5362,22 +5311,6 @@
   name: Typofix
   url: http://juerd.nl/irssi/
   version: 1.12
-- authors: bw1
-  commands: google
-  comments:
-    - 2018-09-18
-    - broken
-    - 'pull #659'
-  contact: bw1@aol.at
-  description: This script queries google.com with googler and returns the results.
-  filename: google.pl
-  license: Public Domain
-  modified: 2019-08-04 19:27:07
-  name: google
-  url: https://scripts.irssi.org/
-  version: 2.00
-  www:
-    - http://www.google.com/search?hl=en&q=test
 - authors: ResDev (Ben Reser)
   comments:
     - check 2019-08-16
@@ -5961,6 +5894,8 @@
   comments:
     - web connect broken  2018-04-20
     - 'pull #611'
+    - 2021-01-12
+    - 'pull #742'
   contact: bw1@aol.at
   description: searches for specific channels
   filename: chansearch.pl
@@ -5972,6 +5907,24 @@
   version: 2.3
   www:
     - http://www.ludd.luth.se/irc/bin/csearch.cgi
+- authors: Johan "Ion" Kiviniemi
+  commands: kernel_version
+  comments:
+    - fix 2018-03-15
+    - 'pull #487'
+    - check 2018-03-16
+    - check 2021-01-08
+  contact: ion at hassers.org
+  description: Fetches the version(s) of the latest Linux kernel(s).
+  filename: kernel.pl
+  license: Public Domain
+  modified: 2018-03-11 20:53:39
+  modules: LWP::Simple
+  name: Kernel
+  url: http://scripts.irssi.org/
+  version: 0.10
+  www:
+    - https://www.kernel.org/finger_banner
 - authors: Stefan 'tommie' Tomanek
   commands: newsline
   comments:
@@ -5987,3 +5940,78 @@
   www:
     - http://www.heise.de/newsticker/heise.rdf
     - http://freshmeat.net/backend/fm.rdf
+- authors: 'Olof "zibri" Johansson, Cyprien Debu'
+  commands: vidinfo
+  comments:
+    - check 2021-01-08
+  contact: 'olof@ethup.se, frey@notk.org'
+  description: Prints some info of a linked video automatically
+  filename: vidinfo.pl
+  license: GPL
+  modified: 2017-10-09 18:50:19
+  modules: HTML::Entities JSON::Parse LWP::UserAgent Regexp::Common URI URI::QueryParam XML::Simple
+  name: vidinfo
+  version: 1.01
+  www:
+    - 'https://api.dailymotion.com/video/1234?fields=title,duration'
+    - http://vimeo.com/api/v2/video/1234.json
+    - https://www.youtube.com/watch?v=ghGoI7xVtSI
+- authors: Marcus Rueckert
+  commands: inputlength
+  contact: darix@irssi.org
+  description: adds a statusbar item which show length of the inputline
+  filename: il.pl
+  license: BSD License or something more liberal
+  modified: 2021-01-11 08:48:06
+  name: inputlength
+  url: http://www.irssi.de./
+  version: 0.0.6
+- authors: bw1
+  commands: google
+  comments:
+    - 2018-09-18
+    - broken
+    - 'pull #659'
+    - check 2021-01-12
+  contact: bw1@aol.at
+  description: This script queries google.com with googler and returns the results.
+  filename: google.pl
+  license: Public Domain
+  modified: 2019-08-04 19:27:07
+  name: google
+  url: https://scripts.irssi.org/
+  version: 2.00
+  www:
+    - http://www.google.com/search?hl=en&q=test
+- authors: "Stefan 'tommie' Tomanek, bw1"
+  commands: leodict
+  comments:
+    - 2018-12-31
+    - BUG
+    - 'pull #614'
+    - 'pull #616'
+    - check 2021-01-12
+  contact: bw1@aol.at
+  description: translates via dict.leo.org
+  filename: leodict.pl
+  license: GPLv2
+  modified: 2019-03-21 10:55:22
+  modules: Mojo::DOM Mojo::UserAgent
+  name: leodict
+  url: http://irssi.org/scripts/
+  version: 20180321
+  www:
+    - http://dict.leo.org/?search=hallo&relink=off
+- authors: 'Rocco Caputo (dngor), Nei'
+  comments:
+    - check 2021-01-12
+  contact: 'rcaputo@cpan.org, Nei @ anti@conference.jabber.teamidiot.de'
+  description: Irssi 1.3 settings notes and documentation
+  filename: settingshelp.pl
+  license: 'CC BY-SA 2.5, http://creativecommons.org/licenses/by-sa/2.5/'
+  modified: 2019-06-25 11:25:28
+  modules: LWP::Simple
+  name: settingshelp
+  version: 1.3
+  www:
+    - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
