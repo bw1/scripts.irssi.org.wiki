@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 540
-  * older as 2016 and not checket: 58
+  * older as 2016 and not checket: 57
   * problem with travis: 13
-  * comments: 347
+  * comments: 348
 ## Liste
 ### guts.pl
   * modified: 2002-05-18 21:40:00
@@ -11,14 +11,6 @@
   * **comments:**
     * ? 2018-04-04
     * very small script
-
-### autorealname.pl
-  * modified: 2003-01-24 15:40:22
-  * description: Print realname of everyone who join to channels
-  * version: 0.8.6
-  * **comments:**
-    * 2018-05-04
-    * ~/versuche/script-irssi/scripts/autorealname.md
 
 ### chansync.pl
   * modified: 2003-02-09 18:27:51

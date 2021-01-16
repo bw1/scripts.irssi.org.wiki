@@ -12,18 +12,6 @@
   name: German Uppercased Tab Stuff
   url: http://juerd.nl/irssi/
   version: 1.00
-- authors: "Timo 'cras' Sirainen, Bastian Blank"
-  comments:
-    - 2018-05-04
-    - '~/versuche/script-irssi/scripts/autorealname.md'
-  contact: 'tss@iki.fi, waldi@debian.org'
-  description: Print realname of everyone who join to channels
-  filename: autorealname.pl
-  license: GPLv2 or later
-  modified: 2003-01-24 15:40:22
-  name: auto realname
-  url: http://irssi.org/
-  version: 0.8.6
 - authors: Uwe 'duden' Dudenhoeffer
   commands: chansync
   comments:
@@ -5725,6 +5713,9 @@
   url: http://scripts.irssi.org & https://github.com/avar/dotfiles/blob/master/.irssi/scripts/munge_own_nickname_to_username.pl
   version: 1.2
 - authors: Michael Hansen
+  comments:
+    - 2021-01-12
+    - The script is not needed for this version of Irssi
   contact: mh (IRCnet)
   description: Fix for Irssi not fully supporting numeric 489 ERR_SECUREONLYCHAN
   filename: mh_secureonlychan_489.pl
@@ -6017,3 +6008,16 @@
   version: 1.3
   www:
     - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
+- authors: "Timo 'cras' Sirainen, Bastian Blank"
+  comments:
+    - 2018-05-04
+    - '~/versuche/script-irssi/scripts/autorealname.md'
+    - 'pull #751'
+  contact: 'tss@iki.fi, waldi@debian.org'
+  description: Print realname of everyone who join to channels
+  filename: autorealname.pl
+  license: GPLv2 or later
+  modified: 2021-01-16 09:14:39
+  name: auto realname
+  url: http://irssi.org/
+  version: 0.8.7
