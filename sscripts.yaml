@@ -1495,16 +1495,6 @@
   name: twprompt.pl
   url: "http://irssi.darktalker.net\n"
   version: 1.00
-- authors: Wouter Coekaerts
-  commands: ws
-  contact: coekie@irssi.org
-  description: makes switching windows easy
-  filename: window_switcher.pl
-  license: GPLv2 or later
-  modified: 2017-04-07 16:34:31
-  name: window_switcher
-  url: http://wouter.coekaerts.be/irssi/
-  version: 1.0
 - authors: MarshalMeatball
   commands: ag_add ag_botadd ag_botrem ag_clearcache ag_help ag_list ag_rem ag_reset ag_run ag_server ag_stop
   contact: mobilegundamseed@hotmail.com
@@ -2198,15 +2188,6 @@
   name: Quoting from X clipboard
   url: http://www.battre.de
   version: 1.2
-- authors: 'Erik Scharwaechter, Tobias Böhm, Mikkel Kroman'
-  commands: np
-  contact: 'diozaka@gmx.de, code@aibor.de, mk@maero.dk'
-  description: print the song you are listening to
-  filename: mpd.pl
-  license: GPLv2
-  modified: 2018-04-28 18:08:24
-  name: mpd
-  version: 0.8
 - authors: Marcus Rueckert
   commands: hide
   comments:
@@ -3575,19 +3556,6 @@
   name: nickmix-c0ffee
   url: http://www.penguin-breeder.org/irssi/
   version: v0.1
-- authors: Dani Soufi (compengi)
-  commands: audacious mocp
-  comments:
-    - '@compengi'
-    - 'pull #576'
-  contact: 'IRC: Freenode network, #ubuntu-lb'
-  description: Controls Audacious2 and MOCP from Irssi
-  filename: Cirssi.pl
-  license: GNU General Public License
-  modified: 2019-01-20 23:16:01
-  name: Consolidate Irssi Player
-  url: http://git.peersnode.net/
-  version: 2.2
 - authors: Juerd
   commands: autostuff
   comments:
@@ -6008,6 +5976,31 @@
   version: 1.3
   www:
     - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
+- authors: Dani Soufi (compengi)
+  commands: audacious mocp
+  comments:
+    - '@compengi'
+    - 'pull #576'
+    - check 2021-01-16
+  contact: 'IRC: Freenode network, #ubuntu-lb'
+  description: Controls Audacious2 and MOCP from Irssi
+  filename: Cirssi.pl
+  license: GNU General Public License
+  modified: 2019-01-20 23:16:01
+  name: Consolidate Irssi Player
+  url: http://git.peersnode.net/
+  version: 2.2
+- authors: 'Erik Scharwaechter, Tobias Böhm, Mikkel Kroman'
+  commands: np
+  comments:
+    - check 2021-01-16
+  contact: 'diozaka@gmx.de, code@aibor.de, mk@maero.dk'
+  description: print the song you are listening to
+  filename: mpd.pl
+  license: GPLv2
+  modified: 2018-04-28 18:08:24
+  name: mpd
+  version: 0.8
 - authors: "Timo 'cras' Sirainen, Bastian Blank"
   comments:
     - 2018-05-04
@@ -6021,3 +6014,15 @@
   name: auto realname
   url: http://irssi.org/
   version: 0.8.7
+- authors: Wouter Coekaerts
+  commands: ws
+  comments:
+    - check 2021-01-17 by kjetilho
+  contact: coekie@irssi.org
+  description: makes switching windows easy
+  filename: window_switcher.pl
+  license: GPLv2 or later
+  modified: 2017-04-07 16:34:31
+  name: window_switcher
+  url: http://wouter.coekaerts.be/irssi/
+  version: 1.0
