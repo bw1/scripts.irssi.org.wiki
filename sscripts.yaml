@@ -2890,17 +2890,6 @@
   name: fakectcp.pl
   url: http://irssi.hauwaerts.be/default.pl
   version: 1.04
-- authors: bw1
-  commands: ddg
-  contact: bw1@aol.at
-  description: search by https://duckduckgo.com/html/
-  filename: duckduckgo.pl
-  license: lgplv3
-  modified: 2018-09-20 21:18:10
-  modules: HTML::Entities LWP::UserAgent URI::Escape
-  name: duckduckgo
-  url: http://scripts.irssi.org
-  version: 0.01
 - authors: Irssi staff
   commands: cubes
   contact: staff@irssi.org
@@ -5502,16 +5491,6 @@
   name: my_beep
   url: http://www.xs4all.nl/~stacium/irssi/my_beep.html
   version: 0.10
-- authors: bw1
-  commands: fpaste
-  contact: bw1@aol.at
-  description: copy infos to fpaste
-  filename: fpaste.pl
-  license: Public Domain
-  modified: 2019-11-05 16:34:33
-  name: fpaste
-  url: https://scripts.irssi.org/
-  version: 0.01
 - authors: David Rudie
   commands: sysinfo
   contact: david@inexistent.com
@@ -5624,17 +5603,6 @@
   name: theme
   url: https://scripts.irssi.org/
   version: 0.04
-- authors: bw1
-  commands: 0x0st
-  contact: bw1@aol.at
-  description: upload file to https://0x0.st/
-  filename: 0x0st.pl
-  license: ISC
-  modified: 2020-04-12 17:56:59
-  modules: HTTP::Request::Common LWP::UserAgent
-  name: 0x0st
-  url: https://scripts.irssi.org/
-  version: 0.03
 - authors: Stefan 'tommie' Tomanek
   commands: scriptassist
   comments:
@@ -6026,3 +5994,44 @@
   name: window_switcher
   url: http://wouter.coekaerts.be/irssi/
   version: 1.0
+- authors: bw1
+  commands: 0x0st
+  comments:
+    - check 2021-01-24
+    - 'pull #750'
+  contact: bw1@aol.at
+  description: upload file to https://0x0.st/
+  filename: 0x0st.pl
+  license: ISC
+  modified: 2020-04-12 17:56:59
+  modules: HTTP::Request::Common LWP::UserAgent
+  name: 0x0st
+  url: https://scripts.irssi.org/
+  version: 0.03
+- authors: bw1
+  commands: ddg
+  comments:
+    - check 2021-01-24
+    - 'pull  #752'
+  contact: bw1@aol.at
+  description: search by https://duckduckgo.com/html/
+  filename: duckduckgo.pl
+  license: lgplv3
+  modified: 2018-09-20 21:18:10
+  modules: HTML::Entities LWP::UserAgent URI::Escape
+  name: duckduckgo
+  url: http://scripts.irssi.org
+  version: 0.01
+- authors: bw1
+  commands: fpaste
+  comments:
+    - check 2021-01-24
+    - 'pull #754'
+  contact: bw1@aol.at
+  description: copy infos to fpaste
+  filename: fpaste.pl
+  license: Public Domain
+  modified: 2021-01-24 16:18:01
+  name: fpaste
+  url: https://scripts.irssi.org/
+  version: 0.02
