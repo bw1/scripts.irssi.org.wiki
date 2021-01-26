@@ -150,23 +150,6 @@
     - http://www.sharereactor.com/
     - http://www.bytemonsoon.com/
 - authors: Stefan 'tommie' Tomanek
-  commands: ontv
-  comments:
-    - the site make other things 2018-04-21
-    - 'pull #747'
-  contact: stefan@pico.ruhr.de
-  description: turns irssi into a tv program guide
-  filename: ontv.pl
-  license: GPLv2
-  modified: 2008-05-17 17:39:11
-  modules: HTML::Entities LWP::Simple
-  name: OnTV
-  version: 20050226
-  www:
-    - http://www.tvmovie.de/tv-programm/jetzt.html?nocache=true
-    - http://www.tvmovie.de/tv-programm/gleich.html?nocache=true
-    - http://www.tvmovie.de/tv-programm/2015.html
-- authors: Stefan 'tommie' Tomanek
   commands: poison
   comments:
     - 2019-01-06
@@ -368,25 +351,6 @@
   name: redirect
   url: http://irssi.reeler.org/
   version: 0.1
-- authors: 'eo, tsaavik'
-  commands: shorturl
-  comments:
-    - https://metamark.net/ disable
-    - one service disable  2018-04-21
-    - 2019-06-07
-    - '@tsaavik'
-    - 'pull #743'
-  contact: 'irssi@eosin.org, dave001@hellspark.com'
-  description: Private/Public url reduction script.
-  filename: shorturl.pl
-  license: GPLv2
-  modified: 2014-10-24 23:01:30
-  modules: LWP::Simple LWP::UserAgent
-  name: shorturl.pl
-  version: 20090904
-  www:
-    - http://metamark.net/api/rest/simple?long_url=https://www.youtube.com/watch?v=ghGoI7xVtSI
-    - http://tinyurl.com/api-create.php?url=https://www.youtube.com/watch?v=ghGoI7xVtSI
 - authors: Maciek 'fahren' Freudenheim
   commands: addsms delsms listsms sms smsadd smsdel smslist smsstat
   contact: fahren@bochnia.pl
@@ -1297,16 +1261,6 @@
   modified: 2017-04-07 16:34:31
   name: hitcount
   version: 1.4
-- authors: Santabutthead
-  commands: maap maasp madd maddall mas masp mcaap mcaasp mcap mcasp mclear mclearback mdel mhelp mhelpadv mhelpmpdbar minfo mloud mlouder mls mmove mmute mnext mpause mplay mplaylist mplaylistload mplaylistls mplaylistrm mplaylistsave mpls mprev mrandom mrepeat mrm msearch mseek mshuffle mstop mupdate mvolume mwa mwaa mwaas mwas mwipe
-  contact: starz@antisocial.com
-  description: This controls Music Player Daemon from the familiar irssi interface
-  filename: iMPD.pl
-  license: GPL v2
-  modified: 2017-04-07 16:34:31
-  name: iMPD
-  url: http://www.musicpd.org
-  version: 0.0.0n
 - authors: BCOW
   commands: ircgcomments
   contact: bcow@iki.fi
@@ -2434,24 +2388,6 @@
   name: iRSSi feed reader
   url: https://github.com/jcaesar/irssi-feed
   version: 20180414
-- authors: Eric Jansen
-  comments:
-    - web connect brocken
-    - 2018-04-09
-    - 'pull #500'
-    - 'pull #744'
-  contact: chaos@sorcery.net
-  description: Automatically lookup IMDB-numbers in nicknames
-  filename: imdb.pl
-  license: GPL
-  modified: 2018-06-14 20:57:12
-  modules: HTML::Entities LWP::UserAgent
-  name: imdb
-  url: http://xyrion.org/irssi/
-  version: 1.02
-  www:
-    - https://www.imdb.com/title/tt1234567/
-    - https://www.imdb.com/title/tt0234567/
 - authors: Marcin Rozycki
   comments:
     - check 2018-06-15
@@ -5176,7 +5112,7 @@
   description: freenode-specific script that checks whether someone is banned on some channel
   filename: isbanned.pl
   license: Public domain
-  modified: 2015-09-14
+  modified: 2015-09-14 14:11:01
   name: isbanned
   version: 0.7.0
 - authors: Jakub Jankowski
@@ -5885,6 +5821,44 @@
     - 'https://api.dailymotion.com/video/1234?fields=title,duration'
     - http://vimeo.com/api/v2/video/1234.json
     - https://www.youtube.com/watch?v=ghGoI7xVtSI
+- authors: 'eo, tsaavik'
+  commands: shorturl shorturl_selfcheck
+  comments:
+    - https://metamark.net/ disable
+    - one service disable  2018-04-21
+    - 2019-06-07
+    - '@tsaavik'
+    - 'pull #743'
+  contact: 'irssi@eosin.org, dave001@hellspark.com'
+  description: Private/Public url reduction script.
+  filename: shorturl.pl
+  license: GPLv2
+  modified: 2021-01-08 12:10:55
+  modules: LWP::Protocol::https LWP::Simple LWP::UserAgent
+  name: shorturl.pl
+  version: 20210108
+  www:
+    - http://metamark.net/api/rest/simple?long_url=https://www.youtube.com/watch?v=ghGoI7xVtSI
+    - http://tinyurl.com/api-create.php?url=https://www.youtube.com/watch?v=ghGoI7xVtSI
+- authors: Eric Jansen
+  commands: imdb
+  comments:
+    - web connect brocken
+    - 2018-04-09
+    - 'pull #500'
+    - 'pull #744'
+  contact: chaos@sorcery.net
+  description: Automatically lookup IMDB-numbers in nicknames
+  filename: imdb.pl
+  license: GPL
+  modified: 2021-01-08 17:12:41
+  modules: HTML::Entities LWP::UserAgent
+  name: imdb
+  url: http://xyrion.org/irssi/
+  version: 1.03
+  www:
+    - https://www.imdb.com/title/tt1234567/
+    - https://www.imdb.com/title/tt0234567/
 - authors: Marcus Rueckert
   commands: inputlength
   contact: darix@irssi.org
@@ -5896,20 +5870,32 @@
   url: http://www.irssi.de./
   version: 0.0.6
 - authors: bw1
+  commands: ontv2
+  contact: bw1@aol.at
+  description: turns irssi into a tv program guide
+  filename: ontv2.pl
+  license: GPLv2
+  modified: 2021-01-11 16:49:10
+  modules: DateTime DateTime::Format::Strptime XML::LibXML::Simple YAML::XS
+  name: ontv2
+  url: https://scripts.irssi.org/
+  version: 0.01
+- authors: bw1
   commands: google
   comments:
     - 2018-09-18
     - broken
     - 'pull #659'
     - check 2021-01-12
+    - 'pull #756'
   contact: bw1@aol.at
   description: This script queries google.com with googler and returns the results.
   filename: google.pl
   license: Public Domain
-  modified: 2019-08-04 19:27:07
+  modified: 2021-01-26 13:09:56
   name: google
   url: https://scripts.irssi.org/
-  version: 2.00
+  version: 2.01
   www:
     - http://www.google.com/search?hl=en&q=test
 - authors: "Stefan 'tommie' Tomanek, bw1"
@@ -5920,6 +5906,7 @@
     - 'pull #614'
     - 'pull #616'
     - check 2021-01-12
+    - 'pull #757'
   contact: bw1@aol.at
   description: translates via dict.leo.org
   filename: leodict.pl
@@ -6003,11 +5990,11 @@
   description: upload file to https://0x0.st/
   filename: 0x0st.pl
   license: ISC
-  modified: 2020-04-12 17:56:59
+  modified: 2021-01-13 17:18:42
   modules: HTTP::Request::Common LWP::UserAgent
   name: 0x0st
   url: https://scripts.irssi.org/
-  version: 0.03
+  version: 0.04
 - authors: bw1
   commands: ddg
   comments:
@@ -6017,11 +6004,11 @@
   description: search by https://duckduckgo.com/html/
   filename: duckduckgo.pl
   license: lgplv3
-  modified: 2018-09-20 21:18:10
+  modified: 2021-01-23 16:28:49
   modules: HTML::Entities LWP::UserAgent URI::Escape
   name: duckduckgo
   url: http://scripts.irssi.org
-  version: 0.01
+  version: 0.02
 - authors: bw1
   commands: fpaste
   comments:
@@ -6035,3 +6022,13 @@
   name: fpaste
   url: https://scripts.irssi.org/
   version: 0.02
+- authors: Santabutthead
+  commands: maap maasp madd maddall mas masp mcaap mcaasp mcap mcasp mclear mclearback mdel mhelp mhelpadv mhelpmpdbar minfo mloud mlouder mls mmove mmute mnext mpause mplay mplaylist mplaylistload mplaylistls mplaylistrm mplaylistsave mpls mprev mrandom mrepeat mrm msearch mseek mshuffle mstop mupdate mvolume mwa mwaa mwaas mwas mwipe
+  contact: starz@antisocial.com
+  description: This controls Music Player Daemon from the familiar irssi interface
+  filename: iMPD.pl
+  license: GPL v2
+  modified: 2021-01-25 21:56:36
+  name: iMPD
+  url: http://www.musicpd.org
+  version: 0.0.0o

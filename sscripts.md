@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 540
-  * older as 2016 and not checket: 57
+  * older as 2016 and not checket: 55
   * problem with travis: 13
-  * comments: 353
+  * comments: 352
 ## Liste
 ### guts.pl
   * modified: 2002-05-18 21:40:00
@@ -96,14 +96,6 @@
   * **comments:**
     * interface to mldonkey broken
     * issue #473
-
-### ontv.pl
-  * modified: 2008-05-17 17:39:11
-  * description: turns irssi into a tv program guide
-  * version: 20050226
-  * **comments:**
-    * the site make other things 2018-04-21
-    * pull #747
 
 ### poison.pl
   * modified: 2008-05-17 17:39:09
@@ -232,17 +224,6 @@
   * modified: 2014-10-19 11:54:16
   * description: handle 005 and 010 server messages and reconnect to that server
   * version: 0.1
-
-### shorturl.pl
-  * modified: 2014-10-24 23:01:30
-  * description: Private/Public url reduction script.
-  * version: 20090904
-  * **comments:**
-    * https://metamark.net/ disable
-    * one service disable  2018-04-21
-    * 2019-06-07
-    * @tsaavik
-    * pull #743
 
 ### sms.pl
   * modified: 2014-10-24 23:01:30
