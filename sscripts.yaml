@@ -312,28 +312,13 @@
   modified: 2014-10-17 22:54:13
   name: kills
   version: 1.00
-- authors: Simon 'simmel' Lundström
-  comments:
-    - 2021-01-11
-    - https://soy.se/code/lastfm.pl
-    - new version
-  contact: simmel@(freenode|quakenet|efnet) http://last.fm/user/darksoy
-  description: A now-playing-script which uses Last.fm
-  filename: lastfm.pl
-  license: BSD
-  modified: 2014-10-17 22:54:13
-  modules: HTML::Entities LWP::UserAgent
-  name: lastfm
-  url: http://soy.se/code/
-  version: 5.8
-  www:
-    - https://www.last.fm/user/darksoy
 - authors: Wohmatak
   commands: np npinfo
   comments:
     - 2019-02-24
     - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=614854
     - removed from debian on 2011
+    - https://github.com/pdenapo/orfeo 2015
   contact: wohmatak@iglu.cz
   description: Displays the song played by orpheus
   filename: orphamp.pl
@@ -376,22 +361,6 @@
   name: title
   url: http://irssi.dgl.cx/
   version: 3.2b
-- authors: Gabor Nyeki
-  commands: tvmusor
-  comments:
-    - connection to the webpage broken
-    - 2021-01-12
-    - 'pull #748'
-    - '@gn0'
-  contact: bigmac@home.sirklabs.hu
-  description: asks for the current tv-lineup from http://www.port.hu/
-  filename: tvmusor.pl
-  license: BSDL
-  modified: 2014-10-24 23:01:30
-  name: tvmusor
-  travisfail: HDR
-  www:
-    - http://www.port.hu/pls/tv/tv.prog?i_days=1&i_ch=1&i_ch_nr=1
 - authors: "Matti 'qvr' Hiljanen, Piotr 'Pieta' Szymanski"
   commands: vol wa
   contact: 'matti@hiljanen.com, pieta@osiedle.net.pl'
@@ -884,15 +853,6 @@
   modified: 2016-12-06 18:47:28
   name: reorder
   version: 1.0
-- authors: vague
-  contact: vague!#irssi@fgreenode
-  description: "compress logfiles then they're rotated, modified from original logcompress.pl to use perl modules instead"
-  filename: logcompress_perl.pl
-  license: Public Domain
-  modified: 2017-01-07 11:52:46
-  name: logcompress_perl
-  url: http://irssi.org/
-  version: 0.02
 - authors: Nei
   comments:
     - please use .. instead of this script
@@ -1421,15 +1381,6 @@
   modified: 2017-04-07 16:34:31
   name: scroller
   version: 0.02
-- authors: "Jari Matilainen, a lot of code borrowed from whitelist.pl by David O'Rourke and Karl Siegemund"
-  commands: sm
-  contact: 'vague`!#irssi@freenode on irc '
-  description: 'An irssi adaptation of securequery.mrc found in the Acidmax mIRC script. :), now with multiserver support'
-  filename: securemsg.pl
-  license: GPLv2
-  modified: 2017-04-07 16:34:31
-  name: securemsg
-  version: 2.1
 - authors: Jari Matilainen
   contact: vague!#irssi@freenode on irc
   description: timezones displayer
@@ -1534,16 +1485,6 @@
   name: ziew
   url: http://gj.pointblue.com.pl/projects/ziew
   version: 0.56
-- authors: David Leadbeater
-  commands: url
-  contact: dgl@dgl.cx
-  description: 'Captures urls said in channel and private messages and saves them to a file, also adds a /url command which loads the last said url into a browser.'
-  filename: urlgrab.pl
-  license: GNU GPLv2 or later
-  modified: 2017-09-06 16:06:47
-  name: urlgrab
-  url: http://irssi.dgl.cx/
-  version: 0.4
 - authors: Peter 'kinlo' Leurs
   contact: peter@pfoe.be
   description: 'Show whatever needs your attention in active window, and cleans your windows afterwards.  Also provides a hilight window.  This is a combination of the hilightwin, noisyquery and showhilight scripts'
@@ -1598,6 +1539,8 @@
   modules: HTTP::Request::Common LWP::UserAgent
   name: IPupdate
   version: 1.3
+  www:
+    - http://ifconfig.co/ip
 - authors: 'Tijmen "timing" Ruizendaal, Matt "f0rked" Sparks'
   commands: db_typing
   contact: 'tijmen.ruizendaal@gmail.com, root@f0rked.com'
@@ -1665,16 +1608,6 @@
   name: toilet
   url: http://github.com/bcattaneo
   version: 1.1.0
-- authors: bcattaneo
-  commands: dbnext dbpause dbplay dbprev dbrandom dbstop np
-  contact: c@ttaneo.uy
-  description: deadbeef control and now playing script
-  filename: deadbeef.pl
-  license: Public Domain
-  modified: 2017-12-30 20:33:13
-  name: deadbeef
-  url: http://github.com/bcattaneo
-  version: 1.0.0
 - authors: 'Matt "f0rked" Sparks, Miklos Vajna'
   commands: anames
   contact: ms+irssi@quadpoint.org
@@ -2873,6 +2806,16 @@
   name: mass_hilight_blocker
   version: 0.4
 - authors: Adrian Keet & John Sullivan
+  comments:
+    - 11:50 <+woky> Hello. I'm currently using server_time.pl script for server-time extension to get correct time from bouncer. It's super slow when fetching week old messages from some Freenode channels.
+    - |
+      Day changed to 11 Jun 2021
+      14:43 < Rodon> i used servertime.pl(ircv3) ..it automatically shoots up
+      ram usage..even more than irssi itself ! though i am using it .. but i
+      hope irssi would make ircv3 specs within part of core as other clients
+      have done to reduce resource consumption ...
+      14:48 < Rodon> oh i just checked  gitbuild already doing that.. thats
+      awesome.. though servertime not yet implemented ...
   contact: johnsullivan.pem@gmail.com
   description: Implements the IRCv3 "server-time" capability
   filename: server_time.pl
@@ -3465,10 +3408,10 @@
   description: control irssi using mouse clicks and gestures
   filename: mouse.pl
   license: GPLv2 or later
-  modified: 2019-07-05 03:00:28
+  modified: 2021-03-05 18:26:50
   name: mouse
   url: http://wouter.coekaerts.be/irssi/
-  version: 1.1.1
+  version: 1.1.2
 - authors: c0ffee
   commands: nickmix stopmix
   comments:
@@ -3869,6 +3812,7 @@
 - authors: Jean-Yves Lefort
   comments:
     - check 2019-02-13
+    - 'vague: beep.pl may not work'
   contact: 'jylefort\@brutele.be, decadix on IRCNet'
   description: Replaces your terminal bell by a command specified via /set; adds a beep_when_not_away setting
   filename: beep.pl
@@ -4723,6 +4667,9 @@
   url: http://ninja.no/irssi/keepnick.pl
   version: 1.19
 - authors: Nei
+  comments:
+    - maby a problem with nick sl4ckw4r3
+    - nick change not show by dim_nicks
   contact: Nei @ anti@conference.jabber.teamidiot.de
   description: Dims nicks that are not in channel anymore.
   filename: dim_nicks.pl
@@ -5754,6 +5701,15 @@
   name: discord_unbridge.pl
   url: https://idiomdrottning.org/discord_unbridge.pl
   version: 1.6
+- authors: Haw Loeung
+  commands: matterircd_complete_msgthreadid_cache_dump matterircd_complete_nick_cache_dump matterircd_complete_replied_cache_dump message_thread_id_search nicknames_search
+  contact: hloeung/Freenode
+  description: Adds tab completion for Matterircd message threads
+  filename: matterircd_complete.pl
+  license: GPL
+  modified: 2020-12-13 03:22:53
+  name: Matterircd Tab Auto Complete
+  version: 1.00
 - authors: "Stefan 'tommie' Tomanek, bw1"
   commands: chansearch
   comments:
@@ -5911,24 +5867,24 @@
   description: translates via dict.leo.org
   filename: leodict.pl
   license: GPLv2
-  modified: 2019-03-21 10:55:22
+  modified: 2021-01-26 16:18:20
   modules: Mojo::DOM Mojo::UserAgent
   name: leodict
   url: http://irssi.org/scripts/
-  version: 20180321
+  version: 20210126
   www:
     - http://dict.leo.org/?search=hallo&relink=off
 - authors: 'Rocco Caputo (dngor), Nei'
   comments:
     - check 2021-01-12
   contact: 'rcaputo@cpan.org, Nei @ anti@conference.jabber.teamidiot.de'
-  description: Irssi 1.3 settings notes and documentation
+  description: Irssi 1.3.1 settings notes and documentation
   filename: settingshelp.pl
   license: 'CC BY-SA 2.5, http://creativecommons.org/licenses/by-sa/2.5/'
-  modified: 2019-06-25 11:25:28
+  modified: 2021-04-12 18:20:42
   modules: LWP::Simple
   name: settingshelp
-  version: 1.3
+  version: 1.3.1
   www:
     - https://github.com/irssi/irssi.github.io/raw/master/documentation/settings/index.markdown
 - authors: Dani Soufi (compengi)
@@ -6032,3 +5988,59 @@
   name: iMPD
   url: http://www.musicpd.org
   version: 0.0.0o
+- authors: Simon 'simmel' Lundström
+  comments:
+    - 2021-01-11
+    - https://soy.se/code/lastfm.pl
+    - new version
+    - '@simmel'
+    - 'pull #759'
+  contact: simmel@(freenode|quakenet|efnet) http://last.fm/user/darksoy
+  description: A now-playing-script which uses Last.fm
+  filename: lastfm.pl
+  license: BSD
+  modified: 2021-01-31 21:10:49
+  modules: HTML::Entities LWP::UserAgent
+  name: lastfm
+  url: http://soy.se/code/
+  version: 5.9
+  www:
+    - https://www.last.fm/user/darksoy
+- authors: 'David Leadbeater, Thorsten Scherf'
+  commands: url
+  contact: 'dgl@dgl.cx, tscherf@redhat.com'
+  description: 'Captures urls said in channel and private messages and saves them to a file, also adds a /url command which loads the last said url into a browser.'
+  filename: urlgrab.pl
+  license: GNU GPLv2 or later
+  modified: 2021-02-21 17:38:59
+  name: urlgrab
+  url: http://irssi.dgl.cx/
+  version: 0.5
+- authors: bcattaneo
+  commands: dbnext dbpause dbplay dbprev dbrandom dbstop np
+  contact: c@ttaneo.uy
+  description: deadbeef control and now playing script
+  filename: deadbeef.pl
+  license: Public Domain
+  modified: 2021-02-25 13:33:57
+  name: deadbeef
+  url: http://github.com/bcattaneo
+  version: 1.0.1
+- authors: vague
+  contact: vague!#irssi@fgreenode
+  description: "compress logfiles then they're rotated, modified from original logcompress.pl to use perl modules instead"
+  filename: logcompress_perl.pl
+  license: Public Domain
+  modified: 2021-04-10 11:44:52
+  name: logcompress_perl
+  url: http://irssi.org/
+  version: 0.04
+- authors: "Jari Matilainen, a lot of code borrowed from whitelist.pl by David O'Rourke and Karl Siegemund"
+  commands: sm
+  contact: 'vague`!#irssi@freenode on irc '
+  description: 'An irssi adaptation of securequery.mrc found in the Acidmax mIRC script. :), now with multiserver support'
+  filename: securemsg.pl
+  license: GPLv2
+  modified: 2021-05-18 14:48:18
+  name: securemsg
+  version: 2.3.0

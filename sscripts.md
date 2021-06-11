@@ -1,8 +1,8 @@
 ## Statistic
   * Scripts: 540
-  * older as 2016 and not checket: 55
-  * problem with travis: 13
-  * comments: 352
+  * older as 2016 and not checket: 53
+  * problem with travis: 12
+  * comments: 353
 ## Liste
 ### guts.pl
   * modified: 2002-05-18 21:40:00
@@ -202,15 +202,6 @@
     * 2019-06-07
     * nick collision?
 
-### lastfm.pl
-  * modified: 2014-10-17 22:54:13
-  * description: A now-playing-script which uses Last.fm
-  * version: 5.8
-  * **comments:**
-    * 2021-01-11
-    * https://soy.se/code/lastfm.pl
-    * new version
-
 ### orphamp.pl
   * modified: 2014-10-19 11:54:16
   * description: Displays the song played by orpheus
@@ -219,6 +210,7 @@
     * 2019-02-24
     * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=614854
     * removed from debian on 2011
+    * https://github.com/pdenapo/orfeo 2015
 
 ### redirect.pl
   * modified: 2014-10-19 11:54:16
@@ -237,17 +229,6 @@
   * **comments:**
     * 2019-03-01
     * break things maybe
-
-### tvmusor.pl
-  * modified: 2014-10-24 23:01:30
-  * description: asks for the current tv-lineup from http://www.port.hu/
-  * version: 
-  * **travisfail: HDR**
-  * **comments:**
-    * connection to the webpage broken
-    * 2021-01-12
-    * pull #748
-    * @gn0
 
 ### wa.pl
   * modified: 2014-10-24 23:01:30
