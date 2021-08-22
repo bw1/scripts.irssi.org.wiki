@@ -43,6 +43,7 @@ my %ta;
 my $c=0;
 #modified: '2015-09-15 19:05:29'
 foreach ( @{$dat} ) {
+  #print "$_->{filename} -$_->{'modified'}-\n";
 
 	my $t;
 	my $s=0;
@@ -56,7 +57,7 @@ foreach ( @{$dat} ) {
 	}
 
 	if ($s ==0 ) {
-		$t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
+    $t= Time::Piece->strptime($_->{'modified'},"%Y-%m-%d  %T");
 		$s = $t->epoch;
 	}
 
